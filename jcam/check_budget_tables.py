@@ -152,7 +152,10 @@ def main():
     parser.add_argument("--table", type=Path, default=HERE / "src/budget-tables.tex")
     parser.add_argument("--write", action="store_true", help="regenerate the TeX table data")
     args = parser.parse_args()
-    generated = render(args.data_root)
+    project = args.data_root
+    if (project / "replication/SHA256SUMS").is_file():
+        project = project / "replication"
+    generated = render(project)
     if args.write:
         args.table.write_text(generated, encoding="utf-8", newline="\n")
     elif args.table.read_text(encoding="utf-8") != generated:

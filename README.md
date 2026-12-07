@@ -1,20 +1,22 @@
 # Neural energy error bounds
 
-Research code and frozen experiments for **Two-sided bounds on the energy norm error of frozen neural networks for layered diffusion**, by Sixian Zeng.
+Code, frozen neural-network weights, and experiment records for **Two-sided bounds on the energy norm error of frozen neural networks for layered diffusion**, by Sixian Zeng.
 
-Given a trained temperature field and the data of a two-material diffusion problem, the verifier computes lower and upper bounds on its continuous energy-norm error. It encloses one network integral, constructs a conforming temperature and an equilibrated flux, and accounts for the error in approximating the heat source. A certificate concerns the continuous field defined by the exact rational coefficients in a weight file.
+Given a frozen temperature prediction and the data of a two-material diffusion problem, the verifier computes lower and upper bounds on the continuous energy-norm error. It bounds one network integral, constructs a conforming temperature and an equilibrated flux, and includes the error in approximating the heat source. Each certificate applies to the continuous field defined by the exact rational coefficients in its weight file.
 
 ## Verify one frozen field
 
-From the repository root, run the following command with Python. The measured environment used CPython 3.14.7 on Windows x64. The certificate computation uses the standard library and runs offline.
+Run this command from the repository root. It uses only the Python standard library and runs offline. The experiments used CPython 3.14.7 on Windows x64.
 
 ```sh
-python -B completion_cert.py completion/evidence/weights/a0_k1_reciprocal_resistance.json
+python -B completion_cert.py replication/completion/evidence/weights/a0_k1_reciprocal_resistance.json
 ```
 
-The output includes the decision, exact squared error bounds, and quadrature counts. The corresponding archived certificate is in the `new` request of [this cold-run record](completion/evidence/cold/r1_a0_k1_reciprocal_resistance.json). The decision is `certified` when the upper bound is at most 0.015 and at most twice the lower bound. A lower bound above 0.015 gives `above_tolerance`. Remaining cases are `undecided`.
+The output gives the decision, exact squared error bounds, and quadrature counts. The decision is `certified` when the upper bound is at most 0.015 and at most twice the lower bound. A lower bound above 0.015 gives `above_tolerance`. All other cases give `undecided`. Compare the output with the `new` request in the [archived run for this field](replication/completion/evidence/cold/r1_a0_k1_reciprocal_resistance.json).
 
-## Reproduce the reported comparisons
+## Reproduce the paper tables
+
+From the repository root, run these checks with Python assertions enabled.
 
 ```sh
 python -B external_comparison/reproduce.py --archived
@@ -22,33 +24,33 @@ python -B jcam/check_pairs.py
 python -B jcam/check_budget_tables.py
 ```
 
-The first command checks the archived integration sweeps, including the primary study, the higher-leaf comparison and the two selected tight-target runs. The other commands reconstruct the printed paired reductions and integration-budget tables from the saved endpoints. These checks use Python with assertions enabled. On Windows, a short checkout path leaves room for the nested upstream test data on systems using the legacy path limit.
+The first command audits the primary integration study, both batches at the higher leaf ceiling, and the two selected tight-target cases. The other two reconstruct the paired error reductions and integration-budget tables from the stored endpoints. On Windows systems with the legacy path limit, use a short checkout path for the nested upstream validation data.
 
-| Data | What the records measure |
+| Result | Inputs and records |
 | --- | --- |
-| [Frozen weights](completion/evidence/weights) and [online decisions](completion/evidence/case_costs.csv) | Physical- and resistance-coordinate predictions for twelve held-out problems, with separate integral and PDE contributions. |
-| [Field-delivery costs](completion/evidence/cold_totals.csv) | Three serial rounds including verification, finite element replacement when necessary, and direct finite element solves. |
-| [Primary integration comparison](external_comparison/results/checkpoints.csv) | Four requested full widths of the same physical network functional, with 15 seconds and 2,048 active leaves per sweep. |
-| [First four high-leaf cases](external_comparison/extra_budget/checkpoints.csv) and [remaining 26](external_comparison/revision_budget/checkpoints.csv) | Two measurement batches at the same 15-second limit and 131,072 leaves. The two combined perturbations are included in the original batch. |
-| [Selected tight-target comparison](external_comparison/tight_pairs/checkpoints.csv) | Two trained parents measured through width 0.001 with 60 seconds and 524,288 leaves. |
+| Continuous error and accept/reject decisions | Physical- and resistance-coordinate networks on 12 held-out problems, including separate network-integral and PDE contributions. [Frozen weights](replication/completion/evidence/weights) · [Decisions and bounds](replication/completion/evidence/case_costs.csv) |
+| Cost of delivering a temperature field | Three serial rounds include certification, finite element replacement of rejected fields, and direct finite element solves. [Field-delivery costs](replication/completion/evidence/cold_totals.csv) |
+| Primary integrator comparison | Four target widths of the same physical network functional with 15 seconds and 2,048 active leaves per sweep. [Primary checkpoints](replication/external_comparison/results/checkpoints.csv) |
+| Sensitivity to the leaf ceiling | Two batches share a 15-second limit and a 131,072-leaf ceiling. The original four include the two combined perturbations. [Original four inputs](replication/external_comparison/extra_budget/checkpoints.csv) · [Additional 26](replication/external_comparison/revision_budget/checkpoints.csv) |
+| Tight targets on two selected trained parents | Each integrator had 60 seconds and 524,288 leaves per sweep to reach widths down to 0.001. [Selected-parent checkpoints](replication/external_comparison/tight_pairs/checkpoints.csv) |
 
-The fixed-mesh replay recomputes the exact first-round endpoints on the archived grids. It requires a C++17 toolchain, GMP and MPFR. New time-limited runs can stop at different meshes as machine speed changes. The build instructions cover the pinned public kernel and native dependencies. [Native build and replay](external_comparison/BUILD.md)
+For a fixed-mesh recomputation of the exact first-round endpoints, run `python -B external_comparison/reproduce.py --all-fixed`. This requires a C++17 toolchain, GMP, and MPFR. Fresh time-limited sweeps can stop at different meshes on different machines. [Build and replay instructions](replication/external_comparison/BUILD.md)
 
-```sh
-python -B external_comparison/reproduce.py --all-fixed
-```
+## Find the implementation and experiments
 
-For retraining and reconstruction of the held-out PDE study, run `python -B reproduce_completion.py`. See the [certificate analysis](completion_theory.md), [validated integration details](completion_integration.md), and [integrator comparison](external_comparison/README.md) for the mathematics, protocols, and interpretations.
+- **Certificate and quadrature.** Read the proofs beside the routines that compute the endpoints. [Energy bounds](replication/completion_theory.md) · [Validated integration](replication/completion_integration.md) · [Verifier source](replication/completion_cert.py) · [Quadrature source](replication/completion_quadrature.py)
+- **Study and external comparator.** To retrain and reconstruct the held-out PDE study, run `python -B reproduce_completion.py` from the repository root. [Study report](replication/completion_report.md) · [External integrator comparison](replication/external_comparison/README.md)
+- **Original supplement commands.** Run `cd replication` first when following the relative paths printed in the original supplement. This directory preserves the original module names, weight paths, and hash records. [Guide to the experimental stages](replication/README.md)
 
 ## Provenance
 
-The two distribution archives supplied the source, parameters, timing records and evidence. Their SHA-256 digests are:
+The paper cites the exact source and data at [commit ff0883f](https://github.com/tianmuliangfeng/neural-energy-error-bounds/tree/ff0883f42092bcc9af88711b28238f0c678a5df3). The two distribution archives have these SHA-256 digests.
 
 ```text
 efc3b291ae35f929db1e4a5d578e0d78b5a14b3f4a4f6c3f305b6a8e8d591b47  integration-replication.zip
 baefb6b5f3f352339fd45b007a70d1f0c12e7f5ec798cd9dacfae84b117dd191  pde-supplement.zip
 ```
 
-The [release manifest](SHA256SUMS) covers the files taken from both archives. The [original integration manifest](provenance/integration-SHA256SUMS) is preserved verbatim. Its entry for an earlier manuscript draft is omitted from this code distribution. The table checks and their TeX data under `jcam/` accompany the revised paper.
+Paths in the release manifest are relative to `replication/`. The original integration manifest also records an earlier manuscript draft that was omitted from this code distribution. The table-checking scripts and corresponding TeX data accompany the revised paper. [Release manifest](replication/SHA256SUMS) · [Original integration manifest](provenance/integration-SHA256SUMS) · [Paper table checks](jcam)
 
-The sparse [upstream snapshot](external_comparison/upstream) contains code and validation inputs from Gründler, Maibaum and Petersen, pinned to commit `4ee9f65c17fd54b3f0398bd99e7cd93f70c5904a`. The original copyright notice and MIT license accompany that snapshot. [Upstream repository](https://github.com/RubenDeAngelo/Function-Space-Bounds-for-NN/tree/4ee9f65c17fd54b3f0398bd99e7cd93f70c5904a) · [Upstream license](external_comparison/upstream/LICENSE)
+The sparse snapshot of the public comparator by Gründler, Maibaum and Petersen includes the code, validation inputs, copyright notice, and MIT license at upstream commit `4ee9f65c17fd54b3f0398bd99e7cd93f70c5904a`. [Snapshot](replication/external_comparison/upstream) · [Pinned upstream repository](https://github.com/RubenDeAngelo/Function-Space-Bounds-for-NN/tree/4ee9f65c17fd54b3f0398bd99e7cd93f70c5904a) · [Upstream license](replication/external_comparison/upstream/LICENSE)

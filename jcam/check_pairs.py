@@ -77,7 +77,10 @@ def main():
     p.add_argument("--data-root", type=Path, default=HERE.parent)
     p.add_argument("--table", type=Path, default=HERE / "src/experiments-appendix.tex")
     args = p.parse_args()
-    calculated = rows_from_archive(args.data_root)
+    project = args.data_root
+    if (project / "replication/SHA256SUMS").is_file():
+        project = project / "replication"
+    calculated = rows_from_archive(project)
     appendix = args.table.read_text(encoding="utf-8")
     displayed = appendix.split("% BEGIN PAIR ROWS\n", 1)[1].split("\n% END PAIR ROWS", 1)[0]
     if displayed.splitlines() != calculated:
