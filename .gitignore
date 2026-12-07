@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+external_comparison/build/
+external_comparison/rerun/
+completion/rerun/
+*.partial

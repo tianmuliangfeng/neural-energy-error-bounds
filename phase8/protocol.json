@@ -1,0 +1,22 @@
+{
+  "phase": 8,
+  "cases": [
+    ["center_low", "1/2", "1/20"], ["offset_20", "5/12", "20"],
+    ["center_80", "1/2", "80"], ["offset_low", "5/12", "1/20"],
+    ["center_20", "1/2", "20"], ["offset_80", "5/12", "80"]
+  ],
+  "load": "constant",
+  "absolute_tolerance": "3/200",
+  "coordinates": ["physical", "resistance"],
+  "training": ["legacy", "improved"],
+  "training_rules": "Each arm has 37 trainable scalars (2-4-4-1). The exact initialization, training nodes, optimizer budgets and frozen-weight selection are specified by the locked phase8_train source and its local dependencies; both coordinates within a recipe use the same work budget. Use no test-specific changes, no selection over the four arms and no reference labels. Archive the actual weight bytes and optimization trace.",
+  "budget_detail": "Both recipes fit four shallow features with the historical greedy scan. Legacy uses two hidden-parameter sweeps, 129 coarse readout fits on the per-material 12-by-24 Simpson grid and one final 32-by-64 fit. Improved uses variable projection and up to 144 analytic gradient evaluations on per-material 10-by-16 Gauss grids, including rejected line-search trials, then one 20-by-32 readout refit. Identical physical nodes and budget within each coordinate comparison; recipes themselves have different per-evaluation costs.",
+  "network": {"degree": 6, "f_width": "1/1000000", "max_panels": 8192, "order": 12, "bits": 80, "strategy": "adaptive"},
+  "diagnostics": {"degree": 8, "f_width": "1/100000000", "max_panels": 16384},
+  "fem": {"max_cells": 16384, "max_steps": 24},
+  "pairing": "For each case, compare resistance minus physical at both training recipes, improved minus legacy at both coordinates, and difference of coordinate effects. Each difference uses independent rigorous F endpoints; the common compliance cancels exactly. Report all intervals and a positive guaranteed minimum magnitude if zero is excluded.",
+  "timing": "Single serial wall-clock observation per scenario and primary FEM per case on one machine. Rotate the four arms cyclically by case index; alternate direct FEM before/after them by case. Train from scratch, freeze the field, run the cold certificate, then actually run a fresh FEM fallback on every non-certificate. Also reread the frozen file in a second independent cold request and execute its actual fallback. Retain materialized FEM fields. Exclude attestation file output except fresh weight serialization; include training and prediction file reading/validation when applicable. OS disk cache is ordinary. Do not treat individual timing differences as statistically established. Report six-case route totals separately for each recipe-coordinate pair.",
+  "fem_comparison": "Exactly one direct cold solve per case at the common tolerance. On every primary successful network do a separately timed cold solve to the exact rational upper_sq, retain its certified field and actual gap even on a budget exit.",
+  "uncertainty": "For every primary undecided file, preserve the original outcome and run tighter F only, tighter C only, then both. Archive costs separately, without retroactive relabeling or charging diagnostics to primary delivery.",
+  "audit": "After all primary decisions and matched solves, compare archived fields with independent Fourier compliance (2048 indices); compute regional squared errors for all 24 frozen predictors in left interior, strip [alpha-1/16,alpha+1/16], and right interior. Record absolute enclosure widths and all components. True reference values are excluded from training, selection, certification and fallback. Primary outcome is the finite six-case count under each of four fixed procedures."
+}

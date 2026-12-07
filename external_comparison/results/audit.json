@@ -1,0 +1,206 @@
+{
+  "lock_sha256": "d7d4de69e1cf615db0e7b42f1ccfc09a5fd2dfd71fff5bb3c7e5005de9c3a638",
+  "sweeps": 76,
+  "checkpoint_rows": 304,
+  "registered_trained_archive_overlaps": 24,
+  "common_intersection": {
+    "a0_k0_constant_resistance": [
+      "-361406070707555783777/590295810358705651712",
+      "-90339910694519361977/147573952589676412928"
+    ],
+    "a0_k0_reciprocal_resistance": [
+      "-81479718529969622639/590295810358705651712",
+      "-162863708858932103155/1180591620717411303424"
+    ],
+    "a0_k1_constant_resistance": [
+      "-10170519610225478827/1180591620717411303424",
+      "-635277592247708981/73786976294838206464"
+    ],
+    "a0_k1_reciprocal_resistance": [
+      "-15120204641255982935931103311/5813030226227722452992000000000",
+      "-14894020473000797988982959189/5813030226227722452992000000000"
+    ],
+    "a0_k2_constant_resistance": [
+      "-4387463139062195303/1180591620717411303424",
+      "-4354204089149089753/1180591620717411303424"
+    ],
+    "a0_k2_reciprocal_resistance": [
+      "-7497914002805933138474679633/5813030226227722452992000000000",
+      "-7292756445599501684982351617/5813030226227722452992000000000"
+    ],
+    "a1_k0_constant_resistance": [
+      "-502519110540526441813/1180591620717411303424",
+      "-125605710289852070161/295147905179352825856"
+    ],
+    "a1_k0_reciprocal_resistance": [
+      "-3410571496536338645/36893488147419103232",
+      "-54546963019854037783/590295810358705651712"
+    ],
+    "a1_k1_constant_resistance": [
+      "-12826868886265871101/1180591620717411303424",
+      "-3197373104857638431/295147905179352825856"
+    ],
+    "a1_k1_reciprocal_resistance": [
+      "-4859098737949329904193630259/1453257556556930613248000000000",
+      "-18946809221789820632286025839/5813030226227722452992000000000"
+    ],
+    "a1_k2_constant_resistance": [
+      "-57786198384928675/9223372036854775808",
+      "-7355270711046806585/1180591620717411303424"
+    ],
+    "a1_k2_reciprocal_resistance": [
+      "-6248814819433937148631118391/2906515113113861226496000000000",
+      "-3064761880006753478298698617/1453257556556930613248000000000"
+    ],
+    "a0_k0_constant_physical": [
+      "-609651967924199127395/1180591620717411303424",
+      "-609540255255985361613/1180591620717411303424"
+    ],
+    "a0_k0_reciprocal_physical": [
+      "-33904014636326608229/295147905179352825856",
+      "-33896429078088129819/295147905179352825856"
+    ],
+    "a0_k1_constant_physical": [
+      "-9989926974288587575/1180591620717411303424",
+      "-4991871522126073097/590295810358705651712"
+    ],
+    "a0_k1_reciprocal_physical": [
+      "-1511776777657530459/590295810358705651712",
+      "-2921217078938609063/1180591620717411303424"
+    ],
+    "a0_k2_constant_physical": [
+      "-3911649049062541527/1180591620717411303424",
+      "-3900241807650209175/1180591620717411303424"
+    ],
+    "a0_k2_reciprocal_physical": [
+      "-669635389207050739/590295810358705651712",
+      "-320456087399996283/295147905179352825856"
+    ],
+    "a1_k0_constant_physical": [
+      "-449568077108288439039/1180591620717411303424",
+      "-56193316371811198333/147573952589676412928"
+    ],
+    "a1_k0_reciprocal_physical": [
+      "-97410657376397719491/1180591620717411303424",
+      "-24329611330847701291/295147905179352825856"
+    ],
+    "a1_k1_constant_physical": [
+      "-12500715741084127589/1180591620717411303424",
+      "-12497804863125409967/1180591620717411303424"
+    ],
+    "a1_k1_reciprocal_physical": [
+      "-3838199003176783149/1180591620717411303424",
+      "-934803132164696109/295147905179352825856"
+    ],
+    "a1_k2_constant_physical": [
+      "-6698168759823401263/1180591620717411303424",
+      "-6616728196000814107/1180591620717411303424"
+    ],
+    "a1_k2_reciprocal_physical": [
+      "-1118321989562735451/590295810358705651712",
+      "-2206160357846172245/1180591620717411303424"
+    ],
+    "a0_k1_constant_resistance__wide": [
+      "-8421312144816351899/1180591620717411303424",
+      "-4153172694996742819/590295810358705651712"
+    ],
+    "a0_k1_constant_resistance__steep": [
+      "-8763991258839991767/1180591620717411303424",
+      "-8650493043268524853/1180591620717411303424"
+    ],
+    "a0_k1_constant_resistance__wide_steep": [
+      "-13199053736781686523/1180591620717411303424",
+      "5215066507746549033/1180591620717411303424"
+    ],
+    "a1_k2_reciprocal_physical__wide": [
+      "12021865700694607959/1180591620717411303424",
+      "758228448077907827/73786976294838206464"
+    ],
+    "a1_k2_reciprocal_physical__steep": [
+      "18609894648168835883/1180591620717411303424",
+      "4676640709001617695/295147905179352825856"
+    ],
+    "a1_k2_reciprocal_physical__wide_steep": [
+      "13123765796895196785/295147905179352825856",
+      "35396658453231509557/590295810358705651712"
+    ]
+  },
+  "receipt_sha256": {
+    "r1_a0_k0_constant_physical_grundler.json": "de000264c1461343a0a98ee681b55f842442b75ce2532d21b427bb14f885cfe6",
+    "r1_a0_k0_constant_physical_hermite.json": "f53ec4989de9cccf8390b59aeef0e0c0dbbf02a79823d16d101f372c29165df8",
+    "r1_a0_k0_constant_resistance_hermite.json": "f11b2891c7761ba33b38093f98a51ba396f00836e96252df8376b3c2b23bb583",
+    "r1_a0_k0_constant_resistance_grundler.json": "69d3f3654fa08b20319dcabe1618fd88843dece93ecd6de4c15828ec3111a2c4",
+    "r1_a0_k0_reciprocal_physical_grundler.json": "82aa7c12e8ffbebd126af1228b0172fe145d10eaa9cc30b15500cca0abef9b0f",
+    "r1_a0_k0_reciprocal_physical_hermite.json": "c511bbed6d50d1b6db5958ed5ccf2f3d52dcadc64d75445e1c7b4735dd1c44cf",
+    "r1_a0_k0_reciprocal_resistance_hermite.json": "e6a39468e1bf1977d3a3743017fd87b918c5f471902a9fea441af5ac799154ae",
+    "r1_a0_k0_reciprocal_resistance_grundler.json": "79086ab975cfd21b6b5496721924488e9351a760a664973d5f587cad2477ca4c",
+    "r1_a0_k1_constant_physical_grundler.json": "234cfd8718ecef3e7294faaba20c23ec6a900a1e68c29deacaea479ef196855b",
+    "r1_a0_k1_constant_physical_hermite.json": "3c1653d61236e864b817b20cbe49661c0f2b13fb4566c71ba22ccef0307ed480",
+    "r1_a0_k1_constant_resistance_hermite.json": "c2e789e249819c3652cb4f2c01014c41211e0a28d0946bec1e4db433a6b45670",
+    "r1_a0_k1_constant_resistance_grundler.json": "bac9e47427258a7ce197a0679680614cc70b12cc6b23ea3583b8d388c8f139a0",
+    "r1_a0_k1_reciprocal_physical_grundler.json": "83aa407fa383515327c35745e99309334c8cd6e4fbb2a4f95d016652c6ca669e",
+    "r1_a0_k1_reciprocal_physical_hermite.json": "234aeb953e032458d81f387a85478a0a7d4bea65310896bc12440d716e0ecdb0",
+    "r1_a0_k1_reciprocal_resistance_hermite.json": "e0aaebd9ae050b4c169134e740c0ed440137d6ff6b5dbc23f1705813d565de9e",
+    "r1_a0_k1_reciprocal_resistance_grundler.json": "1277371cb2d1dc3b34cb9dab65e67eece49a5d948556f74f94693b198c848461",
+    "r1_a0_k2_constant_physical_grundler.json": "93d5338fc12d631443618e7b467ed0bc2cadefbf15d214133b9b31d719b24a76",
+    "r1_a0_k2_constant_physical_hermite.json": "c873fb60f7d9199ac5df67d306166dfe9470a69b1bedf1e547d776c68b55ac85",
+    "r1_a0_k2_constant_resistance_hermite.json": "4083a366ffc04a010354034c29464d700c8e870012e05893fc34f54a9c572e2f",
+    "r1_a0_k2_constant_resistance_grundler.json": "9dbf77d6c7b69c3c94da4f380f32efaa1cae51b004fb12cb0de586d85b03e7f9",
+    "r1_a0_k2_reciprocal_physical_grundler.json": "8b57c48fe6dbf9ca444930708099b63d35e847138542734c8554d9aa8d29ce79",
+    "r1_a0_k2_reciprocal_physical_hermite.json": "18b4457e3835c476913fbc3ad3d4ba9aa5606bdb1fd0a2a5b4517189e95e9516",
+    "r1_a0_k2_reciprocal_resistance_hermite.json": "fc4623b0ade1eab6fb2ec9cc921f0019a4b40bdb5c0d3ea28e3548508d30fa35",
+    "r1_a0_k2_reciprocal_resistance_grundler.json": "e909bdb1579f668fe9e5acff81175f160dc6c6325419410145b370f50915ae73",
+    "r1_a1_k0_constant_physical_grundler.json": "d005ab5e4e2de688ab70da12ab0861198f9f0876318781e4bc63a19a59e300d1",
+    "r1_a1_k0_constant_physical_hermite.json": "2dd03fc888b9ffe914f83350afb08292b3b34d812b8f21d7b7406dc4dbceeeb5",
+    "r1_a1_k0_constant_resistance_hermite.json": "ea77e2cfbbda02fb30d74ea89c2fa2a98d693e122535bc0b2b59d47bf81ff599",
+    "r1_a1_k0_constant_resistance_grundler.json": "37c893fe15ab09564b8bdf5fa5f6cfab12dd3b932b8cf8eae7b271b7dbe2dc17",
+    "r1_a1_k0_reciprocal_physical_grundler.json": "5f3c1838325d84559d01e46d49a33e57bcd9c8777355ea605bd144e34e66b409",
+    "r1_a1_k0_reciprocal_physical_hermite.json": "c7807cbfcd31e6cc590b824dc6870fac6202e3d72864cae9a379a50a5faf008b",
+    "r1_a1_k0_reciprocal_resistance_hermite.json": "1e98e252aa1caa6d06b30f3486a6d94bd4893524cb048af02e509530a7b19d03",
+    "r1_a1_k0_reciprocal_resistance_grundler.json": "04f8508eb24fa8afe8850b387d018f2f4b671f28638844e4e9a48454af6e10e0",
+    "r1_a1_k1_constant_physical_grundler.json": "d12bc4296aa6412e447db0514b4d05b776b5f0b415b01fb2996fddf7206d9b65",
+    "r1_a1_k1_constant_physical_hermite.json": "88d0cb4fde57543946155b4ea3ec6b17c79f591bfc6c9d96b92e367a96948d67",
+    "r1_a1_k1_constant_resistance_hermite.json": "62e045464ada489060787fc43b01f0086a9a3cbf35498afd50b22b830b7c4907",
+    "r1_a1_k1_constant_resistance_grundler.json": "4c93e3a0b6bd3c7a417010fdd455c64a458e6ac4ea7b21df407e7598d539f1ce",
+    "r1_a1_k1_reciprocal_physical_grundler.json": "18229f86ddded08a0b99c3a3febe6fc3d6e2a49ae7ab46661a74d09b145d073f",
+    "r1_a1_k1_reciprocal_physical_hermite.json": "916ea64394fb33e68cab25b7459776a140e6ba689b683ebd0709930315ffdcad",
+    "r1_a1_k1_reciprocal_resistance_hermite.json": "cbca0c4c0ad347bc2b73655c9cfcc9a3ce62bf24c4e886760c8dd8a1bcc3e3bf",
+    "r1_a1_k1_reciprocal_resistance_grundler.json": "286d265d1cb180dc800db38643824bdd8516fbe035cbfb2b04939214bfdc90ef",
+    "r1_a1_k2_constant_physical_grundler.json": "f31938d7b71e8e2987a43400277890edbad449da2abc30930a71af10fa628ed6",
+    "r1_a1_k2_constant_physical_hermite.json": "1c990d289aff616a8c3c4eaaa8a4acf7b7434a7590447c77bd3b975f60cf6276",
+    "r1_a1_k2_constant_resistance_hermite.json": "5a36ce6e92837ce4f17d2a45f792237e3fb27c811b9e0f78b3fc1fcdc3df7f78",
+    "r1_a1_k2_constant_resistance_grundler.json": "ad1aa7813619877cc87f6b4b4f86d9e996bd4d997a58038cbbc8c6c284c16e3f",
+    "r1_a1_k2_reciprocal_physical_grundler.json": "910394a24b13357881546e0d5074ff502e1d5a8a5bb65e31e1bf0c08ea46f93e",
+    "r1_a1_k2_reciprocal_physical_hermite.json": "09f0ec187f456093ce1104bbe56c586d202ae762de027ab0487594d60d91d65d",
+    "r1_a1_k2_reciprocal_resistance_hermite.json": "9c946e64b58d4529c33d70dcccaad43bfc444884066b342302575155990feafd",
+    "r1_a1_k2_reciprocal_resistance_grundler.json": "5d2b978ff65a23ce385b267b6d0ac4d9a9dfb4eaf75a54bdd2957328f51a3241",
+    "r1_a0_k1_constant_resistance__wide_grundler.json": "a648f1e973877d3e5f5fd1553c8175651ef65fa738f88ba62dd5f976ba7f182a",
+    "r1_a0_k1_constant_resistance__wide_hermite.json": "d09a8160ad672c8c448d64287211fd8b034b3b8d3096226cd15b296889a20164",
+    "r1_a0_k1_constant_resistance__steep_hermite.json": "e37c06fb6e5f786ee604591d348b52ee68e6646b8215b2688bdc316d63e2366d",
+    "r1_a0_k1_constant_resistance__steep_grundler.json": "3fa9ecca179abf67a9c0b6fef099905e1f754a94491ef5616702f32be5584ca9",
+    "r1_a0_k1_constant_resistance__wide_steep_grundler.json": "d34e7fa31c59c75c644798e1e9611462f689856edbf2a009c59dfe76f8ea5725",
+    "r1_a0_k1_constant_resistance__wide_steep_hermite.json": "cd89800d8833a208027ec60d092b313a20a0d21a6c3e1951a136a6adcb3d2f30",
+    "r1_a1_k2_reciprocal_physical__wide_hermite.json": "a5dcf1c1462d4be9bbd091afb9767a16f1bf784decadb3eed53f63975190e6bb",
+    "r1_a1_k2_reciprocal_physical__wide_grundler.json": "10df3eed87448a3a0e943d175df60faf93660f17750610f9e6bbe1704b685f84",
+    "r1_a1_k2_reciprocal_physical__steep_grundler.json": "142dc52d2af27be819b947079be5ed99e6dbee2074781b21c2ece810cfbf270f",
+    "r1_a1_k2_reciprocal_physical__steep_hermite.json": "11e9247f08c0e1e7cd98493fa2ae98524a3f3b2cea04c41dd7627c9cd1406b08",
+    "r1_a1_k2_reciprocal_physical__wide_steep_hermite.json": "c15ba3c380a8700e1e03254981e3dc9913b87a9a553466bc2faeafcebc071390",
+    "r1_a1_k2_reciprocal_physical__wide_steep_grundler.json": "8b8eea33eea6506b692cc0ff6de4de0dd93d90878f6cf2b229c693f2491f6c9f",
+    "r2_a0_k1_constant_resistance__wide_steep_hermite.json": "a41cabb8777f1170f7e1ffac4afe718a306b28b3a5bd63f20758b9fc0ff4fcf7",
+    "r2_a0_k1_constant_resistance__wide_steep_grundler.json": "3e8492277a8885f4d0ba474c91e8df33adba931d57067f5be8db026aef610866",
+    "r2_a1_k2_reciprocal_physical_hermite.json": "efe46df76d155388e2123d52803fb041323185a19a20bf76788df207ed26bb5d",
+    "r2_a1_k2_reciprocal_physical_grundler.json": "17fb619302faf64353acf5a91e2be51e91bbe6d582a6dd5308c74aab8788c5f6",
+    "r2_a1_k2_reciprocal_physical__wide_steep_grundler.json": "7c46c24aa73bcb8c2fde8168a9e35c23e322b4b7548ea751b263c0f25f6d6e73",
+    "r2_a1_k2_reciprocal_physical__wide_steep_hermite.json": "d7735199030cc14a33bb2f3019b65f2c547c133dfb061710234dd12cd3117696",
+    "r2_a0_k1_constant_resistance_grundler.json": "bac144f09bcb1e37371e35dea5e1dc5136e3e69f8e6331ba05a3843ac468b8d0",
+    "r2_a0_k1_constant_resistance_hermite.json": "ad253ba508fa77511050a599396f67de166f0c1bd976ca9701d6ad125aa8a1ad",
+    "r3_a1_k2_reciprocal_physical_grundler.json": "4519dfa8fea1f70e2f9527ad49f841d2ca2dbc2d373cc58b63dcfe3e0b77b52d",
+    "r3_a1_k2_reciprocal_physical_hermite.json": "9ecc0986359540a8ae77c41ad578614ae7bf37ea907b6cc78b92596947961ded",
+    "r3_a1_k2_reciprocal_physical__wide_steep_hermite.json": "123214b85fc64e4c37cb635e2ea95d237a17801ebd32abde4daf8b6987bb8a9b",
+    "r3_a1_k2_reciprocal_physical__wide_steep_grundler.json": "3a3eeac0360fa1758698f6866000cde6b3af0d2ffdfa5739531b81cb3eaf319f",
+    "r3_a0_k1_constant_resistance_hermite.json": "20422b40af2c8ee9256c2317223f1307fec8667b640a32b4dfa47da5ed1990cb",
+    "r3_a0_k1_constant_resistance_grundler.json": "ac2aeb8c28f06ed36ccef24e96023e72e1666a88a6732d05be673819982617fd",
+    "r3_a0_k1_constant_resistance__wide_steep_grundler.json": "0655c6a995293fb881aa5b2134f8f5aa37cdba1f76e116292629a169ffdd189f",
+    "r3_a0_k1_constant_resistance__wide_steep_hermite.json": "fd43e8b88a6906de36d33cb2cf64871b54729be6fd7be66a5c371d16ff71df74"
+  }
+}

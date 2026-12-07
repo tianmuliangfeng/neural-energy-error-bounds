@@ -1,0 +1,29 @@
+{
+  "classification": "Retrospective timings on two previously solved development problems",
+  "completed_utc": "2026-12-07T02:15:44.549199+00:00",
+  "files": {
+    "batch_summary.csv": "922031707854e67bbc9f1171994574495191f4490c0c56bb481f50c7e7dc6940",
+    "case_summary.csv": "3130f4cbb10c9b87b473b1db8fc0272a42bd9fbd14e28c14a7e19b53f927cd3c",
+    "fields/dev_centered_matched.json": "1cc6ccd63b07e38e6a30af30e5422319639186c6216ea44395fc4e8a32a9f985",
+    "fields/dev_centered_primary.json": "163f9a03bebf89fb4e55a74e8d624fa366624dbeb4e3dcbb45c22c21b6cbb6fc",
+    "fields/dev_offcenter_matched.json": "1d5f31a7258ef3c079c5745a1965ff833704bd4987335a6755220235c305f970",
+    "fields/dev_offcenter_primary.json": "f06f48727203389435966022551c32b82dfbab58a9416fb8b4a6a01ec272f842",
+    "history/dev_centered_matched.json": "67d992a9cbd6a414742257821442fe63fab9c7308d77fb7074dac5fd0d9b3d4a",
+    "history/dev_centered_primary.json": "5ed38adce554ad32d229378d4708e9602f054d694ae642636030bf72bb06206d",
+    "history/dev_offcenter_matched.json": "d93ec743a934424928ccd86da2c1a2e46181dfaa0ca779760309c469bfff8983",
+    "history/dev_offcenter_primary.json": "399db04ff4362e457ab948b048f401894e809d0aa2d0566a067cc87a02d41469",
+    "reference_checks.csv": "5d26ef4d37ebc69ff944f2882389100d15f156aaf477fdee44616e00f31a6f28",
+    "runs.csv": "9889a0163438c71aa5d1f82873a403291d2629e7f47fbd0935b158be9caf131f",
+    "supplement_protocol.json": "3a8eb1329f58caa72f4acaa70921e053e84a2c085c9a8bac7c24ccff5c751a43",
+    "training/dev_centered.json": "cdf53036231187f977a5a5321e50613f051074ede46669bdb6495d1ca18701f1",
+    "training/dev_offcenter.json": "33bf0f7eee40b836c00da4dbe5ee773799814749a7b777bf54aa4ee1d9b12967",
+    "uncertainty.csv": "f184901889c20f60e6ea26384dab86787897a33fc822a7b20b802a091a28098a",
+    "weights/dev_centered.json": "5a3e5c642204e543a888e044dc1cf0f7aba5327f77fb0df173a77af2e3f7d8d3",
+    "weights/dev_offcenter.json": "8b8f422592db299fff379036136ca8f976530ea8fd14df00d523fb46dc031204"
+  },
+  "main_lock_sha256": "c6b17b439361ce24b5b7804b97093ef1cce71689468118dc6d226a12602a07fb",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.7",
+  "started_utc": "2026-12-07T02:14:23.387966+00:00",
+  "supplement_script_sha256": "18ec5e47674eeb912b143e8966c16d51ca9487724f98aa8e7114722afa3fe006"
+}

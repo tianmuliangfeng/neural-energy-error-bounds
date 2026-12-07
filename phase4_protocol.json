@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "model_training_kappas": ["1/2", "2", "4"],
+  "development_kappas": ["1/10", "1", "10", "100"],
+  "holdout_kappas": ["1/5", "3", "30"],
+  "loads": ["constant", "linear_y", "split_y"],
+  "absolute_tolerance": "3/200",
+  "maximum_effectivity": 2,
+  "factor2_stop": "upper_sq <= (3/200)^2 and upper_sq <= 4*lower_sq",
+  "online_reference_access": false,
+  "holdout_policy": "Use all nine distinct (kappa,load) pairs once the development-selected solver, baseline, benchmark and protocol are frozen. No tuning or selection on the holdout. Keep repeated timings grouped by the same nine PDE cases.",
+  "verification": "Compare every online certificate with the complete outward-rounded interval from reference_2d.energy_bounds(kappa,load), shifted by the primal functional of the returned trial. Independently recompute the predicted trial functional. Check that training, development and holdout material sets are disjoint.",
+  "robustness_case": "On development kappa=10 and split_y, alter the prediction's lowest left interior primal bubble by +1/128, then also test a +1/4 perturbation. A correct procedure must preserve enclosure and may decline to certify. No perturbed case enters benchmark timing.",
+  "timing": "Retain raw ordered paired repeats and all measured components. Compare methods only within the same dataset, cache regime and complete paired replicate. Count failure as a failure and report the fallback where used.",
+  "methods": ["candidate", "global", "global_lean", "direct_p"],
+  "regimes": ["single", "batch", "reuse"],
+  "repetitions": 4,
+  "inputs_to_freeze": ["phase4_protocol.json", "phase4_solver.py", "phase4_residual.py", "phase4_bench.py", "phase4_audit.py"]
+}

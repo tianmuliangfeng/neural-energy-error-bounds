@@ -1,0 +1,257 @@
+{
+  "study": "Reviewer-requested completion of the 15-second high-leaf sensitivity comparison. The previous four cases are retained as a separate measurement batch.",
+  "registered_utc": "2026-12-07T12:49:23.024491+00:00",
+  "primary_protocol_sha256": "82a8131c43bb4f55a4c9dd5cb9042ed373543245a6031f9b21d94c4028d6a277",
+  "supplemental_protocol_sha256": "75a3d9068cec21b8720dfa46462e95bda76b14387a7af1b2fe7a39fd89b0d3ec",
+  "original_sensitivity_audit_sha256": "6882d8600c80dcc0cb1bb14d01d5838ac921a8e327ed56c062b649e4f0e059d9",
+  "implementation_lock_sha256": "d7d4de69e1cf615db0e7b42f1ccfc09a5fd2dfd71fff5bb3c7e5005de9c3a638",
+  "cases": {
+    "a0_k0_constant_physical": "6a3db4950d2841f2817a57758b93f5342e2f3207cba45e7aa5d8ea840d3d3cfc",
+    "a0_k0_constant_resistance": "079c4a02e92f4722c7f058cb910fc2be0b1a41dcc48698b706438ef22a133715",
+    "a0_k0_reciprocal_physical": "ce16e0d8e9931d0198f228a4304fdbdef42b64efaadafe31392314ab017cd928",
+    "a0_k0_reciprocal_resistance": "6b025428e7eb7725fe4108c5e3a114b30bdb7fbcc9b6f2513aa23780285b9d09",
+    "a0_k1_constant_physical": "0dd2820bf66f00c440a42682e981988f6c9d761f5d817aeb654249b34110b4c3",
+    "a0_k1_reciprocal_physical": "986d1fed97903591a882f2ae917e9dc95e164287163e1bcb8fb3fe03aa072e4b",
+    "a0_k1_reciprocal_resistance": "59e730e82f9543ad741fff3aa6d426eaf5c68943cd593ddb868c57f0684a217b",
+    "a0_k2_constant_physical": "d83c3376226047fe0a969770fae6b14b98b67f53c06f3891532152a7a17a9bea",
+    "a0_k2_constant_resistance": "ca37f7c4ed994bfe6c83d21eb4caca747374c00890e2a603c6d4d6f7a7498df0",
+    "a0_k2_reciprocal_physical": "19bb4a0247ff8a39d781d2c5aa0eb9a703a8ca4b18626d8e42613a488df3417b",
+    "a0_k2_reciprocal_resistance": "74bc496ff20fe18795af0af912c023fa7a2bdca00781e998274f29226a44e5f9",
+    "a1_k0_constant_physical": "b1254f8909b5c33eab0c606f2dc9482404632453143bb7d541321687a8436fe1",
+    "a1_k0_constant_resistance": "3e2036cecfd5a56ed4d1f84c13ae09e6e20c9cd83642bf8edf05635d6e81ea09",
+    "a1_k0_reciprocal_physical": "fbf39c38e0d628c413251f2ca1037263fb8288c492589a33fff7686aadab755f",
+    "a1_k0_reciprocal_resistance": "3fd2a5bbc9065b4cf5cf3b9db3fc9b0edae0c923d60c33ebcf2111e73924ba07",
+    "a1_k1_constant_physical": "663099873a05e49fa97ed32568b9b03deef8da1854a76f1085fc005e65e5ce57",
+    "a1_k1_constant_resistance": "3827241cb5454268724a5d581eaabccc87cec619da21c5b7acb293e127bf39f1",
+    "a1_k1_reciprocal_physical": "1717df45096bb56cc75e28ffd6b2e7c64d013f2c9b9bd93003dac7bf8b280a2c",
+    "a1_k1_reciprocal_resistance": "61edcb5983cbba9c59f5946f3ec5420ab564bf8011502061ded45156947556b3",
+    "a1_k2_constant_physical": "018e4328d2fd216b736902c29ffb83bbeb560de6ad7df8e00557e28f1e1544de",
+    "a1_k2_constant_resistance": "1b9c5bcc1c6b6910d47922ceb9c890aa4dda832a96220c7c72e707920b00109e",
+    "a1_k2_reciprocal_resistance": "1672b936e303a3278fe30ec521a03f06151096be51c284f98e3aafac09b31ba4",
+    "a0_k1_constant_resistance__wide": "ed2217e043921d18569229a6075d817e01208e1b6788fbb635026e368e4dbc6c",
+    "a0_k1_constant_resistance__steep": "fff6cdfe28cf6abd270146f00f33a43a9c9f501e39299d6320edc8984f2b83f8",
+    "a1_k2_reciprocal_physical__wide": "1f1a6a8c6aee9f64389fa43c1a9a7897d74f3a0772291858fa77a5ee350337ec",
+    "a1_k2_reciprocal_physical__steep": "ef1799780abc74befc59ec15949ec72f01b4e9730b3de76636798a674a1d5583"
+  },
+  "targets": [
+    "1/8",
+    "1/64",
+    "1/1000",
+    "1/10000"
+  ],
+  "seconds_per_sweep": 15,
+  "leaf_guard": 131072,
+  "rounds": 1,
+  "schedule": [
+    [
+      "a0_k0_constant_physical",
+      "grundler"
+    ],
+    [
+      "a0_k0_constant_physical",
+      "hermite"
+    ],
+    [
+      "a0_k0_constant_resistance",
+      "hermite"
+    ],
+    [
+      "a0_k0_constant_resistance",
+      "grundler"
+    ],
+    [
+      "a0_k0_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      "a0_k0_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      "a0_k0_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      "a0_k0_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      "a0_k1_constant_physical",
+      "grundler"
+    ],
+    [
+      "a0_k1_constant_physical",
+      "hermite"
+    ],
+    [
+      "a0_k1_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      "a0_k1_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      "a0_k1_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      "a0_k1_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      "a0_k2_constant_physical",
+      "hermite"
+    ],
+    [
+      "a0_k2_constant_physical",
+      "grundler"
+    ],
+    [
+      "a0_k2_constant_resistance",
+      "grundler"
+    ],
+    [
+      "a0_k2_constant_resistance",
+      "hermite"
+    ],
+    [
+      "a0_k2_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      "a0_k2_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      "a0_k2_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      "a0_k2_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      "a1_k0_constant_physical",
+      "hermite"
+    ],
+    [
+      "a1_k0_constant_physical",
+      "grundler"
+    ],
+    [
+      "a1_k0_constant_resistance",
+      "grundler"
+    ],
+    [
+      "a1_k0_constant_resistance",
+      "hermite"
+    ],
+    [
+      "a1_k0_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      "a1_k0_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      "a1_k0_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      "a1_k0_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      "a1_k1_constant_physical",
+      "hermite"
+    ],
+    [
+      "a1_k1_constant_physical",
+      "grundler"
+    ],
+    [
+      "a1_k1_constant_resistance",
+      "grundler"
+    ],
+    [
+      "a1_k1_constant_resistance",
+      "hermite"
+    ],
+    [
+      "a1_k1_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      "a1_k1_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      "a1_k1_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      "a1_k1_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      "a1_k2_constant_physical",
+      "hermite"
+    ],
+    [
+      "a1_k2_constant_physical",
+      "grundler"
+    ],
+    [
+      "a1_k2_constant_resistance",
+      "grundler"
+    ],
+    [
+      "a1_k2_constant_resistance",
+      "hermite"
+    ],
+    [
+      "a1_k2_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      "a1_k2_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      "a0_k1_constant_resistance__wide",
+      "grundler"
+    ],
+    [
+      "a0_k1_constant_resistance__wide",
+      "hermite"
+    ],
+    [
+      "a0_k1_constant_resistance__steep",
+      "hermite"
+    ],
+    [
+      "a0_k1_constant_resistance__steep",
+      "grundler"
+    ],
+    [
+      "a1_k2_reciprocal_physical__wide",
+      "grundler"
+    ],
+    [
+      "a1_k2_reciprocal_physical__wide",
+      "hermite"
+    ],
+    [
+      "a1_k2_reciprocal_physical__steep",
+      "hermite"
+    ],
+    [
+      "a1_k2_reciprocal_physical__steep",
+      "grundler"
+    ]
+  ],
+  "budget_rule": "Fresh isolated worker, single serial sweep for all four targets, cumulative elapsed time from same integration entry point as primary. Use existing soft fifteen-second deadline and record actual overshoot.",
+  "comparison": "Use all remaining 22 trained and four perturbed inputs. Archive every outcome in registered order, including misses. Compare each result by exact intersection with the primary data; report the two batches and their union separately."
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "4ee9f65c17fd54b3f0398bd99e7cd93f70c5904a",
+  "git_blobs": {
+    "LICENSE": "8cb099d11a550d0fdc1fabe309d869abd5833226",
+    "release/VALIDATION.md": "4180bd45afb987dc6b47dcee72cc1d3442925079",
+    "Code/Function-Space-Bounds-for-NN/experiments/pde_revision_20261112/residual_kernel.cpp": "dc472a61133c718beb3a7e612b46038ed5a15a77",
+    "Code/Function-Space-Bounds-for-NN/experiments/pde_revision_20261112/poisson_model/network.txt": "2de40448adf1624e83550578bb5adcd1178eabc1",
+    "Code/Function-Space-Bounds-for-NN/experiments/pde_revision_20261112/cdr_model/network.txt": "39467d69cef392bfb0d09bf88beaaf204bf888d7",
+    "Code/Function-Space-Bounds-for-NN/experiments/pde_revision_20261112/validation/replay-1024.json": "74d89ccd961ed97d4d215f587738af5f636f0fe1",
+    "Code/Function-Space-Bounds-for-NN/experiments/pde_revision_20261112/validation/full-replay/cdr-maxgap.csv": "4c73846625e0cb3f5e7da942a298851b95eed5bf",
+    "Code/Function-Space-Bounds-for-NN/experiments/pde_revision_20261112/validation/full-replay/cdr-uniform.csv": "fb447c57c64b8745ca076531a84c16132656cd58",
+    "Code/Function-Space-Bounds-for-NN/experiments/pde_revision_20261112/validation/full-replay/poisson-maxgap.csv": "ed6fa2df135505bd1e65b1d5e9d8ab793e22f766",
+    "Code/Function-Space-Bounds-for-NN/experiments/pde_revision_20261112/validation/full-replay/poisson-uniform.csv": "f52c0333813a28c10d6bda54bebfc8b9be8cfeff"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "commit": "4ee9f65c17fd54b3f0398bd99e7cd93f70c5904a",
+  "source_sha256_lf": "ada826d88a8b8cba06c6f8414541877c2cf7c5509511f10c376557a9b94ef19e",
+  "compiler": "g++.exe (Rev7, Built by MSYS2 project) 16.2.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "executable_sha256": "984b780b30b8651a904244f14b71896d29c7110644c64e3a98796256cd1d861c",
+  "cases": [
+    {
+      "case": "poisson",
+      "policy": "maxgap",
+      "leaf_cap": 1024,
+      "matching_records": 6,
+      "model_sha256_lf": "cf36e8cab4be35ca0ae6c3d1fc32a6afd6cda732fc2cf22ab992d037333ad9d8",
+      "reference_history_sha256_lf": "b830791ddca436fca00bef8c250d6c46e2b529af505204ce218e389cd32cf66c",
+      "checked_fields": [
+        "leaves",
+        "evaluations",
+        "lower",
+        "upper",
+        "gap"
+      ],
+      "terminal": {
+        "leaves": "1024",
+        "evaluations": "1365",
+        "lower": "0",
+        "upper": "87644327898762971071055269521256962943205/1393796574908163946345982392040522594123776",
+        "gap": "87644327898762971071055269521256962943205/1393796574908163946345982392040522594123776"
+      },
+      "process_seconds": 5.2955657000420615
+    },
+    {
+      "case": "poisson",
+      "policy": "uniform",
+      "leaf_cap": 1024,
+      "matching_records": 6,
+      "model_sha256_lf": "cf36e8cab4be35ca0ae6c3d1fc32a6afd6cda732fc2cf22ab992d037333ad9d8",
+      "reference_history_sha256_lf": "391251ce74b815efd34656ec696d5ad88465a40cfbb36c0532c3f5b72e694490",
+      "checked_fields": [
+        "leaves",
+        "evaluations",
+        "lower",
+        "upper",
+        "gap"
+      ],
+      "terminal": {
+        "leaves": "1024",
+        "evaluations": "1365",
+        "lower": "0",
+        "upper": "87644327898762971071055269521256962943205/1393796574908163946345982392040522594123776",
+        "gap": "87644327898762971071055269521256962943205/1393796574908163946345982392040522594123776"
+      },
+      "process_seconds": 5.352226499933749
+    },
+    {
+      "case": "cdr",
+      "policy": "maxgap",
+      "leaf_cap": 1024,
+      "matching_records": 6,
+      "model_sha256_lf": "41a445357e24d10e65b228b00550e7cd227276d85a41e474bf1dad8df0e8b9c8",
+      "reference_history_sha256_lf": "20aa97cb3640a26d129690aeb653b31f2a0ca3498fd85fa98660f0a3d9fd4b81",
+      "checked_fields": [
+        "leaves",
+        "evaluations",
+        "lower",
+        "upper",
+        "gap"
+      ],
+      "terminal": {
+        "leaves": "1024",
+        "evaluations": "1365",
+        "lower": "0",
+        "upper": "351258866112679489604617138744700041794865/5444517870735015415413993718908291383296",
+        "gap": "351258866112679489604617138744700041794865/5444517870735015415413993718908291383296"
+      },
+      "process_seconds": 6.103735100012273
+    },
+    {
+      "case": "cdr",
+      "policy": "uniform",
+      "leaf_cap": 1024,
+      "matching_records": 6,
+      "model_sha256_lf": "41a445357e24d10e65b228b00550e7cd227276d85a41e474bf1dad8df0e8b9c8",
+      "reference_history_sha256_lf": "0c9dac70706cf9a1a78fd2fef020726b721f120ccb8a683240d563becc41e4d7",
+      "checked_fields": [
+        "leaves",
+        "evaluations",
+        "lower",
+        "upper",
+        "gap"
+      ],
+      "terminal": {
+        "leaves": "1024",
+        "evaluations": "1365",
+        "lower": "0",
+        "upper": "1416149158051571699466774008958204349058273/21778071482940061661655974875633165533184",
+        "gap": "1416149158051571699466774008958204349058273/21778071482940061661655974875633165533184"
+      },
+      "process_seconds": 7.34602569998242
+    }
+  ]
+}

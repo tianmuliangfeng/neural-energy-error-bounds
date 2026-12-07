@@ -1,0 +1,17 @@
+a_right_over_a_left,m,basis_cases,held_out_mixtures,jump_rank,directions_missing_with_2y_minus_1,y2_coefficient_for_cubic_witness,flux_recovery,arithmetic
+1/10,2,1,1,1,0,,exact,rational coefficients
+1/10,3,2,1,2,1,27/22,exact,rational coefficients
+1/10,4,3,1,3,2,27/22,exact,rational coefficients
+1/10,5,4,1,4,3,27/22,exact,rational coefficients
+1,2,1,1,0,0,,exact,rational coefficients
+1,3,2,1,0,0,0,exact,rational coefficients
+1,4,3,1,0,0,0,exact,rational coefficients
+1,5,4,1,0,0,0,exact,rational coefficients
+10,2,1,1,1,0,,exact,rational coefficients
+10,3,2,1,2,1,-27/22,exact,rational coefficients
+10,4,3,1,3,2,-27/22,exact,rational coefficients
+10,5,4,1,4,3,-27/22,exact,rational coefficients
+100,2,1,1,1,0,,exact,rational coefficients
+100,3,2,1,2,1,-297/202,exact,rational coefficients
+100,4,3,1,3,2,-297/202,exact,rational coefficients
+100,5,4,1,4,3,-297/202,exact,rational coefficients

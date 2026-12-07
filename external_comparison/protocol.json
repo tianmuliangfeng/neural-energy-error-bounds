@@ -1,0 +1,554 @@
+{
+  "registered_utc": "2026-12-07T10:48:42.655291+00:00",
+  "frozen_inputs": {
+    "a0_k0_constant_physical": {
+      "path": "completion/evidence/weights/a0_k0_constant_physical.json",
+      "sha256": "6a3db4950d2841f2817a57758b93f5342e2f3207cba45e7aa5d8ea840d3d3cfc",
+      "cohort": "trained"
+    },
+    "a0_k0_constant_resistance": {
+      "path": "completion/evidence/weights/a0_k0_constant_resistance.json",
+      "sha256": "079c4a02e92f4722c7f058cb910fc2be0b1a41dcc48698b706438ef22a133715",
+      "cohort": "trained"
+    },
+    "a0_k0_reciprocal_physical": {
+      "path": "completion/evidence/weights/a0_k0_reciprocal_physical.json",
+      "sha256": "ce16e0d8e9931d0198f228a4304fdbdef42b64efaadafe31392314ab017cd928",
+      "cohort": "trained"
+    },
+    "a0_k0_reciprocal_resistance": {
+      "path": "completion/evidence/weights/a0_k0_reciprocal_resistance.json",
+      "sha256": "6b025428e7eb7725fe4108c5e3a114b30bdb7fbcc9b6f2513aa23780285b9d09",
+      "cohort": "trained"
+    },
+    "a0_k1_constant_physical": {
+      "path": "completion/evidence/weights/a0_k1_constant_physical.json",
+      "sha256": "0dd2820bf66f00c440a42682e981988f6c9d761f5d817aeb654249b34110b4c3",
+      "cohort": "trained"
+    },
+    "a0_k1_constant_resistance": {
+      "path": "completion/evidence/weights/a0_k1_constant_resistance.json",
+      "sha256": "695e6cdef38c70683ac2cf5977750738dec5bc3ee08c757f6334972b7fba3bc4",
+      "cohort": "trained"
+    },
+    "a0_k1_reciprocal_physical": {
+      "path": "completion/evidence/weights/a0_k1_reciprocal_physical.json",
+      "sha256": "986d1fed97903591a882f2ae917e9dc95e164287163e1bcb8fb3fe03aa072e4b",
+      "cohort": "trained"
+    },
+    "a0_k1_reciprocal_resistance": {
+      "path": "completion/evidence/weights/a0_k1_reciprocal_resistance.json",
+      "sha256": "59e730e82f9543ad741fff3aa6d426eaf5c68943cd593ddb868c57f0684a217b",
+      "cohort": "trained"
+    },
+    "a0_k2_constant_physical": {
+      "path": "completion/evidence/weights/a0_k2_constant_physical.json",
+      "sha256": "d83c3376226047fe0a969770fae6b14b98b67f53c06f3891532152a7a17a9bea",
+      "cohort": "trained"
+    },
+    "a0_k2_constant_resistance": {
+      "path": "completion/evidence/weights/a0_k2_constant_resistance.json",
+      "sha256": "ca37f7c4ed994bfe6c83d21eb4caca747374c00890e2a603c6d4d6f7a7498df0",
+      "cohort": "trained"
+    },
+    "a0_k2_reciprocal_physical": {
+      "path": "completion/evidence/weights/a0_k2_reciprocal_physical.json",
+      "sha256": "19bb4a0247ff8a39d781d2c5aa0eb9a703a8ca4b18626d8e42613a488df3417b",
+      "cohort": "trained"
+    },
+    "a0_k2_reciprocal_resistance": {
+      "path": "completion/evidence/weights/a0_k2_reciprocal_resistance.json",
+      "sha256": "74bc496ff20fe18795af0af912c023fa7a2bdca00781e998274f29226a44e5f9",
+      "cohort": "trained"
+    },
+    "a1_k0_constant_physical": {
+      "path": "completion/evidence/weights/a1_k0_constant_physical.json",
+      "sha256": "b1254f8909b5c33eab0c606f2dc9482404632453143bb7d541321687a8436fe1",
+      "cohort": "trained"
+    },
+    "a1_k0_constant_resistance": {
+      "path": "completion/evidence/weights/a1_k0_constant_resistance.json",
+      "sha256": "3e2036cecfd5a56ed4d1f84c13ae09e6e20c9cd83642bf8edf05635d6e81ea09",
+      "cohort": "trained"
+    },
+    "a1_k0_reciprocal_physical": {
+      "path": "completion/evidence/weights/a1_k0_reciprocal_physical.json",
+      "sha256": "fbf39c38e0d628c413251f2ca1037263fb8288c492589a33fff7686aadab755f",
+      "cohort": "trained"
+    },
+    "a1_k0_reciprocal_resistance": {
+      "path": "completion/evidence/weights/a1_k0_reciprocal_resistance.json",
+      "sha256": "3fd2a5bbc9065b4cf5cf3b9db3fc9b0edae0c923d60c33ebcf2111e73924ba07",
+      "cohort": "trained"
+    },
+    "a1_k1_constant_physical": {
+      "path": "completion/evidence/weights/a1_k1_constant_physical.json",
+      "sha256": "663099873a05e49fa97ed32568b9b03deef8da1854a76f1085fc005e65e5ce57",
+      "cohort": "trained"
+    },
+    "a1_k1_constant_resistance": {
+      "path": "completion/evidence/weights/a1_k1_constant_resistance.json",
+      "sha256": "3827241cb5454268724a5d581eaabccc87cec619da21c5b7acb293e127bf39f1",
+      "cohort": "trained"
+    },
+    "a1_k1_reciprocal_physical": {
+      "path": "completion/evidence/weights/a1_k1_reciprocal_physical.json",
+      "sha256": "1717df45096bb56cc75e28ffd6b2e7c64d013f2c9b9bd93003dac7bf8b280a2c",
+      "cohort": "trained"
+    },
+    "a1_k1_reciprocal_resistance": {
+      "path": "completion/evidence/weights/a1_k1_reciprocal_resistance.json",
+      "sha256": "61edcb5983cbba9c59f5946f3ec5420ab564bf8011502061ded45156947556b3",
+      "cohort": "trained"
+    },
+    "a1_k2_constant_physical": {
+      "path": "completion/evidence/weights/a1_k2_constant_physical.json",
+      "sha256": "018e4328d2fd216b736902c29ffb83bbeb560de6ad7df8e00557e28f1e1544de",
+      "cohort": "trained"
+    },
+    "a1_k2_constant_resistance": {
+      "path": "completion/evidence/weights/a1_k2_constant_resistance.json",
+      "sha256": "1b9c5bcc1c6b6910d47922ceb9c890aa4dda832a96220c7c72e707920b00109e",
+      "cohort": "trained"
+    },
+    "a1_k2_reciprocal_physical": {
+      "path": "completion/evidence/weights/a1_k2_reciprocal_physical.json",
+      "sha256": "87400703aa556f474002f26b4a81a18f5a771892eee4fa2e8f3cb35dc4f72db9",
+      "cohort": "trained"
+    },
+    "a1_k2_reciprocal_resistance": {
+      "path": "completion/evidence/weights/a1_k2_reciprocal_resistance.json",
+      "sha256": "1672b936e303a3278fe30ec521a03f06151096be51c284f98e3aafac09b31ba4",
+      "cohort": "trained"
+    },
+    "a0_k1_constant_resistance__wide": {
+      "path": "external_comparison/stress_weights/a0_k1_constant_resistance__wide.json",
+      "sha256": "ed2217e043921d18569229a6075d817e01208e1b6788fbb635026e368e4dbc6c",
+      "cohort": "stress"
+    },
+    "a0_k1_constant_resistance__steep": {
+      "path": "external_comparison/stress_weights/a0_k1_constant_resistance__steep.json",
+      "sha256": "fff6cdfe28cf6abd270146f00f33a43a9c9f501e39299d6320edc8984f2b83f8",
+      "cohort": "stress"
+    },
+    "a0_k1_constant_resistance__wide_steep": {
+      "path": "external_comparison/stress_weights/a0_k1_constant_resistance__wide_steep.json",
+      "sha256": "f21e576c947f4a601f4dfbe31b50926748c77a0b5f73bda013066c9ba86652e0",
+      "cohort": "stress"
+    },
+    "a1_k2_reciprocal_physical__wide": {
+      "path": "external_comparison/stress_weights/a1_k2_reciprocal_physical__wide.json",
+      "sha256": "1f1a6a8c6aee9f64389fa43c1a9a7897d74f3a0772291858fa77a5ee350337ec",
+      "cohort": "stress"
+    },
+    "a1_k2_reciprocal_physical__steep": {
+      "path": "external_comparison/stress_weights/a1_k2_reciprocal_physical__steep.json",
+      "sha256": "ef1799780abc74befc59ec15949ec72f01b4e9730b3de76636798a674a1d5583",
+      "cohort": "stress"
+    },
+    "a1_k2_reciprocal_physical__wide_steep": {
+      "path": "external_comparison/stress_weights/a1_k2_reciprocal_physical__wide_steep.json",
+      "sha256": "96d675d3de136099bfde41d187a4c01787f34c53ab103b134013c91ae535d38e",
+      "cohort": "stress"
+    }
+  },
+  "upstream_commit": "4ee9f65c17fd54b3f0398bd99e7cd93f70c5904a",
+  "signed_functional": "int a*(vx^2+vy^2)-2*f*v dx dy, physical f throughout",
+  "thresholds_full_width": [
+    "1/8",
+    "1/64",
+    "1/1000",
+    "1/10000"
+  ],
+  "leaf_cap": 2048,
+  "seconds_per_method_per_weight": 15,
+  "time_stop": "soft wall deadline, atomic operations may finish; retain latest proven enclosure",
+  "counts": "separate live leaves, actual point evaluations, interval boxes and cumulative elapsed seconds",
+  "primary": "all 30 inputs, round 1; success iff exact rational endpoint gap <= requested width",
+  "timing_repeats": "two extra rounds on the two fixed parents and their wide_steep variants",
+  "timing": "sequential fresh worker for each cumulative coarse-to-fine sweep; report adapter time at checkpoint and cold whole sweep separately",
+  "comparisons": "report failure counts and last certified intervals; within-target paired ratios only where both succeed",
+  "schedule": [
+    [
+      1,
+      "a0_k0_constant_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k0_constant_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k0_constant_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k0_constant_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k0_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k0_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k0_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k0_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k1_constant_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k1_constant_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k1_constant_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k1_constant_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k1_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k1_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k1_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k1_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k2_constant_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k2_constant_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k2_constant_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k2_constant_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k2_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k2_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k2_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k2_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k0_constant_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k0_constant_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k0_constant_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k0_constant_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k0_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k0_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k0_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k0_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k1_constant_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k1_constant_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k1_constant_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k1_constant_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k1_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k1_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k1_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k1_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k2_constant_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k2_constant_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k2_constant_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k2_constant_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_resistance",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_resistance",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k1_constant_resistance__wide",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k1_constant_resistance__wide",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k1_constant_resistance__steep",
+      "hermite"
+    ],
+    [
+      1,
+      "a0_k1_constant_resistance__steep",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k1_constant_resistance__wide_steep",
+      "grundler"
+    ],
+    [
+      1,
+      "a0_k1_constant_resistance__wide_steep",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_physical__wide",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_physical__wide",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_physical__steep",
+      "grundler"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_physical__steep",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_physical__wide_steep",
+      "hermite"
+    ],
+    [
+      1,
+      "a1_k2_reciprocal_physical__wide_steep",
+      "grundler"
+    ],
+    [
+      2,
+      "a0_k1_constant_resistance__wide_steep",
+      "hermite"
+    ],
+    [
+      2,
+      "a0_k1_constant_resistance__wide_steep",
+      "grundler"
+    ],
+    [
+      2,
+      "a1_k2_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      2,
+      "a1_k2_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      2,
+      "a1_k2_reciprocal_physical__wide_steep",
+      "grundler"
+    ],
+    [
+      2,
+      "a1_k2_reciprocal_physical__wide_steep",
+      "hermite"
+    ],
+    [
+      2,
+      "a0_k1_constant_resistance",
+      "grundler"
+    ],
+    [
+      2,
+      "a0_k1_constant_resistance",
+      "hermite"
+    ],
+    [
+      3,
+      "a1_k2_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      3,
+      "a1_k2_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      3,
+      "a1_k2_reciprocal_physical__wide_steep",
+      "hermite"
+    ],
+    [
+      3,
+      "a1_k2_reciprocal_physical__wide_steep",
+      "grundler"
+    ],
+    [
+      3,
+      "a0_k1_constant_resistance",
+      "hermite"
+    ],
+    [
+      3,
+      "a0_k1_constant_resistance",
+      "grundler"
+    ],
+    [
+      3,
+      "a0_k1_constant_resistance__wide_steep",
+      "grundler"
+    ],
+    [
+      3,
+      "a0_k1_constant_resistance__wide_steep",
+      "hermite"
+    ]
+  ],
+  "generator_sha256": "8ce1158f83606edc12fd92f7e3d9cfae304bda40390349ca3a0a3696ef6f32f4"
+}

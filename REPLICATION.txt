@@ -1,0 +1,16 @@
+External comparison of certified integrals for frozen layered diffusion networks.
+
+Open external_comparison/README.md for results, external_comparison/paper_main.md
+for the original comparison and external_comparison/BUILD.md for build requirements.
+The revised high-leaf comparison retains four cases in extra_budget and adds
+26 in revision_budget. Both directories are under external_comparison.
+From this directory, audit the archived evidence without a compiler or network:
+  python -B external_comparison/reproduce.py --archived
+To rebuild both kernels and replay the 240 exact primary endpoint pairs:
+  python -B external_comparison/reproduce.py --all-fixed
+To remeasure on your machine, omit --all-fixed. The compiler or its numerical
+libraries may need downloading. The 10 pinned upstream files and license are included.
+This package reproduces the external integrator experiment. The original PDE-study
+tables and library provide its historical inputs and context.
+
+SHA256SUMS lists every other file relative to this directory.

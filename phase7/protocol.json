@@ -1,0 +1,19 @@
+{
+  "phase": 7,
+  "development": [["1/2", "2"], ["2/5", "2"]],
+  "cases": [
+    ["center_low", "1/2", "1/10"], ["center_10", "1/2", "10"], ["center_100", "1/2", "100"],
+    ["offset_low", "3/8", "1/10"], ["offset_10", "3/8", "10"], ["offset_100", "3/8", "100"]
+  ],
+  "load": "constant",
+  "absolute_tolerance": "3/200",
+  "network": {"degree": 6, "f_width": "1/1000000", "max_panels": 8192, "order": 12, "bits": 80, "strategy": "adaptive"},
+  "fem": {"max_cells": 16384, "max_steps": 24},
+  "diagnostics": {"degree": 8, "f_width": "1/100000000", "max_panels": 16384},
+  "rounds": 3,
+  "timing": "Three serial rounds. Rotate case order by two positions per round and route order by case index plus round index. Collect garbage before starting each request. Clear neural quadrature and PDE caches on every certification. FEM starts from the initial fitted mesh every time. Include input validation, fresh training when applicable, certified neural evaluation and any fallback solve inside a single monotonic wall-clock measurement. Exclude interpreter startup, independent reference, benchmarking output and serialization of the final field archive. Return a materialized field for FEM. Primary FEM needs only its certified upper bound. Report per-case medians and the median of per-round complete batch sums, including failures.",
+  "routes": "Frozen: read the exact prebuilt weight file; fresh: train the shallow initializer and both hidden layers, serialize and certify the newly frozen file. On above_tolerance or undecided immediately solve with cold FEM at the primary tolerance in the same measured request. Direct FEM: cold primary solve. Matched FEM: for successful certificates use the exact rational network upper_sq as the stopping target, not rounded U; cold solve in each round. Primary results always retain every case.",
+  "diagnostic_policy": "For every undecided main case compare registered result, tighten F alone, C alone, then both, with identical weight bytes. If all main cases are decisive run the same four settings on an explicitly separate centered development case using primary coarse degree 3, 31 rectangles, then the ordinary production F and degree 6 as fine settings. Diagnostics and independent Fourier checks come after all timed decisions.",
+  "reference": "Constant-source Fourier compliance on the actual interface, 2048 modes parameter. Checks only after the measured decisions; check both the neural squared error and every FEM candidate via its exact primal functional and independent compliance interval.",
+  "replay": "Hash all causal local sources and protocol before the first holdout training. Generate and save every frozen predictor before timing. Default command rebuilds and checks exact weights, fields, endpoints, decisions, counters and deterministic diagnostics. Timings are newly measured and may differ. No warmup on holdout and no per-case tuning."
+}

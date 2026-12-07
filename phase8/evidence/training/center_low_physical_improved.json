@@ -1,0 +1,810 @@
+{
+  "budget": {
+    "gauss_nodes_per_side": [
+      10,
+      16
+    ],
+    "gradient_evaluations": 144,
+    "output_refit_nodes_per_side": [
+      20,
+      32
+    ],
+    "parameter_count": 37,
+    "shallow_candidates_per_stage": [
+      1,
+      70,
+      69,
+      68,
+      67
+    ],
+    "shallow_check_cells": 64,
+    "shallow_neurons": 4,
+    "shallow_simpson_cells_per_material": 32
+  },
+  "coordinate": "physical",
+  "deep_history": [
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17298951807423898,
+      "evaluation": 1
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.1711218382886638,
+      "evaluation": 2
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.17156545766909703,
+      "evaluation": 3
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.17107552423460987,
+      "evaluation": 4
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.17257936450804298,
+      "evaluation": 5
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17429759177900558,
+      "evaluation": 6
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1746592166011836,
+      "evaluation": 7
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17475733238249172,
+      "evaluation": 8
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17503097374225662,
+      "evaluation": 9
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1751506984004184,
+      "evaluation": 10
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1759160667153436,
+      "evaluation": 11
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17631381184531117,
+      "evaluation": 12
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.0678540168059482,
+      "evaluation": 13
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.06765111194461036,
+      "evaluation": 14
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.06774385310422809,
+      "evaluation": 15
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.06804667579034056,
+      "evaluation": 16
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.07106775514415466,
+      "evaluation": 17
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.0697596281607668,
+      "evaluation": 18
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.0741592225847777,
+      "evaluation": 19
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.08228611174860286,
+      "evaluation": 20
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.07854713308083121,
+      "evaluation": 21
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.09858397852325691,
+      "evaluation": 22
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.11744776785012646,
+      "evaluation": 23
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.1542307427279158,
+      "evaluation": 24
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.17545351392659042,
+      "evaluation": 25
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1776956205147537,
+      "evaluation": 26
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.17374204696487633,
+      "evaluation": 27
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.1776762853408426,
+      "evaluation": 28
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17810454163575767,
+      "evaluation": 29
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17819189962445303,
+      "evaluation": 30
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17827545299024705,
+      "evaluation": 31
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17834183675141405,
+      "evaluation": 32
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17853150518124344,
+      "evaluation": 33
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17860995951081157,
+      "evaluation": 34
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17866205118632333,
+      "evaluation": 35
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17897475288055656,
+      "evaluation": 36
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17918799616033812,
+      "evaluation": 37
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1793239389451769,
+      "evaluation": 38
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.17953667936984902,
+      "evaluation": 39
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1799456009810494,
+      "evaluation": 40
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18032872400272248,
+      "evaluation": 41
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18043864459018627,
+      "evaluation": 42
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1806989509388852,
+      "evaluation": 43
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18086834358796333,
+      "evaluation": 44
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.17978981529923377,
+      "evaluation": 45
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18081058964225472,
+      "evaluation": 46
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1809830301019215,
+      "evaluation": 47
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18115569465373135,
+      "evaluation": 48
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18095842486583744,
+      "evaluation": 49
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18137578199671678,
+      "evaluation": 50
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.1788853933785631,
+      "evaluation": 51
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18128089913338352,
+      "evaluation": 52
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18145487907334326,
+      "evaluation": 53
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18170573262518736,
+      "evaluation": 54
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1819714006530493,
+      "evaluation": 55
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18254890787532838,
+      "evaluation": 56
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.182492399487153,
+      "evaluation": 57
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18264591701152003,
+      "evaluation": 58
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18080732940619887,
+      "evaluation": 59
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18220026799761282,
+      "evaluation": 60
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18261393455921762,
+      "evaluation": 61
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18268313898390107,
+      "evaluation": 62
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1829240054592094,
+      "evaluation": 63
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18309697429726562,
+      "evaluation": 64
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1832685351402441,
+      "evaluation": 65
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18182460946906373,
+      "evaluation": 66
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18320436000478751,
+      "evaluation": 67
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18332648696901271,
+      "evaluation": 68
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18338632916394987,
+      "evaluation": 69
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1834634253774514,
+      "evaluation": 70
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.16660475540440278,
+      "evaluation": 71
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18012782558890986,
+      "evaluation": 72
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18371656939482284,
+      "evaluation": 73
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1837883825041788,
+      "evaluation": 74
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18567869551945543,
+      "evaluation": 75
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18493363553930325,
+      "evaluation": 76
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18919949942371406,
+      "evaluation": 77
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18272070807607055,
+      "evaluation": 78
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18494474833109906,
+      "evaluation": 79
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18702927092780303,
+      "evaluation": 80
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18859637673858876,
+      "evaluation": 81
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18926467472154496,
+      "evaluation": 82
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18578573526268474,
+      "evaluation": 83
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18916720672414336,
+      "evaluation": 84
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.18963679852307566,
+      "evaluation": 85
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.16866082913504649,
+      "evaluation": 86
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18451413011282003,
+      "evaluation": 87
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.19040601239614585,
+      "evaluation": 88
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.1925868836078482,
+      "evaluation": 89
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.19295525580425468,
+      "evaluation": 90
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.19604055322609049,
+      "evaluation": 91
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.19738648296757083,
+      "evaluation": 92
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.2005584860058875,
+      "evaluation": 93
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.1799928991787093,
+      "evaluation": 94
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.19849186291932563,
+      "evaluation": 95
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20109591794852416,
+      "evaluation": 96
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20320126808415678,
+      "evaluation": 97
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.2036228100569774,
+      "evaluation": 98
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.2039273627633928,
+      "evaluation": 99
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20572713344386856,
+      "evaluation": 100
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20638285251207156,
+      "evaluation": 101
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20729676673829445,
+      "evaluation": 102
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.20309253343960404,
+      "evaluation": 103
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.20726788493544057,
+      "evaluation": 104
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20754688089015527,
+      "evaluation": 105
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20763830856030097,
+      "evaluation": 106
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.20758896775792873,
+      "evaluation": 107
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20774545248031379,
+      "evaluation": 108
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20799745292372818,
+      "evaluation": 109
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.20860032366514264,
+      "evaluation": 110
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.2092602998974762,
+      "evaluation": 111
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.21079901686617392,
+      "evaluation": 112
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.20680868734803798,
+      "evaluation": 113
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.21370603792886556,
+      "evaluation": 114
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.2176491138953187,
+      "evaluation": 115
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.2174383792157199,
+      "evaluation": 116
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.21850471712510733,
+      "evaluation": 117
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.2199672454741498,
+      "evaluation": 118
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.2207860531547547,
+      "evaluation": 119
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.22132684522962326,
+      "evaluation": 120
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.22449505620405963,
+      "evaluation": 121
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.22995632551962686,
+      "evaluation": 122
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.18923712254149908,
+      "evaluation": 123
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.21287700207023935,
+      "evaluation": 124
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.2277587776911169,
+      "evaluation": 125
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.2309337407299793,
+      "evaluation": 126
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.23462034250302344,
+      "evaluation": 127
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.23678573800478742,
+      "evaluation": 128
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.23795068041334422,
+      "evaluation": 129
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.23842145272942256,
+      "evaluation": 130
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.23898929038929945,
+      "evaluation": 131
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.23920668502012482,
+      "evaluation": 132
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.23964581939516605,
+      "evaluation": 133
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.24038647582723904,
+      "evaluation": 134
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.24150752662752606,
+      "evaluation": 135
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.23543816825616076,
+      "evaluation": 136
+    },
+    {
+      "accepted": false,
+      "discrete_regularized_ritz": -0.24048254747523556,
+      "evaluation": 137
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.24161450060420847,
+      "evaluation": 138
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.24268578563076942,
+      "evaluation": 139
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.24302856446025664,
+      "evaluation": 140
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.24379395120493258,
+      "evaluation": 141
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.24426839427953825,
+      "evaluation": 142
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.24459818602857322,
+      "evaluation": 143
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.24515505580209326,
+      "evaluation": 144
+    },
+    {
+      "accepted": true,
+      "discrete_regularized_ritz": -0.15083102060535902,
+      "evaluation": "fine_output_refit"
+    }
+  ],
+  "deep_initial_weights_sha256": "4830483f2168ea8ab8792e786c284a6ffab10fbf3137f06961f81c1c3ef80338",
+  "interface": "1/2",
+  "kappa": "1/20",
+  "shallow_history": [
+    {
+      "active_axis": "bias",
+      "bias": "0",
+      "check_ritz": "-0.0661375651520363104408649613045983844333224828",
+      "max_quadrature_disagreement": "1.47828909571453589137643575668334960942E-8",
+      "stage": 0,
+      "training_gain": "0.0661375503691453532964820293710300517149327617",
+      "training_ritz": "-0.0661375503691453532955060475402408175998263886",
+      "weight": "0"
+    },
+    {
+      "active_axis": "x",
+      "bias": "-15/2",
+      "check_ritz": "-0.160621836601120849737949240880732202397168980",
+      "max_quadrature_disagreement": "0.000006130412615203476238179303382431496595653",
+      "stage": 1,
+      "training_gain": "0.0944781558193602929667977875821019292891180271",
+      "training_ritz": "-0.160615706188505646261711061577349770900573327",
+      "weight": "12"
+    },
+    {
+      "active_axis": "x",
+      "bias": "-7",
+      "check_ritz": "-0.166479370145184098355720348712539183392287395",
+      "max_quadrature_disagreement": "0.000005073926493529343041383085155612418573524",
+      "stage": 2,
+      "training_gain": "0.00585859003018492274989289443655732502066108362",
+      "training_ritz": "-0.166474296218690569012678965627383570973713871",
+      "weight": "8"
+    },
+    {
+      "active_axis": "x",
+      "bias": "-10",
+      "check_ritz": "-0.167514745533709477087991138055823659602172736",
+      "max_quadrature_disagreement": "0.000005142297226968875060884289919726701012590",
+      "stage": 3,
+      "training_gain": "0.00103530701779193920506664167003113024184815226",
+      "training_ritz": "-0.167509603236482508212930253765903932901160146",
+      "weight": "16"
+    },
+    {
+      "active_axis": "x",
+      "bias": "-8",
+      "check_ritz": "-0.171701397937885683717855040272320191206719323",
+      "max_quadrature_disagreement": "0.000023334529568679337922311456664475135147844",
+      "stage": 4,
+      "training_gain": "0.00416846017183449616629112542107185281337508045",
+      "training_ritz": "-0.171678063408317004379932728815655716071571479",
+      "weight": "16"
+    }
+  ],
+  "shallow_weights_sha256": "680ae083883e7bcbd79817b9e45ec8ca1e91f74869428724c19516ac537e1dc6",
+  "training": "improved",
+  "weights_sha256": "84c880810d550a2903da4606eb8f9219a3429f2830cfb8dd26b1eadd19a901d9"
+}

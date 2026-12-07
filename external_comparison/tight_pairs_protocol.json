@@ -1,0 +1,40 @@
+{
+  "registered_utc": "2026-12-07T10:59:59.076667+00:00",
+  "study": "Illustrative post hoc timing on two previously named trained parent models; report separately from all other cohorts. Results concern only these two models.",
+  "trigger": "The equal-wall 15-second study already returned a width just above 1/1000 on each trained parent with the external method. Measuring whether both methods reach the same tighter width is the purpose of this run.",
+  "primary_protocol_sha256": "82a8131c43bb4f55a4c9dd5cb9042ed373543245a6031f9b21d94c4028d6a277",
+  "implementation_lock_sha256": "d7d4de69e1cf615db0e7b42f1ccfc09a5fd2dfd71fff5bb3c7e5005de9c3a638",
+  "supplemental_protocol_sha256": "75a3d9068cec21b8720dfa46462e95bda76b14387a7af1b2fe7a39fd89b0d3ec",
+  "cases": {
+    "a0_k1_constant_resistance": "695e6cdef38c70683ac2cf5977750738dec5bc3ee08c757f6334972b7fba3bc4",
+    "a1_k2_reciprocal_physical": "87400703aa556f474002f26b4a81a18f5a771892eee4fa2e8f3cb35dc4f72db9"
+  },
+  "targets": [
+    "1/8",
+    "1/64",
+    "1/1000"
+  ],
+  "seconds_per_sweep": 60,
+  "leaf_guard": 524288,
+  "rounds": 1,
+  "schedule": [
+    [
+      "a0_k1_constant_resistance",
+      "grundler"
+    ],
+    [
+      "a0_k1_constant_resistance",
+      "hermite"
+    ],
+    [
+      "a1_k2_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      "a1_k2_reciprocal_physical",
+      "grundler"
+    ]
+  ],
+  "budget_rule": "Single serial, fresh worker for each weight and method; record cumulative checkpoint time, cold worker wall time, exact signed rational bounds, box and point counts, all misses. Same existing soft deadline rule.",
+  "comparison": "At each common target report achieved status, endpoints, box and point counts and elapsed seconds. Use a matched time ratio only if both hit. Audit exact overlap with original three rounds and pre-existing trained functional archive; same-method output must match when work counts agree."
+}

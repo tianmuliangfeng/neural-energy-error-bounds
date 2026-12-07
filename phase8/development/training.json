@@ -1,0 +1,318 @@
+{
+  "directional_derivative_check": [
+    {
+      "coordinate": "physical",
+      "loss": -0.006994015243091789,
+      "reverse_gradient": -0.0008703302626770066,
+      "centered_difference": -0.0008703292250430983,
+      "absolute_difference": 1.0376339082667635e-09
+    },
+    {
+      "coordinate": "resistance",
+      "loss": -0.008110369902052272,
+      "reverse_gradient": -4.482755948235595e-05,
+      "centered_difference": -4.482763120775002e-05,
+      "absolute_difference": 7.172539407025724e-11
+    }
+  ],
+  "unit_material_checks": [
+    {
+      "training": "legacy",
+      "weights_and_history_identical": true
+    },
+    {
+      "training": "improved",
+      "weights_and_history_identical": true
+    }
+  ],
+  "phase7_regressions": [
+    {
+      "case": "center_10",
+      "interface": "1/2",
+      "kappa": "10",
+      "coordinate": "physical",
+      "training": "legacy",
+      "weights_sha256": "1ca90ae27cd455a915f084d27a300d095a487e921766b830d63a78e07b330598",
+      "initial_weights_sha256": "5fd33985864e5cf69ba4e5b2a9e6c6f5a06fce4a690705781cabb95973dc451d",
+      "historical_weight_file_byte_equal": true,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_10",
+      "interface": "1/2",
+      "kappa": "10",
+      "coordinate": "resistance",
+      "training": "legacy",
+      "weights_sha256": "f4ce99e004ef71999a9f9ca564adbb24f0e6380472b0598461316ea3acabd274",
+      "initial_weights_sha256": "50c3dd369ea74457f5f5bd9d28b828cb2bad0febadf86dbe567b0d8e83fc8368",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_10",
+      "interface": "1/2",
+      "kappa": "10",
+      "coordinate": "physical",
+      "training": "improved",
+      "weights_sha256": "b274707799a98d233164616b80c478d12d138d6bd037bccd4989a88281dbd66d",
+      "initial_weights_sha256": "17aacd86bab368397b191a3dcad9717be2a12316a4d1253052c118eb2585a686",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_10",
+      "interface": "1/2",
+      "kappa": "10",
+      "coordinate": "resistance",
+      "training": "improved",
+      "weights_sha256": "059eca40529beaf766724727ef93f690e0a946410fb2babf05d511845ccf2ac7",
+      "initial_weights_sha256": "d268593c4c2febc364a9b19d122b79ecaeb43129a1cc6c71889bdb27671489c6",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_100",
+      "interface": "1/2",
+      "kappa": "100",
+      "coordinate": "physical",
+      "training": "legacy",
+      "weights_sha256": "37ab26afbb427cb9200ca87fc12b6dccf87a375543b2ea454fb009068d0a7fb5",
+      "initial_weights_sha256": "20a2a6cf70b683664bbc2c2d75c398599d8a2dcbc3ff061385a5c02995752fd1",
+      "historical_weight_file_byte_equal": true,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_100",
+      "interface": "1/2",
+      "kappa": "100",
+      "coordinate": "resistance",
+      "training": "legacy",
+      "weights_sha256": "318e34b097af7437c71cdd0c2bf31e85ca9ffaaf77332ec2b98e34cc07cc427c",
+      "initial_weights_sha256": "e0174a5b7500763fc6e8252d269bbf6ecc71f56c1d2c13f6a3f3a601df93ed7f",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_100",
+      "interface": "1/2",
+      "kappa": "100",
+      "coordinate": "physical",
+      "training": "improved",
+      "weights_sha256": "dab6283a72924de29d9cfc16e95d2f89209b4489233d4592ddc436ed1775c8ad",
+      "initial_weights_sha256": "7bf2acccbcc80ff2c66f6f6cf5fc059f4dafe6e789e61f7f7d9ba19b5c7950fd",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_100",
+      "interface": "1/2",
+      "kappa": "100",
+      "coordinate": "resistance",
+      "training": "improved",
+      "weights_sha256": "539f3ca9f650b22669f0b65f61b3f968718522c57a2527a3d4c242b44c571320",
+      "initial_weights_sha256": "1194a2b3e37b96f5824206f1c27bfd52f3ed4043eabfd0d77c0c5f7049264824",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_low",
+      "interface": "1/2",
+      "kappa": "1/10",
+      "coordinate": "physical",
+      "training": "legacy",
+      "weights_sha256": "fef934fb792ba43d87d9beb70e6fda8a14aa25ec1f5e727605c92fe8c581e5ce",
+      "initial_weights_sha256": "6ca39fc29c91a591e916470dbbda325703d5f81a00eac554062ca9971294167f",
+      "historical_weight_file_byte_equal": true,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_low",
+      "interface": "1/2",
+      "kappa": "1/10",
+      "coordinate": "resistance",
+      "training": "legacy",
+      "weights_sha256": "cb9bb04c73e2f64afda0995ee3182550ee80b1f93bb037cbc0078c3e32057070",
+      "initial_weights_sha256": "9dc632e882d01edc20c18c16365065a669855171d564707bf22237eaba7a6770",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_low",
+      "interface": "1/2",
+      "kappa": "1/10",
+      "coordinate": "physical",
+      "training": "improved",
+      "weights_sha256": "8bdd340b7a17a307e70688ed473d32c5a3a1d7be7c683f92d261a223adb20c36",
+      "initial_weights_sha256": "ba3a9f7cf6db1dfa3b6923362fb9f861349072b4dc33121363b02260e431b973",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "center_low",
+      "interface": "1/2",
+      "kappa": "1/10",
+      "coordinate": "resistance",
+      "training": "improved",
+      "weights_sha256": "c3d9b90cd481f641f0c67d9ba4b5b7b4b44aeeb7e3d2d6d48d84a5e2cfc58bfe",
+      "initial_weights_sha256": "073d57e06e64feac7bdbf13aa85bc423adabb5c6a72335fa54abe1ede667a84d",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_10",
+      "interface": "3/8",
+      "kappa": "10",
+      "coordinate": "physical",
+      "training": "legacy",
+      "weights_sha256": "05a464ea0c152a4661c6c93d74b753729b1a86c37a86cd243fe489eebf55efef",
+      "initial_weights_sha256": "623870f64dd590451232b47030f9f48792ba96918fd3475da9925f744a7dade1",
+      "historical_weight_file_byte_equal": true,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_10",
+      "interface": "3/8",
+      "kappa": "10",
+      "coordinate": "resistance",
+      "training": "legacy",
+      "weights_sha256": "c7940adbea394e78c04d7c910749836770104cb4e036ddc6a61753bb35002051",
+      "initial_weights_sha256": "944312f95eb67d9a5709898e5b5e58f1d2826dc5b8c038296a67a8d12d11261c",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_10",
+      "interface": "3/8",
+      "kappa": "10",
+      "coordinate": "physical",
+      "training": "improved",
+      "weights_sha256": "7120e4931b2ee7fee520a2afe1039604734e02ff40d7d180c758ec34a7444dfc",
+      "initial_weights_sha256": "ac4665836524d578124be35c26fcf2d9ce25232227d2966e1c5935a25486a082",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_10",
+      "interface": "3/8",
+      "kappa": "10",
+      "coordinate": "resistance",
+      "training": "improved",
+      "weights_sha256": "c4b1fec0f3f78d3342b298df3b7b20ec05fc28ece4bea63b3255041dcad83ede",
+      "initial_weights_sha256": "a604c1daa07723eb129455c283a15fb52afcc48fd1174ed0927ae0158d0eaea4",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_100",
+      "interface": "3/8",
+      "kappa": "100",
+      "coordinate": "physical",
+      "training": "legacy",
+      "weights_sha256": "2d9771b24a0465930c7e1e32826d8ed087e7554fd300edf5d50fe62054fd1a9f",
+      "initial_weights_sha256": "146f8bf1d979db6427bd5f0897c9e01f1661189381fd09854080b70e0edc0293",
+      "historical_weight_file_byte_equal": true,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_100",
+      "interface": "3/8",
+      "kappa": "100",
+      "coordinate": "resistance",
+      "training": "legacy",
+      "weights_sha256": "0c9a06ab2052a7f8ef853aa3c0741e93f5900cc6a86e461e50604f7e98faab74",
+      "initial_weights_sha256": "a011718297a4a15196a424f9eb2bcde45238147d5875b83c5bb4d62434c77bfa",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_100",
+      "interface": "3/8",
+      "kappa": "100",
+      "coordinate": "physical",
+      "training": "improved",
+      "weights_sha256": "94395b455f8c4c425fad7899f5737481832144731f6916716b5e4c17947dc039",
+      "initial_weights_sha256": "03ef8e5f93658304510c7b2801f3bd2e33e1f0ab580c36709fa44302acb356af",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_100",
+      "interface": "3/8",
+      "kappa": "100",
+      "coordinate": "resistance",
+      "training": "improved",
+      "weights_sha256": "95728d89e14b5c2cca280e16629e43ffd44179d282efac1163351300070a5008",
+      "initial_weights_sha256": "1144d88c0b0d4918c8b6d35c08bdc3554ade8a6758067a9f2b323b72c10a3e13",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_low",
+      "interface": "3/8",
+      "kappa": "1/10",
+      "coordinate": "physical",
+      "training": "legacy",
+      "weights_sha256": "9618463e2e4a01657085b353f46850b486d06d9ffedab2b5d96cc50faaaf784a",
+      "initial_weights_sha256": "b7400c34a75639d2ef2009f987482001a6f815150aa010b0b4704c08cd283dc2",
+      "historical_weight_file_byte_equal": true,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_low",
+      "interface": "3/8",
+      "kappa": "1/10",
+      "coordinate": "resistance",
+      "training": "legacy",
+      "weights_sha256": "34d0ab548083582f649a44a278ae0790b42fe143b424f9917273dfcc12c1d4fb",
+      "initial_weights_sha256": "551629198f27d74f931d384b935b5f767c018d6737584e634a1ac45bf90a1f11",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 66,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_low",
+      "interface": "3/8",
+      "kappa": "1/10",
+      "coordinate": "physical",
+      "training": "improved",
+      "weights_sha256": "d990af8f7709ad281ce1ef02437027531dfcd86e2dd9fcfa34055d52e91dc87d",
+      "initial_weights_sha256": "0b26783263c12cdee47b0d6d95b27d808dea11f809450daf76bbdfbc15b704a4",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    },
+    {
+      "case": "offset_low",
+      "interface": "3/8",
+      "kappa": "1/10",
+      "coordinate": "resistance",
+      "training": "improved",
+      "weights_sha256": "13c45378c695472925311edc520daaa641b92456bd9800648cad20e3041855c2",
+      "initial_weights_sha256": "5adf655f9cafa49f0f1913493d9c9b150aecf4843c9b4dee5a5a6ab547b1d03e",
+      "historical_weight_file_byte_equal": null,
+      "logged_deep_events": 145,
+      "parameter_count": 37
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Certificate receipts, frozen protocols and source locks use bytewise hashes.
+# Keep their bytes across platforms, including Windows with core.autocrlf.
+* -text

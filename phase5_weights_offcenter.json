@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "architecture": "separable_tanh",
+  "load": "constant",
+  "kappa": "2",
+  "interface": "2/5",
+  "x_features": [
+    null,
+    {
+      "weight": "4",
+      "bias": "-1"
+    },
+    {
+      "weight": "8",
+      "bias": "-7"
+    }
+  ],
+  "y_features": [
+    null,
+    {
+      "weight": "8",
+      "bias": "-7"
+    },
+    {
+      "weight": "8",
+      "bias": "-1"
+    }
+  ],
+  "terms": [
+    {
+      "ix": 0,
+      "iy": 0,
+      "coefficient": "231217879/200000000"
+    },
+    {
+      "ix": 1,
+      "iy": 0,
+      "coefficient": "-6232507/20000000"
+    },
+    {
+      "ix": 0,
+      "iy": 1,
+      "coefficient": "65713701/1000000000"
+    },
+    {
+      "ix": 0,
+      "iy": 2,
+      "coefficient": "-65713701/1000000000"
+    },
+    {
+      "ix": 2,
+      "iy": 0,
+      "coefficient": "2713177/62500000"
+    }
+  ]
+}

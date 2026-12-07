@@ -1,0 +1,192 @@
+{
+  "rule": "tensor-product eight-point Gauss-Legendre on uniform physical rectangles per strip",
+  "arithmetic": "Python float, math.tanh, math.fsum and available math.sumprod; successive mesh changes have no validated remainder",
+  "cases": [
+    {
+      "case": "a0_k1_constant_resistance__wide",
+      "weights_sha256": "ed2217e043921d18569229a6075d817e01208e1b6788fbb635026e368e4dbc6c",
+      "number_of_checkpoint_intervals": 8,
+      "strict_intersection_lower": "-8421312144816351899/1180591620717411303424",
+      "strict_intersection_upper": "-4153172694996742819/590295810358705651712",
+      "strict_width_float": 9.738062917387495e-05,
+      "levels": [
+        {
+          "panels_per_axis_per_material": 16,
+          "point_evaluations": 32768,
+          "estimate": -0.00708443844946705,
+          "in_archived_intersection": true,
+          "change_from_previous": null
+        },
+        {
+          "panels_per_axis_per_material": 32,
+          "point_evaluations": 131072,
+          "estimate": -0.0070844384494670575,
+          "in_archived_intersection": true,
+          "change_from_previous": 7.806255641895632e-18
+        },
+        {
+          "panels_per_axis_per_material": 64,
+          "point_evaluations": 524288,
+          "estimate": -0.0070844384494670575,
+          "in_archived_intersection": true,
+          "change_from_previous": 0.0
+        }
+      ]
+    },
+    {
+      "case": "a0_k1_constant_resistance__steep",
+      "weights_sha256": "fff6cdfe28cf6abd270146f00f33a43a9c9f501e39299d6320edc8984f2b83f8",
+      "number_of_checkpoint_intervals": 8,
+      "strict_intersection_lower": "-8763991258839991767/1180591620717411303424",
+      "strict_intersection_upper": "-8650493043268524853/1180591620717411303424",
+      "strict_width_float": 9.613672804360354e-05,
+      "levels": [
+        {
+          "panels_per_axis_per_material": 16,
+          "point_evaluations": 32768,
+          "estimate": -0.007375986053468169,
+          "in_archived_intersection": true,
+          "change_from_previous": null
+        },
+        {
+          "panels_per_axis_per_material": 32,
+          "point_evaluations": 131072,
+          "estimate": -0.007375319477630641,
+          "in_archived_intersection": true,
+          "change_from_previous": 6.66575837528563e-07
+        },
+        {
+          "panels_per_axis_per_material": 64,
+          "point_evaluations": 524288,
+          "estimate": -0.007375321092167493,
+          "in_archived_intersection": true,
+          "change_from_previous": 1.6145368523026726e-09
+        }
+      ]
+    },
+    {
+      "case": "a0_k1_constant_resistance__wide_steep",
+      "weights_sha256": "f21e576c947f4a601f4dfbe31b50926748c77a0b5f73bda013066c9ba86652e0",
+      "number_of_checkpoint_intervals": 24,
+      "strict_intersection_lower": "-13199053736781686523/1180591620717411303424",
+      "strict_intersection_upper": "5215066507746549033/1180591620717411303424",
+      "strict_width_float": 0.01559736654181783,
+      "levels": [
+        {
+          "panels_per_axis_per_material": 16,
+          "point_evaluations": 32768,
+          "estimate": -0.003381945895374376,
+          "in_archived_intersection": true,
+          "change_from_previous": null
+        },
+        {
+          "panels_per_axis_per_material": 32,
+          "point_evaluations": 131072,
+          "estimate": -0.0033813480402748366,
+          "in_archived_intersection": true,
+          "change_from_previous": 5.978550995395376e-07
+        },
+        {
+          "panels_per_axis_per_material": 64,
+          "point_evaluations": 524288,
+          "estimate": -0.0033813489869157316,
+          "in_archived_intersection": true,
+          "change_from_previous": 9.466408950123406e-10
+        }
+      ]
+    },
+    {
+      "case": "a1_k2_reciprocal_physical__wide",
+      "weights_sha256": "1f1a6a8c6aee9f64389fa43c1a9a7897d74f3a0772291858fa77a5ee350337ec",
+      "number_of_checkpoint_intervals": 8,
+      "strict_intersection_lower": "12021865700694607959/1180591620717411303424",
+      "strict_intersection_upper": "758228448077907827/73786976294838206464",
+      "strict_width_float": 9.299529712501382e-05,
+      "levels": [
+        {
+          "panels_per_axis_per_material": 16,
+          "point_evaluations": 32768,
+          "estimate": 0.010229413954759216,
+          "in_archived_intersection": true,
+          "change_from_previous": null
+        },
+        {
+          "panels_per_axis_per_material": 32,
+          "point_evaluations": 131072,
+          "estimate": 0.010229413954759042,
+          "in_archived_intersection": true,
+          "change_from_previous": 1.734723475976807e-16
+        },
+        {
+          "panels_per_axis_per_material": 64,
+          "point_evaluations": 524288,
+          "estimate": 0.010229413954759042,
+          "in_archived_intersection": true,
+          "change_from_previous": 0.0
+        }
+      ]
+    },
+    {
+      "case": "a1_k2_reciprocal_physical__steep",
+      "weights_sha256": "ef1799780abc74befc59ec15949ec72f01b4e9730b3de76636798a674a1d5583",
+      "number_of_checkpoint_intervals": 8,
+      "strict_intersection_lower": "18609894648168835883/1180591620717411303424",
+      "strict_intersection_upper": "4676640709001617695/295147905179352825856",
+      "strict_width_float": 8.18811400498442e-05,
+      "levels": [
+        {
+          "panels_per_axis_per_material": 16,
+          "point_evaluations": 32768,
+          "estimate": 0.015818963146587806,
+          "in_archived_intersection": true,
+          "change_from_previous": null
+        },
+        {
+          "panels_per_axis_per_material": 32,
+          "point_evaluations": 131072,
+          "estimate": 0.015804128348355415,
+          "in_archived_intersection": true,
+          "change_from_previous": 1.4834798232391672e-05
+        },
+        {
+          "panels_per_axis_per_material": 64,
+          "point_evaluations": 524288,
+          "estimate": 0.015804134537045243,
+          "in_archived_intersection": true,
+          "change_from_previous": 6.188689827962834e-09
+        }
+      ]
+    },
+    {
+      "case": "a1_k2_reciprocal_physical__wide_steep",
+      "weights_sha256": "96d675d3de136099bfde41d187a4c01787f34c53ab103b134013c91ae535d38e",
+      "number_of_checkpoint_intervals": 24,
+      "strict_intersection_lower": "13123765796895196785/295147905179352825856",
+      "strict_intersection_upper": "35396658453231509557/590295810358705651712",
+      "strict_width_float": 0.015499223777111779,
+      "levels": [
+        {
+          "panels_per_axis_per_material": 16,
+          "point_evaluations": 32768,
+          "estimate": 0.05222717025117147,
+          "in_archived_intersection": true,
+          "change_from_previous": null
+        },
+        {
+          "panels_per_axis_per_material": 32,
+          "point_evaluations": 131072,
+          "estimate": 0.05221464618851105,
+          "in_archived_intersection": true,
+          "change_from_previous": 1.2524062660418389e-05
+        },
+        {
+          "panels_per_axis_per_material": 64,
+          "point_evaluations": 524288,
+          "estimate": 0.05221466110032067,
+          "in_archived_intersection": true,
+          "change_from_previous": 1.4911809620432592e-08
+        }
+      ]
+    }
+  ]
+}

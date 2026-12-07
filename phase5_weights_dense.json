@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "architecture": "dense_tanh",
+  "load": "constant",
+  "kappa": "2",
+  "interface": "1/2",
+  "bias": "75231041/62500000",
+  "units": [
+    {
+      "wx": "4",
+      "wy": "0",
+      "bias": "-3/2",
+      "coefficient": "-15616703/50000000"
+    },
+    {
+      "wx": "0",
+      "wy": "8",
+      "bias": "-7",
+      "coefficient": "80146423/1000000000"
+    },
+    {
+      "wx": "0",
+      "wy": "8",
+      "bias": "-1",
+      "coefficient": "-736023/10000000"
+    },
+    {
+      "wx": "2",
+      "wy": "0",
+      "bias": "-7/4",
+      "coefficient": "7764667/50000000"
+    },
+    {
+      "wx": "1",
+      "wy": "1",
+      "bias": "-1/2",
+      "coefficient": "-16494409/1000000000"
+    }
+  ]
+}

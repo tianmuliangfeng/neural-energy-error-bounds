@@ -1,0 +1,59 @@
+{
+  "registered_utc": "2026-12-07T10:55:02.229600+00:00",
+  "study": "Supplemental post-design equal-wall-budget sensitivity; reported separately from the 30-weight primary experiment.",
+  "trigger": "A primary run reached the 2048-leaf guard before using 15 seconds. No supplemental result was available when registered.",
+  "primary_protocol_sha256": "82a8131c43bb4f55a4c9dd5cb9042ed373543245a6031f9b21d94c4028d6a277",
+  "implementation_lock_sha256": "d7d4de69e1cf615db0e7b42f1ccfc09a5fd2dfd71fff5bb3c7e5005de9c3a638",
+  "cases": {
+    "a0_k1_constant_resistance": "695e6cdef38c70683ac2cf5977750738dec5bc3ee08c757f6334972b7fba3bc4",
+    "a0_k1_constant_resistance__wide_steep": "f21e576c947f4a601f4dfbe31b50926748c77a0b5f73bda013066c9ba86652e0",
+    "a1_k2_reciprocal_physical": "87400703aa556f474002f26b4a81a18f5a771892eee4fa2e8f3cb35dc4f72db9",
+    "a1_k2_reciprocal_physical__wide_steep": "96d675d3de136099bfde41d187a4c01787f34c53ab103b134013c91ae535d38e"
+  },
+  "targets": [
+    "1/8",
+    "1/64",
+    "1/1000",
+    "1/10000"
+  ],
+  "seconds_per_sweep": 15,
+  "leaf_guard": 131072,
+  "primary_leaf_guard": 2048,
+  "rounds": 1,
+  "schedule": [
+    [
+      "a0_k1_constant_resistance",
+      "grundler"
+    ],
+    [
+      "a0_k1_constant_resistance",
+      "hermite"
+    ],
+    [
+      "a0_k1_constant_resistance__wide_steep",
+      "hermite"
+    ],
+    [
+      "a0_k1_constant_resistance__wide_steep",
+      "grundler"
+    ],
+    [
+      "a1_k2_reciprocal_physical",
+      "grundler"
+    ],
+    [
+      "a1_k2_reciprocal_physical",
+      "hermite"
+    ],
+    [
+      "a1_k2_reciprocal_physical__wide_steep",
+      "hermite"
+    ],
+    [
+      "a1_k2_reciprocal_physical__wide_steep",
+      "grundler"
+    ]
+  ],
+  "budget_rule": "Fresh isolated worker, single serial sweep for all four targets, cumulative elapsed time from same integration entry point as primary. Use existing soft fifteen-second deadline and record actual overshoot.",
+  "comparison": "Archive every exact endpoint and outcome, compare both methods at the same target for all four weights. On each weight check non-empty rational intersections with every available original round and its two methods; exact same-method equality when work counts agree. Preserve all misses and the primary results."
+}

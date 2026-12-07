@@ -1,0 +1,8 @@
+{
+  "algorithm_lock_sha256": "101b4af086e0cf593b7593f40b66574cbfd43e7a83e7868b6d7f07f16be1a2e6",
+  "benchmark_sha256": {
+    "phase4_bench_holdout_batches.csv": "82905a6806f30c8ea774732c01577f70f154c1a1bc3d2d34327820adbe8e563c",
+    "phase4_bench_holdout_runs.csv": "9bde02fa635696af8ab2085ff954344eb8ce60e713acf9fdf35ecd83c1db1f88",
+    "phase4_bench_holdout_summary.csv": "ad2dae606692373f12bb84a77698f8f6ae20f86cda20bc8a7671febd239a5611"
+  }
+}

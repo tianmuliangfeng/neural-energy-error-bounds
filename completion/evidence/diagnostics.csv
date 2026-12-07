@@ -1,0 +1,1 @@
+case,coordinate,route,factor,state,original_D,original_U,original_decision,D,U,decision,original_lower_sq,original_upper_sq,lower_sq,upper_sq,squared_width_reduction,F_width,C_width,oscillation,load_degree,degrees,nodes,panels,computed_primal_dofs,computed_flux_dofs,additional_seconds

@@ -1,0 +1,39 @@
+{
+  "locked_utc": "2026-12-07T10:53:32.936559+00:00",
+  "protocol_sha256": "82a8131c43bb4f55a4c9dd5cb9042ed373543245a6031f9b21d94c4028d6a277",
+  "source_sha256_lf": {
+    "completion_cert.py": "4d477eb1636866cea6ae36ebf14c4f22894864771a5e306b0ab81985f20d9c5e",
+    "completion_fem.py": "9130d44009e93f56963adb73a31336eaa9659390cee8e82760eaceea8a82983c",
+    "completion_load.py": "66b640ee20653c9c8ad785e876b4940e2b4cecc86026dfda8c4dbfbb1278db77",
+    "completion_quadrature.py": "87eb481222e7b66c60b71c0ad41e62eb2a85e4740393797cd0cb5541a95469ed",
+    "external_comparison/bench.py": "166a0e6ae4410437b3f5bc8702f10803c2484b0f50154f377dca38a516f035cc",
+    "external_comparison/design.py": "8ce1158f83606edc12fd92f7e3d9cfae304bda40390349ca3a0a3696ef6f32f4",
+    "external_comparison/external_adapter.cpp": "f4d6c8ef065eac3ff8c1a64db3b4af9e1621f4d5edc99c68ce2e4b262615a55a",
+    "external_comparison/external_adapter.py": "b6f7832a9c6536adcfb7c7ba4822482927f5574097d0c1e37438f383590cd21e",
+    "external_comparison/msys2-ucrt64.lock.json": "3d78fc92ec973a2a23c9ae64833d1b44de4b349a0412662aaf45f65064793a70",
+    "external_comparison/ours.py": "1506f4d4657e506e161070c07d5310405a4175c22965e2e70c77fd798385c018",
+    "external_comparison/upstream/Code/Function-Space-Bounds-for-NN/experiments/pde_revision_20261112/residual_kernel.cpp": "ada826d88a8b8cba06c6f8414541877c2cf7c5509511f10c376557a9b94ef19e",
+    "interface_moments_2d.py": "18a6b4defb926fa844547d4407d0552af4c312fdfb62b2ed277bd78655522d3f",
+    "modal_core.py": "1027695b074294a034a8600f2022969d010549612de97e0515bddf9a0c5a0070",
+    "phase4_core.py": "4d5c0e8599a6dd8a7bedaeed2f31fd7bc5fb265fe31514e9d5fa1a90d650db18",
+    "phase5_certify.py": "df458b5f6b90b67a42cc074b8249a575aa366ae5438e41f927818f00999dfb5b",
+    "phase5_data.py": "bd25502326b79d7e18d448073bce99158538a7dcde6254dd0b856e405c472246",
+    "phase5_dense_integral.py": "db25f9a583c8d1af0636236b91125c755505fbf82370cf44cff6f42ba66d66e4",
+    "phase5_integral.py": "feb7e5c56e53cf0810499d312e70959480c84a0aa2ba1406956e570b3fef643b",
+    "phase5_pde.py": "641ad0ccc7000228577788dd169a1356cffa8b1f1f877a3e90f58cc21ad67a0c",
+    "phase6_integral.py": "951abe5a785a1e8613e0b2f722e0dd23dee4885344cc1dd9a8b4ba52e4598096",
+    "phase6_jets.py": "50e216da9f5d19e609da08aedc4d41f604aa5bb2f6fe1f33525bbb6de153603a",
+    "phase8_cert.py": "ebdfe858e8211858f29bbdfd43ec4e5251d9eb43c80fe86d51065d0dbed563a9",
+    "select_modes_2d.py": "babac605057683d2dba28cc85ad31884057667899ce9896aa92d44b1c119af69"
+  },
+  "archive_reference_sha256": "77b315db7eb46205a97927d5eeb23ae20e0fa242a68fcfc670703e8fadb00e63",
+  "original_machine": {
+    "system": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "logical_processors": 16,
+    "python": "3.14.7",
+    "executable": "C:\\Python314\\python.exe",
+    "native_sha256": "8edbb3264638ae501d886509beee740aef252b5932a448e7698fe242a97e3e64"
+  }
+}
