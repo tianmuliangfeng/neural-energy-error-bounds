@@ -19,6 +19,11 @@ def read_json(path):
     return json.loads(path.read_bytes())
 
 
+def protocol_directory(ext):
+    directory = ext / "protocols"
+    return directory if directory.is_dir() else ext
+
+
 def read_sweeps(folder, files, cases, targets, prefix="", protocol_hash=None):
     result = {}
     for case, weight_hash in cases.items():
@@ -43,7 +48,7 @@ def read_sweeps(folder, files, cases, targets, prefix="", protocol_hash=None):
 
 
 def read_posthoc(ext, study):
-    protocol = ext / f"{study}_protocol.json"
+    protocol = protocol_directory(ext) / f"{study}_protocol.json"
     spec = read_json(protocol)
     audit = read_json(ext / study / "audit.json")
     protocol_hash = sha256(protocol.read_bytes()).hexdigest()
@@ -68,7 +73,7 @@ def format_width(row):
 
 def render(project):
     ext = project / "external_comparison"
-    protocol = read_json(ext / "protocol.json")
+    protocol = read_json(protocol_directory(ext) / "protocol.json")
     inputs = protocol["frozen_inputs"]
     assert tuple(protocol["thresholds_full_width"]) == TARGETS
     assert (protocol["leaf_cap"], protocol["seconds_per_method_per_weight"]) == (2048, 15)
@@ -153,7 +158,7 @@ def main():
     parser.add_argument("--write", action="store_true", help="regenerate the TeX table data")
     args = parser.parse_args()
     project = args.data_root
-    if (project / "replication/SHA256SUMS").is_file():
+    if (project / "replication/completion/evidence").is_dir():
         project = project / "replication"
     generated = render(project)
     if args.write:

@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 .venv/
+/.replication-work/
 replication/external_comparison/build/
 replication/external_comparison/rerun/
 replication/completion/rerun/

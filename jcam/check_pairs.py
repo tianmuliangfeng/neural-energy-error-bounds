@@ -45,7 +45,11 @@ def one_field(project, row):
 
 def rows_from_archive(project):
     evidence = project / "completion/evidence/case_costs.csv"
-    lock = json.loads((project / "external_comparison/implementation_lock.json").read_bytes())
+    external = project / "external_comparison"
+    protocols = external / "protocols"
+    if not protocols.is_dir():
+        protocols = external
+    lock = json.loads((protocols / "implementation_lock.json").read_bytes())
     assert hashlib.sha256(evidence.read_bytes()).hexdigest() == lock["archive_reference_sha256"]
     with evidence.open(encoding="utf-8", newline="") as f:
         records = [r for r in csv.DictReader(f) if r["engine"] == "new"]
@@ -78,7 +82,7 @@ def main():
     p.add_argument("--table", type=Path, default=HERE / "src/experiments-appendix.tex")
     args = p.parse_args()
     project = args.data_root
-    if (project / "replication/SHA256SUMS").is_file():
+    if (project / "replication/completion/evidence").is_dir():
         project = project / "replication"
     calculated = rows_from_archive(project)
     appendix = args.table.read_text(encoding="utf-8")
