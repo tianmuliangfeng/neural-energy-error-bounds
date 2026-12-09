@@ -1,0 +1,14 @@
+{
+  "design": "Retrospective reanalysis of the submitted study, fixed before computing this pilot",
+  "source": "Original 2,048-cell, 15-second, round-one Hermite receipts for the physical load on the 30 already registered weights",
+  "target_full_widths": ["1/64", "1/1000", "1/10000"],
+  "ranking": "Use the last complete enclosure at each requested width, also on timeout. Intersect with all coarser completed enclosures returned by the same sweep. Compare only weights on the same (interface, conductivity, physical load). Strict order requires disjoint closed intervals; retain all i with L_i <= min_j H_j as possible minimizers.",
+  "cohorts": ["trained", "trained_plus_stress"],
+  "primary_populations": "All 12 submitted PDEs, and separately the four P1--P4 PDEs proposed by the external review. Each has just two original trained networks; two of the 12 also have three stress variants.",
+  "review_problems": [["1/3", "8", "constant"], ["7/16", "40", "reciprocal"], ["1/3", "40", "constant"], ["7/16", "1/40", "reciprocal"]],
+  "diagnostic": "Use physical-coordinate floating-point composite 8-point Gauss on grids of 4 and 8 panels per axis per material for the trained weights, and the archived 32- and 64-panel values for the six stress weights. This checks the ordering numerically and is not an independent error certificate.",
+  "posthoc_cross_check": "After the first pilot counts were produced, compare the sign against disjoint archived energy-error intervals where available and against the public interval adapter's final strict enclosure per weight from the published 131,072-leaf sensitivity experiment. These post-ranking checks do not enter any witness-free ranking or possible-minimizer calculation.",
+  "threshold_sensitivity": {"epsilon": ["1/100", "3/200", "1/50"], "beta": ["3/2", "2", "3"], "source": "The 24 published squared energy-error intervals from the new cold verifier with original stopping policy. Reclassify the archived endpoints without refining or claiming updated workload costs."},
+  "timing": "Historical checkpoint times include the adapter work through that checkpoint but omit interpreter startup. Sum times over one call per weight. No new end-to-end timing or training is claimed.",
+  "limitations": "No training checkpoints or new seeds; this pilot does not measure checkpoint monotonicity or answer the proposed 48-predictor-per-PDE study. The wider/steeper cases are perturbations, not independently trained."
+}

@@ -1,0 +1,50 @@
+{
+  "checkpoints": [
+    {
+      "box_evals": 38,
+      "cells": 20,
+      "certificate_cells": 20,
+      "certificate_seconds": 0.20215900000039255,
+      "elapsed_seconds": 0.20215900000039255,
+      "lower": "749292973812097893917/1180591620717411303424",
+      "point_evals": 792,
+      "quadrature_panels": 22,
+      "quadrature_radius": "5293885278426738101/1180591620717411303424",
+      "status": "reached",
+      "target": "1/64",
+      "upper": "759880744368951468193/1180591620717411303424",
+      "width": "2646942639213393569/295147905179352825856"
+    },
+    {
+      "box_evals": 48,
+      "cells": 25,
+      "certificate_cells": 25,
+      "certificate_seconds": 0.24705049999829498,
+      "elapsed_seconds": 0.24705049999829498,
+      "lower": "754126769403714804679/1180591620717411303424",
+      "point_evals": 1152,
+      "quadrature_panels": 32,
+      "quadrature_radius": "460084448529721133/1180591620717411303424",
+      "status": "reached",
+      "target": "1/1000",
+      "upper": "188761734575193586259/295147905179352825856",
+      "width": "920168897059540357/1180591620717411303424"
+    },
+    {
+      "box_evals": 70,
+      "cells": 36,
+      "certificate_cells": 36,
+      "certificate_seconds": 0.34609869999985676,
+      "elapsed_seconds": 0.34609869999985676,
+      "lower": "94317760319761836649/147573952589676412928",
+      "point_evals": 1944,
+      "quadrature_panels": 54,
+      "quadrature_radius": "44769106991421039/1180591620717411303424",
+      "status": "reached",
+      "target": "1/10000",
+      "upper": "377315810386038816805/590295810358705651712",
+      "width": "44769106991470209/590295810358705651712"
+    }
+  ],
+  "sha256": "0c2912143191ef3f304b614f37a32f85f47ac691997350d00ba1d32c3865d0c8"
+}

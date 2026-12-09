@@ -1,0 +1,118 @@
+{
+  "method": "absolute",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "0d6940b744b3c10a4c872c5511be5705d8bdc93450198660b463d9155a4eefc2",
+    "name": "P4_resistance_d2_m16_seed1_p0.json",
+    "interface": "7/16",
+    "kappa": "1/40",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      16,
+      16
+    ],
+    "parameters": 337,
+    "max_first_row_l2_diagnostic": 1.5027488556059716
+  },
+  "hardware": {
+    "stage": "C absolute verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T13:49:02.132937+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "weights_sha256": "0d6940b744b3c10a4c872c5511be5705d8bdc93450198660b463d9155a4eefc2",
+    "bits": 70,
+    "terminal": {
+      "lower": "-52682919604399197923/590295810358705651712",
+      "upper": "-52682043974428283241/590295810358705651712",
+      "width": "437814985457341/295147905179352825856",
+      "cells": 2,
+      "point_evaluations": 72,
+      "box_evaluations": 2,
+      "quadrature_panels": 2
+    },
+    "witness": {
+      "primal": "262872025641868129733576917836346470407/2899181826432692326568316861899027251200",
+      "dual": "1796722944067067608780087422246313539579761/16330683530851013778200905213518515955302400",
+      "oscillation": "241246739350005925364113/761925497812120037358567424",
+      "degrees": [
+        2,
+        2
+      ],
+      "load_degree": 6,
+      "steps": 0,
+      "lower": "52526700393370027624760173211839671265897181024654881/580530464216246935835709058557700404420319973553995776",
+      "upper": "63992710354705909520080322904294552275497942953691681/580530464216246935835709058557700404420319973553995776"
+    },
+    "certificate": {
+      "lower_sq": "715321695587896349066067919555119995616532142790177/580530464216246935835709058557700404420319973553995776",
+      "upper_sq": "12182192801225628975489992882377097644478333084961313/580530464216246935835709058557700404420319973553995776",
+      "D": "0.035102511572",
+      "U": "0.144860582369",
+      "decision": "above_tolerance",
+      "F_width": "437814985457341/295147905179352825856",
+      "C_width": "4441600695306256312335812647377219252653012325/224880714581982803759246183061386077426306514944"
+    },
+    "history": [
+      {
+        "elapsed_seconds": 0.32904976699865074,
+        "complete_cells": 2,
+        "load_degree": 6,
+        "degrees": [
+          2,
+          2
+        ],
+        "decision": "above_tolerance",
+        "F_width": "437814985457341/295147905179352825856",
+        "C_width": "4441600695306256312335812647377219252653012325/224880714581982803759246183061386077426306514944"
+      }
+    ],
+    "stop_reason": "decision",
+    "phases_seconds": {
+      "integral": 0.28661585500049114,
+      "witness": 0.04168905400001677
+    },
+    "work": {
+      "cells": 2,
+      "point_evaluations": 72,
+      "box_evaluations": 2,
+      "quadrature_panels": 2,
+      "seconds": 0.32916465499874903
+    }
+  },
+  "process_elapsed_seconds": 0.9075284830014425
+}

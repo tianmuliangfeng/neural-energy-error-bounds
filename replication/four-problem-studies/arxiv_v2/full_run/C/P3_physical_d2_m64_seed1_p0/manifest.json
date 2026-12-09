@@ -1,0 +1,84 @@
+{
+  "mode": "full_proposed",
+  "protocol_sha256": "7c44b4e5ff60a744a44c2b59f8c260dc87fe4ae9dad76e4d1780fec449abbc60",
+  "records": [
+    {
+      "job": {
+        "problem": "P3",
+        "seed": 1,
+        "depth": 2,
+        "width": 64,
+        "coordinate": "physical",
+        "penalty": 0
+      },
+      "hardware": {
+        "stage": "C Deep Ritz training",
+        "device_used": "cuda:0",
+        "precision": "float64",
+        "seed": 1,
+        "utc": "2026-12-08T08:51:48.625802+00:00",
+        "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "machine_arch": "x86_64",
+        "cpu": {
+          "model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+          "physical_cores": 1,
+          "logical_cpus": 2,
+          "available_logical_cpus": 2,
+          "memory_bytes": 13605818368,
+          "cgroup_cpu_max": "max 100000",
+          "cgroup_memory_max": "max"
+        },
+        "python": "3.13.16",
+        "python_implementation": "CPython",
+        "packages": {
+          "numpy": "2.4.6",
+          "torch": "2.14.1+cu130",
+          "scipy": "1.16.3"
+        },
+        "gpu_inventory": [
+          {
+            "index": "0",
+            "name": "Tesla T4",
+            "memory_MiB": "15360",
+            "driver": "580.82.07"
+          }
+        ],
+        "gpu_probe": "nvidia-smi",
+        "clock": "time.perf_counter",
+        "clock_resolution_seconds": 1e-09,
+        "kaggle_runtime": false,
+        "thread_environment": {
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "torch_runtime": {
+          "version": "2.14.1+cu130",
+          "cuda_build": "13.0",
+          "cudnn_version": 92801,
+          "intraop_threads": 1,
+          "interop_threads": 1,
+          "deterministic": true,
+          "selected_gpu": "Tesla T4",
+          "vram_bytes": 15637086208,
+          "compute_capability": [
+            7,
+            5
+          ]
+        }
+      },
+      "file": "P3_physical_d2_m64_seed1_p0.json",
+      "sha256": "033015422f5409527cd3d05e072ca986645f0650acc9861cab6cc8072a7abbcf",
+      "parameters": 4417,
+      "initial_F": 0.06327287912413374,
+      "final_F": -0.0037537966503636876,
+      "final_penalized_objective": -0.0037537966503636876,
+      "training_seconds": 90.80884503400011,
+      "adam_seconds": 84.52450362400032,
+      "lbfgs_evaluations": 531,
+      "max_first_row_l2": 4.106331391731527,
+      "product_spectral_norms": 263.07639536583827
+    }
+  ],
+  "device": "cuda:0"
+}

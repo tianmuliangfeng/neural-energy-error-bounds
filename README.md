@@ -2,6 +2,8 @@
 
 Code, frozen neural-network weights, and experiment records for **Two-sided bounds on the energy norm error of frozen neural networks for layered diffusion**, by Sixian Zeng.
 
+The expanded study tests absolute error certification, strict ranking of predictors on the same PDE, and the effect of network width and depth. To verify its archived results offline, run `python -B replication/four-problem-studies/verify.py` from the repository root. [Four-problem studies and reproduction instructions](replication/four-problem-studies/)
+
 Given a frozen temperature prediction and the data of a two-material diffusion problem, the verifier computes lower and upper bounds on the continuous energy-norm error. It bounds one network integral, constructs a conforming temperature and an equilibrated flux, and includes the error in approximating the heat source. Each certificate applies to the continuous field defined by the exact rational coefficients in its weight file.
 
 To trace a reported bound from implementation to result, start with the certificate code, the frozen weights, and the table of certified bounds. The study index covers the experiments that led to the final verifier. [Certificate code](replication/completion/code/completion_cert.py) · [Frozen weights](replication/completion/evidence/weights/) · [Certified bounds](replication/completion/evidence/case_costs.csv) · [Study index](replication/)

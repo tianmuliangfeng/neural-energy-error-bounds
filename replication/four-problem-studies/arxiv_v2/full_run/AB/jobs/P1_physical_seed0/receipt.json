@@ -1,0 +1,201 @@
+{
+  "job_id": "P1_physical_seed0",
+  "job": {
+    "problem": "P1",
+    "coordinate": "physical",
+    "family": "seed",
+    "seed": 0,
+    "width": 4,
+    "depth": 2,
+    "penalty": 0
+  },
+  "mode": "full",
+  "candidates": [
+    {
+      "id": "P1_physical_checkpoint1",
+      "family": "checkpoint",
+      "file": "P1_physical_checkpoint1.json",
+      "sha256": "2e9b2491f56d87d6cef4f3cc38cbcea6465b21a3abad9d6427bc5d4d09b57527",
+      "adam_step": 1,
+      "trajectory": "P1_physical_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P1_physical_checkpoint4",
+      "family": "checkpoint",
+      "file": "P1_physical_checkpoint4.json",
+      "sha256": "4fda1a840571a854a2bcf47390adfca00891187463791f4e01dd304ac1aeabbc",
+      "adam_step": 4,
+      "trajectory": "P1_physical_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P1_physical_checkpoint16",
+      "family": "checkpoint",
+      "file": "P1_physical_checkpoint16.json",
+      "sha256": "1b5abd75af5b33626a8a3ac39cad3da9c2b162a406a157d93eb7b42b1121f647",
+      "adam_step": 16,
+      "trajectory": "P1_physical_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P1_physical_checkpoint64",
+      "family": "checkpoint",
+      "file": "P1_physical_checkpoint64.json",
+      "sha256": "1d1da56d0dab5ebb405400ec3a8af2e76035c5caace5fd8b00350109b0b32553",
+      "adam_step": 64,
+      "trajectory": "P1_physical_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P1_physical_checkpoint256",
+      "family": "checkpoint",
+      "file": "P1_physical_checkpoint256.json",
+      "sha256": "371010ecec925ef897035fbc5df9b26ed1648aeb3d2a6d9d56252de3ca6f8b93",
+      "adam_step": 256,
+      "trajectory": "P1_physical_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P1_physical_checkpoint1024",
+      "family": "checkpoint",
+      "file": "P1_physical_checkpoint1024.json",
+      "sha256": "4240749fb5ffb4bb524bcbc196846e8093fd63f4f69a2367ea81b8418898d761",
+      "adam_step": 1024,
+      "trajectory": "P1_physical_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P1_physical_checkpoint4096",
+      "family": "checkpoint",
+      "file": "P1_physical_checkpoint4096.json",
+      "sha256": "5049cf02380d801232bee91f7a6d569aa3ae77961da33f3545f8f5ac9ab90bb8",
+      "adam_step": 4096,
+      "trajectory": "P1_physical_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P1_physical_checkpoint16384",
+      "family": "checkpoint",
+      "file": "P1_physical_checkpoint16384.json",
+      "sha256": "13b76c65f4e060e570a74983f2ee3c5619957562f0a8fc4af0a24ae1e949526c",
+      "adam_step": 16384,
+      "trajectory": "P1_physical_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P1_physical_seed0",
+      "family": "seed",
+      "file": "P1_physical_seed0.json",
+      "sha256": "9e23a0c1f829a99d3b7873cdc0cf9c7cad9a92936a98f3e28858e1316673896d",
+      "trajectory": "P1_physical_seed0",
+      "after_lbfgs": true
+    },
+    {
+      "id": "P1_physical_noise0.001_rep0",
+      "family": "perturbation",
+      "file": "P1_physical_noise0.001_rep0.json",
+      "sha256": "12534841225aaebb04bd6d956b42964154cad009aa6088cec881ee1429f29ac8",
+      "sigma": 0.001,
+      "replicate": 0,
+      "noise_seed": 17000,
+      "parent": "P1_physical_seed0",
+      "parent_sha256": "9e23a0c1f829a99d3b7873cdc0cf9c7cad9a92936a98f3e28858e1316673896d"
+    },
+    {
+      "id": "P1_physical_noise0.001_rep1",
+      "family": "perturbation",
+      "file": "P1_physical_noise0.001_rep1.json",
+      "sha256": "aede52277b019276f00a785ba3f8e7a40e32d38a98c2e2f74bc1c335c2bcc252",
+      "sigma": 0.001,
+      "replicate": 1,
+      "noise_seed": 17001,
+      "parent": "P1_physical_seed0",
+      "parent_sha256": "9e23a0c1f829a99d3b7873cdc0cf9c7cad9a92936a98f3e28858e1316673896d"
+    },
+    {
+      "id": "P1_physical_noise0.01_rep0",
+      "family": "perturbation",
+      "file": "P1_physical_noise0.01_rep0.json",
+      "sha256": "d2f58a6869dca223812a514f0ba2632857ebcf16563cc08794da1cd7b4dc1c76",
+      "sigma": 0.01,
+      "replicate": 0,
+      "noise_seed": 17000,
+      "parent": "P1_physical_seed0",
+      "parent_sha256": "9e23a0c1f829a99d3b7873cdc0cf9c7cad9a92936a98f3e28858e1316673896d"
+    },
+    {
+      "id": "P1_physical_noise0.01_rep1",
+      "family": "perturbation",
+      "file": "P1_physical_noise0.01_rep1.json",
+      "sha256": "2e2c85704fd42b63ccb4be97e67e083a2bcab1e9f99c059794b9ac16c13c7c56",
+      "sigma": 0.01,
+      "replicate": 1,
+      "noise_seed": 17001,
+      "parent": "P1_physical_seed0",
+      "parent_sha256": "9e23a0c1f829a99d3b7873cdc0cf9c7cad9a92936a98f3e28858e1316673896d"
+    }
+  ],
+  "training": {
+    "job": {
+      "problem": "P1",
+      "coordinate": "physical",
+      "family": "seed",
+      "seed": 0,
+      "width": 4,
+      "depth": 2,
+      "penalty": 0
+    },
+    "hardware": {
+      "stage": "A/B Deep Ritz training",
+      "device_used": "cpu",
+      "precision": "float64",
+      "seed": 0,
+      "utc": "2026-12-08T04:57:06.721416+00:00",
+      "os": "Windows-11-10.0.26300-SP0",
+      "machine_arch": "AMD64",
+      "cpu": {
+        "model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "physical_cores": 12,
+        "logical_cpus": 16,
+        "available_logical_cpus": 16,
+        "memory_bytes": 16785186816
+      },
+      "python": "3.14.7",
+      "python_implementation": "CPython",
+      "packages": {
+        "numpy": "2.5.3",
+        "torch": "2.14.1",
+        "scipy": "1.18.1"
+      },
+      "gpu_inventory": [],
+      "gpu_probe": "nvidia-smi unavailable",
+      "clock": "time.perf_counter",
+      "clock_resolution_seconds": 1e-07,
+      "kaggle_runtime": false,
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "torch_runtime": {
+        "version": "2.14.1+cpu",
+        "cuda_build": null,
+        "cudnn_version": null,
+        "intraop_threads": 1,
+        "interop_threads": 1,
+        "deterministic": true
+      }
+    },
+    "parameters": 37,
+    "initial_F": -0.004756884515426437,
+    "final_F": -0.009798374464233102,
+    "final_penalized_objective": -0.009798374464233102,
+    "training_seconds": 35.95023890000084,
+    "adam_seconds": 34.61014040000009,
+    "lbfgs_evaluations": 604,
+    "max_first_row_l2": 13.160148999574407,
+    "product_spectral_norms": 2088.1999728784663
+  },
+  "elapsed_seconds_including_export": 36.09798239999873,
+  "lock_sha256": "56da8d3f23a3d6c7b2be59bc092344373a3ca8337df18c1d599f26a35851f222"
+}

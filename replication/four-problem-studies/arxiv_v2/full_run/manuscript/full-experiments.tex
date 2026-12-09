@@ -1,0 +1,126 @@
+\subsection{Assessing and ranking multiple predictors on one PDE}\label{sec:pilot-sharing}
+For each of four previously studied problems we fixed 48 candidates. In the order
+$(\alpha,\kappa,f)$ the problems P1 to P4 were $(1/3,8,1)$, $(7/16,40,r)$,
+$(1/3,40,1)$ and $(7/16,1/40,r)$, with $r=(1+x+y)^{-1}$.
+The pool comprised 16 terminal seed runs, 16 intermediate Adam checkpoints,
+eight additional width runs, and eight perturbations of fitted weights per problem.
+We applied each route to the same candidates in the same order, starting with fresh
+state on each problem and route in each of three rounds. These timings assess
+specified predictors and exclude training and replacement.
+
+The adaptive route rebuilt its certificate for each candidate. The shared route
+requested $\varepsilon^2/32$ each for the projected witness gap and the network
+integral width. An undecided candidate could trigger one tighter witness, reused
+thereafter for candidates undecided by the base witness. The cold control rebuilt
+the base witness for every candidate. The FE distance route constructed a reference
+$z_h$ with verified error $\eta$, aiming for $\eta\leq\varepsilon/4$. It directly
+enclosed $\int a|\nabla v-\nabla z_h|^2$ by a materialwise Hermite rule and
+expanded the resulting distance interval by $\eta$ using the triangle inequality.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Assessment of specified predictors. Counts come from the first round. Times are medians of the round totals over the problems, in seconds, including witness or reference construction.}\label{tab:full-assessment}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Route & Certified & Above tolerance & Undecided & Time (s) \\ \midrule
+Adaptive & 64 & 127 & 1 & 255.76 \\
+Shared witness & 49 & 127 & 16 & 278.18 \\
+FE distance & 8 & 120 & 64 & 313.07 \\
+Cold fixed witness & 42 & 127 & 23 & 315.91 \\
+\bottomrule\end{tabular}
+\end{table}
+
+Floating Gauss accepted 65 fields and rejected 127 in 3.51 seconds by the same timing convention. The intersected strict intervals agreed with the Gauss classification on 190 fields. The counts for false acceptance, false rejection and unresolved comparisons were 1, 0 and 1, respectively. This diagnostic checks the absolute threshold only.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Witness reuse at the same base precision. Columns report the median cumulative time, in seconds, for the full pool after counting one build per candidate or one shared build per PDE. The final column gives the first measured prefix from which sharing was faster at every sampled larger prefix. A dash means none. The shared base clock excludes additional witness enrichment.}\label{tab:full-reuse}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+PDE & Fields & Cold (s) & Shared base (s) & First prefix \\ \midrule
+P1 & 48 & 32.17 & 26.08 & 1 \\
+P2 & 48 & 51.28 & 45.65 & 1 \\
+P3 & 48 & 53.78 & 46.44 & 2 \\
+P4 & 48 & 175.64 & 148.59 & 1 \\
+\bottomrule\end{tabular}
+\end{table}
+
+Combining the independent Fourier compliance enclosure with the physical network integral placed 16 fields in the sufficient acceptance band and 124 in the sufficient rejection band of the base witness. The remaining 52 were not assigned to either sufficient band by this post-decision check.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/assessment-prefix.pdf}
+\caption{Cumulative time to assess the first $N$ predictors of each PDE. Within each round we summed the measured prefixes over the PDEs, then took the round median. The shared route includes any additional witness refinement.}\label{fig:assessment-prefix}
+\end{figure}
+
+For pairwise comparisons, equation~\eqref{eq:pair} eliminates the common exact
+solution energy. We independently enclosed each physical functional with a
+15-second, 2,048-panel budget per predictor and retained the last complete
+enclosure at a limit. At each requested width we intersected all enclosures
+obtained so far for that predictor. Only disjoint intervals establish a strict
+order. A predictor remains a possible minimizer when its lower endpoint does not
+exceed the smallest upper endpoint in its pool.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Pairs ordered by strict signs of the physical functional difference. Columns give the counts at successive requested full widths. The final column counts candidates still consistent with attaining the smallest error at the tightest requested width.}\label{tab:full-ranking}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+PDE & Pairs & $1/64$ & $10^{-3}$ & $10^{-4}$ & Possible best \\ \midrule
+P1 & 1128 & 600 & 797 & 989 & 16 \\
+P2 & 1128 & 688 & 845 & 935 & 19 \\
+P3 & 1128 & 695 & 923 & 1011 & 15 \\
+P4 & 1128 & 914 & 965 & 966 & 2 \\
+\bottomrule\end{tabular}
+\end{table}
+
+Of 56 successive Adam checkpoint pairs, 51 had a certified error decrease, 1 an increase, and 4 neither result. For the strictly ordered pairs the independent two-mesh Gauss diagnostic gave 1760 agreeing signs, 35 conflicting signs and 2106 signs inside the diagnostic uncertainty margin.
+
+The single-worker physical-integral sweeps accumulated 194.35 seconds to the final checkpoint across the pool. Assessing every field by the adaptive absolute-error route took 255.76 seconds by median round total. The first time sums the individual integrator clocks and excludes the diagnostic, pair enumeration and process startup. The two procedures answer different questions.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/checkpoint-orders.pdf}
+\caption{Strict ordering of successive Adam checkpoints by their physical functional enclosures at requested width $10^{-4}$. Each column compares the iterate at the stated step with the one at the preceding recorded step, starting at step 1. A dash denotes overlapping intervals. No flux or PDE solve enters these comparisons.}\label{fig:checkpoint-orders}
+\end{figure}
+
+\subsection{Network width and depth at a fixed certification budget}\label{sec:pilot-size}
+The separate scale study trained 228 fields on the same four development problems
+with three seeds per configuration. Widths 4, 8, 16, 32 and 64 had two hidden
+layers. For each width we used the physical and resistance coordinates without
+regularization, and a resistance-coordinate variant penalizing the squared
+Frobenius norm of the first weight matrix with coefficient $10^{-4}$. At depths
+three and four we used widths 16 and 32 in resistance coordinates without a
+penalty. Training used binary64 arithmetic with a 16-node Gauss rule per axis
+on each material, 20,000 Adam steps and up to 500 L-BFGS iterations.
+After freezing the coefficients as exact binary rationals, we ran the
+physical-integral sweep and absolute-error verifier independently on each field,
+with nominal limits of 120 seconds and 16,384 active panels per run.
+The \hyperref[app:finite-depth]{finite-depth argument in Appendix~\ref*{app:jets}}
+repeats the affine and activation recurrences for each extra hidden layer,
+propagating the value and both first derivatives at the nodes. This preserves
+the hypotheses of Proposition~\ref{prop:panel-integral}. A narrow integral on its own certifies
+neither a small error nor a low end-to-end cost.
+
+The assessment pool came from 96 CPU training runs. Assessment and ranking ran serially on the same recorded 12th Gen Intel(R) Core(TM) i5-12500H configuration. The scale study used the following training devices (168 on 12th Gen Intel(R) Core(TM) i5-12500H, 60 on Tesla T4). The device assignment used calibration on Kaggle. The 60 GPU jobs were trained on Google Colab. The integral-width and absolute-error runs used a Google Colab CPU (Intel(R) Xeon(R) CPU @ 2.20GHz). Fixed-mesh replay and per-field diagnostics ran on the same platform after the online measurements.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Width and depth of the frozen networks. Three columns count physical functional integrals that reached the requested width. The last three count certified, above-tolerance and undecided results from a separate absolute-error run on the same weights.}\label{tab:full-scaling}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+Depth & Width & Fields & $1/64$ & $10^{-3}$ & $10^{-4}$ & Cert. & Above & Undec. \\ \midrule
+2 & 4 & 36 & 36 & 36 & 36 & 20 & 16 & 0 \\
+2 & 8 & 36 & 36 & 36 & 36 & 21 & 15 & 0 \\
+2 & 16 & 36 & 36 & 36 & 36 & 21 & 15 & 0 \\
+2 & 32 & 36 & 36 & 33 & 32 & 24 & 12 & 0 \\
+2 & 64 & 36 & 28 & 25 & 22 & 19 & 8 & 9 \\
+3 & 16 & 12 & 11 & 10 & 9 & 3 & 1 & 8 \\
+3 & 32 & 12 & 9 & 6 & 3 & 0 & 1 & 11 \\
+4 & 16 & 12 & 9 & 6 & 3 & 1 & 0 & 11 \\
+4 & 32 & 12 & 0 & 0 & 0 & 0 & 0 & 12 \\
+\bottomrule\end{tabular}
+\end{table}
+
+For the nominal 120-second budget, the integral run stopped on time in 51 of 228 fields and the absolute-error run stopped on time in 51 of 228 fields. The largest internal time among these runs was 120.93 seconds. An interrupted calculation retained its last complete enclosure.
+
+Among the 60 like-for-like resistance-coordinate pairs, physical functional differences proved that regularization lowered the true energy error in 11 cases and raised it in 22. The remaining 27 pairs were unresolved. Both integrals attained the tightest width in 56 of 60 pairs. The median regularized-to-unregularized online time ratio on this subset was 0.14. A log--log fit of panel count against the largest first-layer row norm was available in 36 groups, with median slope 0.14. Width varied within each fit, and fits used only attained tight targets.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/scaling-relations.pdf}
+\caption{Scaling measurements. Left, median time per node of a panel sum and per derivative-bound box by architecture. Right, active panels against the largest Euclidean norm of a first-layer weight row. Filled points reached width $10^{-4}$. Open triangles show the active mesh at a budget stop without establishing that width. The dashed segment illustrates slope two on logarithmic axes.}\label{fig:scaling-relations}
+\end{figure}

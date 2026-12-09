@@ -1,0 +1,125 @@
+{
+  "method": "widths",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "de2f766dac113ea2efd3d883d8cfd6e1412dfaf4f76e8358c5548e992d24aeae",
+    "name": "P2_resistance_d2_m64_seed2_p0.0001.json",
+    "interface": "7/16",
+    "kappa": "40",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      64,
+      64
+    ],
+    "parameters": 4417,
+    "max_first_row_l2_diagnostic": 0.08407161415948178
+  },
+  "hardware": {
+    "stage": "C widths verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T11:21:15.150364+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "method": "hermite",
+    "weights_sha256": "de2f766dac113ea2efd3d883d8cfd6e1412dfaf4f76e8358c5548e992d24aeae",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "bits": 70,
+    "gauss_nodes": 6,
+    "checkpoints": [
+      {
+        "target": "1/64",
+        "hit": true,
+        "lower": "-471560112409241981/147573952589676412928",
+        "upper": "-637078539403733633/590295810358705651712",
+        "width": "1249161910233234291/590295810358705651712",
+        "quadrature_radius": "1249161910233233545/1180591620717411303424",
+        "cells": 2,
+        "box_evaluations": 2,
+        "quadrature_panels": 2,
+        "point_evaluations": 72,
+        "seconds": 0.8627039450002485
+      },
+      {
+        "target": "1/1000",
+        "hit": true,
+        "lower": "-2690978625558375929/1180591620717411303424",
+        "upper": "-1177847941634811439/590295810358705651712",
+        "width": "335282742288753051/1180591620717411303424",
+        "quadrature_radius": "167641371144375775/1180591620717411303424",
+        "cells": 3,
+        "box_evaluations": 4,
+        "quadrature_panels": 4,
+        "point_evaluations": 144,
+        "seconds": 1.7140278970000509
+      },
+      {
+        "target": "1/10000",
+        "hit": true,
+        "lower": "-630859362907147639/295147905179352825856",
+        "upper": "-630810404747562247/295147905179352825856",
+        "width": "3059884974087/18446744073709551616",
+        "quadrature_radius": "97916319170033/1180591620717411303424",
+        "cells": 4,
+        "box_evaluations": 6,
+        "quadrature_panels": 6,
+        "point_evaluations": 216,
+        "seconds": 2.5870251610003834
+      }
+    ],
+    "terminal": {
+      "lower": "-630859362907147639/295147905179352825856",
+      "upper": "-630810404747562247/295147905179352825856",
+      "width": "3059884974087/18446744073709551616",
+      "quadrature_radius": "97916319170033/1180591620717411303424",
+      "cells": 4,
+      "box_evaluations": 6,
+      "quadrature_panels": 6,
+      "point_evaluations": 216,
+      "seconds": 2.5870251610003834
+    },
+    "work": {
+      "cells": 4,
+      "box_evaluations": 6,
+      "quadrature_panels": 6,
+      "point_evaluations": 216,
+      "seconds": 2.5870462749999206
+    },
+    "stop_reason": "all_widths"
+  },
+  "process_elapsed_seconds": 3.0533224789996893
+}

@@ -1,0 +1,10 @@
+{
+  "target_full_widths": ["1/64", "1/1000", "1/10000"],
+  "leaf_cap": 2048,
+  "seconds_per_weight": 15,
+  "measured": "One physical-load Hermite sweep for each supplied weight. Elapsed seconds and counters grow cumulatively across widths within that sweep. Input reads and cold rule construction are included in the integrator timer; worker and process startup, manifest validation, numerical diagnostic and post-processing are excluded. Multiple workers contend for resources; report their summed per-weight seconds separately from whole-pass wall time.",
+  "ranking": "Under the same physical PDE intersect completed enclosures through each target, including retained enclosures on timeout. A strict sign of F_a-F_b decides which true energy error is smaller. A zero endpoint counts as a tie in knowledge, not proof of equal errors. Retain i whenever L_i <= min_j(H_j).",
+  "trajectories": "Only pre-L-BFGS Adam snapshots in the same trajectory, strictly sorted by integer adam_step; compare adjacent pairs. Count certified decreases, increases and unseparated intervals.",
+  "diagnostic": "After all strict computations, independently evaluate the physical functional with composite Gauss-8 on 4 and 8 uniform panels per axis per material. A numerical sign is usable only when its margin exceeds four times the sum of the two absolute successive mesh changes plus 64 binary64 epsilons times max(1,abs(Fa),abs(Fb)). This is a numerical consistency diagnostic with an explicit unresolved category, not a priori or a posteriori rigorous reference error control. Report any disagreement.",
+  "frozen_pool": "Use every ID in candidates.json; verify file hashes and physical data against the training protocol and pool.json before issuing any decision."
+}

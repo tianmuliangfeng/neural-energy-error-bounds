@@ -1,0 +1,7 @@
+{
+  "legacy_controller_pid": 33544,
+  "verified_weights": 192,
+  "machine_link_sha256": "52fc0b9a8949c9287380fea971f3ecefa718d346e7c90e573aaae9a1f8dd3bc0",
+  "assessment_receipts_sha256": "60adcb91ad07be4697e365ec96155e00e05ed457711cc263c2439cf560902b50",
+  "ranking_results_sha256": "c0136cdce95bd4c8d27cb9f689fe6ecdcc70b4e84f06f8f8e7d52c294479353c"
+}

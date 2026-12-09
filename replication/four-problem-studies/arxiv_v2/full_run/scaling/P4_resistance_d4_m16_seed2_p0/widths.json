@@ -1,0 +1,114 @@
+{
+  "method": "widths",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "0f8792e5b44875e8e2189d708c297f29de308191a5be9ae62d5fee99d3b100e6",
+    "name": "P4_resistance_d4_m16_seed2_p0.json",
+    "interface": "7/16",
+    "kappa": "1/40",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "architecture": "dense_tanh_layers",
+    "hidden_widths": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "parameters": 881,
+    "max_first_row_l2_diagnostic": 3.918306562045117
+  },
+  "hardware": {
+    "stage": "C widths verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T14:43:30.484335+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "checkpoints": [
+      {
+        "target": "1/64",
+        "hit": false,
+        "lower": "-1679231563094667236259301432682413072599130878746108686395852168644111/590295810358705651712",
+        "upper": "1679231563094667236259301432682413072599130878746476949278869759870251/590295810358705651712",
+        "width": "1679231563094667236259301432682413072599130878746292817837360964257181/295147905179352825856",
+        "cells": 2,
+        "point_evaluations": 72,
+        "box_evaluations": 2,
+        "seconds": 0.901297849999537
+      },
+      {
+        "target": "1/1000",
+        "hit": false,
+        "lower": "-1679231563094667236259301432682413072599130878746108686395852168644111/590295810358705651712",
+        "upper": "1679231563094667236259301432682413072599130878746476949278869759870251/590295810358705651712",
+        "width": "1679231563094667236259301432682413072599130878746292817837360964257181/295147905179352825856",
+        "cells": 2,
+        "point_evaluations": 72,
+        "box_evaluations": 2,
+        "seconds": 0.901297849999537
+      },
+      {
+        "target": "1/10000",
+        "hit": false,
+        "lower": "-1679231563094667236259301432682413072599130878746108686395852168644111/590295810358705651712",
+        "upper": "1679231563094667236259301432682413072599130878746476949278869759870251/590295810358705651712",
+        "width": "1679231563094667236259301432682413072599130878746292817837360964257181/295147905179352825856",
+        "cells": 2,
+        "point_evaluations": 72,
+        "box_evaluations": 2,
+        "seconds": 0.901297849999537
+      }
+    ],
+    "terminal": {
+      "lower": "-1679231563094667236259301432682413072599130878746108686395852168644111/590295810358705651712",
+      "upper": "1679231563094667236259301432682413072599130878746476949278869759870251/590295810358705651712",
+      "width": "1679231563094667236259301432682413072599130878746292817837360964257181/295147905179352825856",
+      "cells": 2,
+      "point_evaluations": 72,
+      "box_evaluations": 2,
+      "seconds": 0.901297849999537
+    },
+    "work": {
+      "seconds": 120.03946405500028,
+      "cells": 1939,
+      "point_evaluations": 72,
+      "box_evaluations": 3876
+    },
+    "stop_reason": "time_budget",
+    "weights_sha256": "0f8792e5b44875e8e2189d708c297f29de308191a5be9ae62d5fee99d3b100e6",
+    "bits": 70
+  },
+  "process_elapsed_seconds": 120.63389357500273
+}

@@ -1,0 +1,18 @@
+{
+  "methods": ["widths","absolute"],
+  "widths":["1/64","1/1000","1/10000"],
+  "tolerance":"3/200",
+  "ratio":2,
+  "per_method_seconds":120,
+  "per_method_cells":16384,
+  "bits":70,
+  "gauss_nodes":6,
+  "witness_initial_degree":2,
+  "witness_max_degree":12,
+  "load_initial_degree":6,
+  "load_max_degree":12,
+  "witness_coefficient_bits":50,
+  "clock":"Independent fresh processes; timer for each method begins before decoding weights, excludes process, module, hardware and baseline-archive setup. Parent measures process elapsed separately. The initial complete two-material integral and the first witness are indivisible; subsequent limits are checked before mesh subdivisions, new panel evaluations and witness/projection refinement operations. Return the latest complete certified interval on a limit; report measured overruns.",
+  "allocation":"Width traversal uses the original three targets. Independent absolute traversal uses physical F_f; for projected data transfer [P,J] on projected compliance to physical compliance with outward rounding and oscillation, then add F_f. Start at two panels. If undecided improve the largest improvable contributor among F width, raw witness width and extra physical-compliance width due to load transfer; break ties in order integral, witness, data. Refine F until analytic 2*radius <= previous F width/4, with at least one split. If the active-cell ceiling is reached, complete that mesh if deadline permits and continue any eligible witness refinements. Final certificate uses the last complete F on any interruption. Each new witness uses the same prescribed local-gap refinement.",
+  "full_workload":"One independent widths trial and one independent absolute trial for every frozen full training job from protocol.json. Explicit file tests and budget overrides are smoke tests. Singular depth cross-checks and shorter feasibility pilots are recorded separately."
+}

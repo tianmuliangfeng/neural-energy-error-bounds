@@ -1,0 +1,125 @@
+{
+  "method": "widths",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "5a193b159daab7f1976ff0ac0e59379edb4885ef3a5618860a39351953f89ee9",
+    "name": "P1_resistance_d2_m4_seed1_p0.0001.json",
+    "interface": "1/3",
+    "kappa": "8",
+    "load": "constant",
+    "coordinate": "resistance",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      4,
+      4
+    ],
+    "parameters": 37,
+    "max_first_row_l2_diagnostic": 0.06356660227886868
+  },
+  "hardware": {
+    "stage": "C widths verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T10:15:15.474509+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "method": "hermite",
+    "weights_sha256": "5a193b159daab7f1976ff0ac0e59379edb4885ef3a5618860a39351953f89ee9",
+    "load": "constant",
+    "coordinate": "resistance",
+    "bits": 70,
+    "gauss_nodes": 6,
+    "checkpoints": [
+      {
+        "target": "1/64",
+        "hit": true,
+        "lower": "-17909166188739388395/1180591620717411303424",
+        "upper": "-1134756680055338269/590295810358705651712",
+        "width": "15639652828628711857/1180591620717411303424",
+        "quadrature_radius": "7819826413960456785/1180591620717411303424",
+        "cells": 111,
+        "box_evaluations": 220,
+        "quadrature_panels": 113,
+        "point_evaluations": 4068,
+        "seconds": 1.156267611000203
+      },
+      {
+        "target": "1/1000",
+        "hit": true,
+        "lower": "-10663920787230575915/1180591620717411303424",
+        "upper": "-4757379288697105653/590295810358705651712",
+        "width": "1149162209836364609/1180591620717411303424",
+        "quadrature_radius": "574581104564296305/1180591620717411303424",
+        "cells": 136,
+        "box_evaluations": 270,
+        "quadrature_panels": 163,
+        "point_evaluations": 5868,
+        "seconds": 1.424986932000138
+      },
+      {
+        "target": "1/10000",
+        "hit": true,
+        "lower": "-10148000001444501725/1180591620717411303424",
+        "upper": "-10030678984077103945/1180591620717411303424",
+        "width": "29330254341849445/295147905179352825856",
+        "quadrature_radius": "58660508329836379/1180591620717411303424",
+        "cells": 192,
+        "box_evaluations": 382,
+        "quadrature_panels": 261,
+        "point_evaluations": 9396,
+        "seconds": 1.985708829000032
+      }
+    ],
+    "terminal": {
+      "lower": "-10148000001444501725/1180591620717411303424",
+      "upper": "-10030678984077103945/1180591620717411303424",
+      "width": "29330254341849445/295147905179352825856",
+      "quadrature_radius": "58660508329836379/1180591620717411303424",
+      "cells": 192,
+      "box_evaluations": 382,
+      "quadrature_panels": 261,
+      "point_evaluations": 9396,
+      "seconds": 1.985708829000032
+    },
+    "work": {
+      "cells": 192,
+      "box_evaluations": 382,
+      "quadrature_panels": 261,
+      "point_evaluations": 9396,
+      "seconds": 1.985723753000002
+    },
+    "stop_reason": "all_widths"
+  },
+  "process_elapsed_seconds": 2.568306644999666
+}

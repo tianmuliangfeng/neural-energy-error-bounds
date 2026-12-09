@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "mode": "full",
+  "runtime": {
+    "python": "3.14.7",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.5.3",
+    "device": "cpu",
+    "cuda_build": null,
+    "gpu": null
+  },
+  "sources": {
+    "experiments/pool/protocol.json": "7201bfd776a29b6e30ab1a640a49bea2fb1a62fc81c7e8072b9525de17be8783",
+    "experiments/pool/generate.py": "ec3398ab1f3bdc4655ce57cfe34b158c27c13141952cfbb8d829b091826b698d",
+    "experiments/scaling/train.py": "2d09ee95378fa006fd3cb8a404c5eb4d295ccf89ff8b8b571acfc674d4432715",
+    "experiments/scaling/protocol.json": "7c44b4e5ff60a744a44c2b59f8c260dc87fe4ae9dad76e4d1780fec449abbc60",
+    "hardware.py": "f4b59ab643320f159b41eea71a47bf7de8dd9144484b09cd86c0f892f8a502f8"
+  },
+  "candidate_plan": {
+    "version": 1,
+    "studies": "A and B. Freeze these inputs before starting the routes, sorting the models or reading independent reference errors. These four PDEs appeared in the submitted study and are development cases.",
+    "problems": {
+      "P1": [
+        "1/3",
+        "8",
+        "constant"
+      ],
+      "P2": [
+        "7/16",
+        "40",
+        "reciprocal"
+      ],
+      "P3": [
+        "1/3",
+        "40",
+        "constant"
+      ],
+      "P4": [
+        "7/16",
+        "1/40",
+        "reciprocal"
+      ]
+    },
+    "coordinates": [
+      "physical",
+      "resistance"
+    ],
+    "seed_family": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "width": 4
+    },
+    "width_family": {
+      "widths": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "seed": 20261208
+    },
+    "network": "Two tanh hidden layers with equal width, unregularized, default float64 PyTorch Linear initialization, B(t)B(y) boundary factors. Each coordinate uses the same seeds. All eight seed-family terminal predictors and all four width-family terminal predictors per coordinate include L-BFGS.",
+    "trajectory": "The seed-family seed 0 in each coordinate also provides eight post-Adam-update snapshots. All snapshots precede L-BFGS. Their final post-L-BFGS fit occurs once in the seed family. No separate training jobs or selection by loss for snapshots.",
+    "perturbations": {
+      "sigma": [
+        0.001,
+        0.01
+      ],
+      "replicates": [
+        0,
+        1
+      ],
+      "parent": "Post-L-BFGS seed-family seed 0 for each coordinate.",
+      "rng": "NumPy PCG64. Seed 17000+100*problem_index+10*coordinate_index+replicate, with indices P1..P4 and physical/resistance starting at 0. Reuse the direction across amplitudes. Traverse W1,b1,W2,b2,w3,b3 in that order, arrays in C order. Draw one standard normal per scalar. Replace each theta by binary64(theta+sigma*abs(theta)*Z), then freeze the exact binary64 rational. Zero entries stay zero."
+    },
+    "candidate_count": "Per PDE: 16 distinct seed jobs + 16 snapshots + 8 width jobs + 8 derived perturbations = 48 files, 24 training trajectories. Report identical file hashes if they occur. No filtering based on loss, certification or reference solution.",
+    "trial_order": "Within each PDE order candidate IDs by SHA-256 of their UTF-8 names (IDs include PDE, coordinate, family and seed/step/width/perturbation). Use the same order on each assessment route. Use the integer Adam step for trajectory comparisons.",
+    "training": "Deep Ritz energy on a physical tensor Gauss grid per material. Include transformed physical gradient and the original physical load. Adam cosine decay to zero, then L-BFGS strong Wolfe as in the scaling trainer. Return the final iterate. Single CPU thread; deterministic torch algorithms. CUDA timing is synchronized, CUDA uses CUBLAS_WORKSPACE_CONFIG=:4096:8. Keep device families and software configurations separate.",
+    "full": {
+      "gauss_order_per_axis_per_material": 16,
+      "adam_steps": 20000,
+      "adam_initial_lr": 0.001,
+      "lbfgs_max_iter": 500,
+      "checkpoint_steps": [
+        1,
+        4,
+        16,
+        64,
+        256,
+        1024,
+        4096,
+        16384
+      ]
+    },
+    "pilot": {
+      "problem": "P1",
+      "coordinate": "resistance",
+      "job": "seed0",
+      "gauss_order_per_axis_per_material": 8,
+      "adam_steps": 250,
+      "adam_initial_lr": 0.001,
+      "lbfgs_max_iter": 20,
+      "checkpoint_steps": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    "pilot_scope": "One CPU seed trajectory and independent reconstruction checks. Timing includes callback export and is from a short Gauss-8, 250-step job; it is not a full-grid or GPU runtime estimate."
+  },
+  "planned_jobs": [
+    "P1_physical_seed0",
+    "P1_physical_seed1",
+    "P1_physical_seed2",
+    "P1_physical_seed3",
+    "P1_physical_seed4",
+    "P1_physical_seed5",
+    "P1_physical_seed6",
+    "P1_physical_seed7",
+    "P1_physical_width4",
+    "P1_physical_width6",
+    "P1_physical_width8",
+    "P1_physical_width12",
+    "P1_resistance_seed0",
+    "P1_resistance_seed1",
+    "P1_resistance_seed2",
+    "P1_resistance_seed3",
+    "P1_resistance_seed4",
+    "P1_resistance_seed5",
+    "P1_resistance_seed6",
+    "P1_resistance_seed7",
+    "P1_resistance_width4",
+    "P1_resistance_width6",
+    "P1_resistance_width8",
+    "P1_resistance_width12",
+    "P2_physical_seed0",
+    "P2_physical_seed1",
+    "P2_physical_seed2",
+    "P2_physical_seed3",
+    "P2_physical_seed4",
+    "P2_physical_seed5",
+    "P2_physical_seed6",
+    "P2_physical_seed7",
+    "P2_physical_width4",
+    "P2_physical_width6",
+    "P2_physical_width8",
+    "P2_physical_width12",
+    "P2_resistance_seed0",
+    "P2_resistance_seed1",
+    "P2_resistance_seed2",
+    "P2_resistance_seed3",
+    "P2_resistance_seed4",
+    "P2_resistance_seed5",
+    "P2_resistance_seed6",
+    "P2_resistance_seed7",
+    "P2_resistance_width4",
+    "P2_resistance_width6",
+    "P2_resistance_width8",
+    "P2_resistance_width12",
+    "P3_physical_seed0",
+    "P3_physical_seed1",
+    "P3_physical_seed2",
+    "P3_physical_seed3",
+    "P3_physical_seed4",
+    "P3_physical_seed5",
+    "P3_physical_seed6",
+    "P3_physical_seed7",
+    "P3_physical_width4",
+    "P3_physical_width6",
+    "P3_physical_width8",
+    "P3_physical_width12",
+    "P3_resistance_seed0",
+    "P3_resistance_seed1",
+    "P3_resistance_seed2",
+    "P3_resistance_seed3",
+    "P3_resistance_seed4",
+    "P3_resistance_seed5",
+    "P3_resistance_seed6",
+    "P3_resistance_seed7",
+    "P3_resistance_width4",
+    "P3_resistance_width6",
+    "P3_resistance_width8",
+    "P3_resistance_width12",
+    "P4_physical_seed0",
+    "P4_physical_seed1",
+    "P4_physical_seed2",
+    "P4_physical_seed3",
+    "P4_physical_seed4",
+    "P4_physical_seed5",
+    "P4_physical_seed6",
+    "P4_physical_seed7",
+    "P4_physical_width4",
+    "P4_physical_width6",
+    "P4_physical_width8",
+    "P4_physical_width12",
+    "P4_resistance_seed0",
+    "P4_resistance_seed1",
+    "P4_resistance_seed2",
+    "P4_resistance_seed3",
+    "P4_resistance_seed4",
+    "P4_resistance_seed5",
+    "P4_resistance_seed6",
+    "P4_resistance_seed7",
+    "P4_resistance_width4",
+    "P4_resistance_width6",
+    "P4_resistance_width8",
+    "P4_resistance_width12"
+  ]
+}

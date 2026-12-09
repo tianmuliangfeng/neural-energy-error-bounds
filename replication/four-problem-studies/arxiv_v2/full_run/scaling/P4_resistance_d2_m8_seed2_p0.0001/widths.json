@@ -1,0 +1,125 @@
+{
+  "method": "widths",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "f5f714cfb47a638081f3862fe178588f96596ff3535c6683cb9954d603724e19",
+    "name": "P4_resistance_d2_m8_seed2_p0.0001.json",
+    "interface": "7/16",
+    "kappa": "1/40",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      8,
+      8
+    ],
+    "parameters": 105,
+    "max_first_row_l2_diagnostic": 0.7214387214645246
+  },
+  "hardware": {
+    "stage": "C widths verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T14:15:33.888362+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "method": "hermite",
+    "weights_sha256": "f5f714cfb47a638081f3862fe178588f96596ff3535c6683cb9954d603724e19",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "bits": 70,
+    "gauss_nodes": 6,
+    "checkpoints": [
+      {
+        "target": "1/64",
+        "hit": true,
+        "lower": "-58742833221651509763/590295810358705651712",
+        "upper": "-51488022489725552225/590295810358705651712",
+        "width": "3627405365962978769/295147905179352825856",
+        "quadrature_radius": "7254810731925730539/1180591620717411303424",
+        "cells": 75,
+        "box_evaluations": 148,
+        "quadrature_panels": 77,
+        "point_evaluations": 2772,
+        "seconds": 2.271112141002959
+      },
+      {
+        "target": "1/1000",
+        "hit": true,
+        "lower": "-13800001509763329035/147573952589676412928",
+        "upper": "-110061699344646438705/1180591620717411303424",
+        "width": "338312733460193575/1180591620717411303424",
+        "quadrature_radius": "42289091682467443/295147905179352825856",
+        "cells": 80,
+        "box_evaluations": 158,
+        "quadrature_panels": 87,
+        "point_evaluations": 3132,
+        "seconds": 2.4476290350030467
+      },
+      {
+        "target": "1/10000",
+        "hit": true,
+        "lower": "-110288398962692240847/1180591620717411303424",
+        "upper": "-55086655928961769471/590295810358705651712",
+        "width": "115087104768701905/1180591620717411303424",
+        "quadrature_radius": "7192944048015481/147573952589676412928",
+        "cells": 111,
+        "box_evaluations": 220,
+        "quadrature_panels": 149,
+        "point_evaluations": 5364,
+        "seconds": 3.3609632510015217
+      }
+    ],
+    "terminal": {
+      "lower": "-110288398962692240847/1180591620717411303424",
+      "upper": "-55086655928961769471/590295810358705651712",
+      "width": "115087104768701905/1180591620717411303424",
+      "quadrature_radius": "7192944048015481/147573952589676412928",
+      "cells": 111,
+      "box_evaluations": 220,
+      "quadrature_panels": 149,
+      "point_evaluations": 5364,
+      "seconds": 3.3609632510015217
+    },
+    "work": {
+      "cells": 111,
+      "box_evaluations": 220,
+      "quadrature_panels": 149,
+      "point_evaluations": 5364,
+      "seconds": 3.3609773450007197
+    },
+    "stop_reason": "all_widths"
+  },
+  "process_elapsed_seconds": 3.9353178109995497
+}

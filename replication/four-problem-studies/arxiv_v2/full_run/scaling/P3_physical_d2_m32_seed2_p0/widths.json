@@ -1,0 +1,125 @@
+{
+  "method": "widths",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "a3fb88cc37a75fa9a03f4268c34e5e73b6c54c12384cd19287e229f9187912a1",
+    "name": "P3_physical_d2_m32_seed2_p0.json",
+    "interface": "1/3",
+    "kappa": "40",
+    "load": "constant",
+    "coordinate": "physical",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      32,
+      32
+    ],
+    "parameters": 1185,
+    "max_first_row_l2_diagnostic": 6.151563541554191
+  },
+  "hardware": {
+    "stage": "C widths verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T12:08:37.735229+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "method": "hermite",
+    "weights_sha256": "a3fb88cc37a75fa9a03f4268c34e5e73b6c54c12384cd19287e229f9187912a1",
+    "load": "constant",
+    "coordinate": "physical",
+    "bits": 70,
+    "gauss_nodes": 6,
+    "checkpoints": [
+      {
+        "target": "1/64",
+        "hit": true,
+        "lower": "-3195065995248985101/295147905179352825856",
+        "upper": "2124505705292601283/590295810358705651712",
+        "width": "8514637695790571485/590295810358705651712",
+        "quadrature_radius": "4257318847895281203/590295810358705651712",
+        "cells": 85,
+        "box_evaluations": 168,
+        "quadrature_panels": 87,
+        "point_evaluations": 3132,
+        "seconds": 11.892880690000311
+      },
+      {
+        "target": "1/1000",
+        "hit": true,
+        "lower": "-4828574028847566483/1180591620717411303424",
+        "upper": "-3702679136028175691/1180591620717411303424",
+        "width": "140736861602423849/147573952589676412928",
+        "quadrature_radius": "562947446409686195/1180591620717411303424",
+        "cells": 125,
+        "box_evaluations": 248,
+        "quadrature_panels": 163,
+        "point_evaluations": 5868,
+        "seconds": 18.15197800199894
+      },
+      {
+        "target": "1/10000",
+        "hit": true,
+        "lower": "-4322358471143272587/1180591620717411303424",
+        "upper": "-2104448784344446521/590295810358705651712",
+        "width": "113460902454379545/1180591620717411303424",
+        "quadrature_radius": "14182612806795103/295147905179352825856",
+        "cells": 176,
+        "box_evaluations": 350,
+        "quadrature_panels": 260,
+        "point_evaluations": 9360,
+        "seconds": 28.488162200999795
+      }
+    ],
+    "terminal": {
+      "lower": "-4322358471143272587/1180591620717411303424",
+      "upper": "-2104448784344446521/590295810358705651712",
+      "width": "113460902454379545/1180591620717411303424",
+      "quadrature_radius": "14182612806795103/295147905179352825856",
+      "cells": 176,
+      "box_evaluations": 350,
+      "quadrature_panels": 260,
+      "point_evaluations": 9360,
+      "seconds": 28.488162200999795
+    },
+    "work": {
+      "cells": 176,
+      "box_evaluations": 350,
+      "quadrature_panels": 260,
+      "point_evaluations": 9360,
+      "seconds": 28.488181634000284
+    },
+    "stop_reason": "all_widths"
+  },
+  "process_elapsed_seconds": 28.89914854699964
+}

@@ -1,0 +1,118 @@
+{
+  "method": "absolute",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "dd823365dc03c62a335653015d51352bfd905c25ed6a62f089d4e5539b188f71",
+    "name": "P4_resistance_d2_m4_seed1_p0.json",
+    "interface": "7/16",
+    "kappa": "1/40",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      4,
+      4
+    ],
+    "parameters": 37,
+    "max_first_row_l2_diagnostic": 1.8675306083011267
+  },
+  "hardware": {
+    "stage": "C absolute verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T13:56:25.304468+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "weights_sha256": "dd823365dc03c62a335653015d51352bfd905c25ed6a62f089d4e5539b188f71",
+    "bits": 70,
+    "terminal": {
+      "lower": "-105365120593139392537/1180591620717411303424",
+      "upper": "-13170575846800467431/147573952589676412928",
+      "width": "513818735653089/1180591620717411303424",
+      "cells": 2,
+      "point_evaluations": 72,
+      "box_evaluations": 2,
+      "quadrature_panels": 2
+    },
+    "witness": {
+      "primal": "262872025641868129733576917836346470407/2899181826432692326568316861899027251200",
+      "dual": "1796722944067067608780087422246313539579761/16330683530851013778200905213518515955302400",
+      "oscillation": "241246739350005925364113/761925497812120037358567424",
+      "degrees": [
+        2,
+        2
+      ],
+      "load_degree": 6,
+      "steps": 0,
+      "lower": "52526700393370027624760173211839671265897181024654881/580530464216246935835709058557700404420319973553995776",
+      "upper": "63992710354705909520080322904294552275497942953691681/580530464216246935835709058557700404420319973553995776"
+    },
+    "certificate": {
+      "lower_sq": "715675059337726072605237430278620827191378290972193/580530464216246935835709058557700404420319973553995776",
+      "upper_sq": "12181937679953834293946415390298969994928618854877729/580530464216246935835709058557700404420319973553995776",
+      "D": "0.035111180695",
+      "U": "0.144859065515",
+      "decision": "above_tolerance",
+      "F_width": "513818735653089/1180591620717411303424",
+      "C_width": "4441600695306256312335812647377219252653012325/224880714581982803759246183061386077426306514944"
+    },
+    "history": [
+      {
+        "elapsed_seconds": 0.13245885600008478,
+        "complete_cells": 2,
+        "load_degree": 6,
+        "degrees": [
+          2,
+          2
+        ],
+        "decision": "above_tolerance",
+        "F_width": "513818735653089/1180591620717411303424",
+        "C_width": "4441600695306256312335812647377219252653012325/224880714581982803759246183061386077426306514944"
+      }
+    ],
+    "stop_reason": "decision",
+    "phases_seconds": {
+      "integral": 0.10662464400047611,
+      "witness": 0.025490925001577125
+    },
+    "work": {
+      "cells": 2,
+      "point_evaluations": 72,
+      "box_evaluations": 2,
+      "quadrature_panels": 2,
+      "seconds": 0.13254835699990508
+    }
+  },
+  "process_elapsed_seconds": 0.5772108210003353
+}

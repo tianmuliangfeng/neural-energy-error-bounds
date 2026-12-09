@@ -1,0 +1,16 @@
+{
+  "study": "Fixed-predictor assessment on the four previously studied physical problems. Use all 192 weight files in a sealed full training pool. A smoke uses only the separate short-trajectory training pool.",
+  "epsilon": "3/200",
+  "beta": "2",
+  "rounds": 3,
+  "route_order": ["adaptive", "shared", "distance", "gauss", "cold_control"],
+  "schedule": "Three serial rounds; iterate the manifest PDE order. Rotate the five routes by PDE index plus round index. Keep the same hash-ordered candidate sequence on all routes. Each (round,PDE,route) starts in its own process with cold numerical state. CPU only.",
+  "adaptive": "R1: original adaptive certificate, fresh numerical state for each candidate, unchanged budgets.",
+  "shared": "R2: one projected-load witness per PDE at the original fixed accuracy. All candidates are assessed first against that same witness. For a base undecided candidate, optionally tighten the same witness state once to a gap 16 times smaller with maximum polynomial degree 12. Reuse that second witness for subsequent base-undecided candidates. Keep the same load degree and F_n interval; intersect the two valid physical squared-error intervals. Record original and enriched results, work and stopping reasons. Never alter the base decision for other candidates. Witness refinement can be ineffective when F or load projection dominates. The mode is fixed before the first assessment.",
+  "distance": "R3: solve once per physical PDE for a reference FE field targeting error epsilon/4 and use its actual upper bound. Integrate the squared gradient difference directly at the same width and leaf cap; apply the triangle inequality.",
+  "gauss": "R4: independent floating 16-by-16 Gauss per material on the distance to the FE reference. Apply an absolute threshold to its estimate. This is a numerical diagnostic with its own reference-construction cost. An apparent pass has no rigorous ratio guarantee.",
+  "cold_control": "For each candidate independently reconstruct the same base witness as R2 before strict integration. Compare against the R2 base phase at exactly the same witness and F targets. Record actual values even if a degree or leaf cap is reached.",
+  "fixed_parameters": {"network_and_witness_squared_gap_target":"9/1280000","enriched_gap_target":"9/20480000","base_degree_cap":10,"enriched_degree_cap":12,"load_degrees":{"constant":0,"reciprocal":8},"max_panels":2048,"fractional_bits":70,"tensor_nodes_per_axis":6},
+  "interruption": "Resume only complete atomic route receipts with matching source/weight/protocol hashes. A partially completed route is restarted cold and its interrupted wall time excluded from clean trial timing.",
+  "claim": "These routes assess specified predictors. They do not measure delivery with fallback or imply a speed advantage over direct finite element delivery."
+}

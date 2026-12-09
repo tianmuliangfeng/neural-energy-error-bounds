@@ -1,0 +1,142 @@
+{
+  "requested_weights": 228,
+  "expected_full_jobs": 228,
+  "counts": {
+    "widths": 228,
+    "absolute": 228
+  },
+  "targets": [
+    "1/64",
+    "1/1000",
+    "1/10000"
+  ],
+  "groups": {
+    "16x16": {
+      "width_trials": 36,
+      "hits": [
+        36,
+        36,
+        36
+      ],
+      "absolute_trials": 36,
+      "decisions": {
+        "above_tolerance": 15,
+        "certified": 21
+      },
+      "median_widths_wall_seconds": 3.555429744499861
+    },
+    "32x32": {
+      "width_trials": 36,
+      "hits": [
+        36,
+        33,
+        32
+      ],
+      "absolute_trials": 36,
+      "decisions": {
+        "above_tolerance": 12,
+        "certified": 24
+      },
+      "median_widths_wall_seconds": 10.676253461999977
+    },
+    "4x4": {
+      "width_trials": 36,
+      "hits": [
+        36,
+        36,
+        36
+      ],
+      "absolute_trials": 36,
+      "decisions": {
+        "above_tolerance": 16,
+        "certified": 20
+      },
+      "median_widths_wall_seconds": 0.8719656635000774
+    },
+    "64x64": {
+      "width_trials": 36,
+      "hits": [
+        28,
+        25,
+        22
+      ],
+      "absolute_trials": 36,
+      "decisions": {
+        "above_tolerance": 8,
+        "undecided": 9,
+        "certified": 19
+      },
+      "median_widths_wall_seconds": 52.11512388799838
+    },
+    "8x8": {
+      "width_trials": 36,
+      "hits": [
+        36,
+        36,
+        36
+      ],
+      "absolute_trials": 36,
+      "decisions": {
+        "certified": 21,
+        "above_tolerance": 15
+      },
+      "median_widths_wall_seconds": 1.426101994000419
+    },
+    "16x16x16": {
+      "width_trials": 12,
+      "hits": [
+        11,
+        10,
+        9
+      ],
+      "absolute_trials": 12,
+      "decisions": {
+        "undecided": 8,
+        "certified": 3,
+        "above_tolerance": 1
+      },
+      "median_widths_wall_seconds": 73.47210175550026
+    },
+    "32x32x32": {
+      "width_trials": 12,
+      "hits": [
+        9,
+        6,
+        3
+      ],
+      "absolute_trials": 12,
+      "decisions": {
+        "undecided": 11,
+        "above_tolerance": 1
+      },
+      "median_widths_wall_seconds": 120.06431464850039
+    },
+    "16x16x16x16": {
+      "width_trials": 12,
+      "hits": [
+        9,
+        6,
+        3
+      ],
+      "absolute_trials": 12,
+      "decisions": {
+        "undecided": 11,
+        "certified": 1
+      },
+      "median_widths_wall_seconds": 120.07185685250079
+    },
+    "32x32x32x32": {
+      "width_trials": 12,
+      "hits": [
+        0,
+        0,
+        0
+      ],
+      "absolute_trials": 12,
+      "decisions": {
+        "undecided": 12
+      },
+      "median_widths_wall_seconds": 120.10053671500009
+    }
+  }
+}

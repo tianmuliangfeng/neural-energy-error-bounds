@@ -1,0 +1,39 @@
+{
+  "schema": "local-colab-c-import/1",
+  "provider": "Google Colab",
+  "input_zip_sha256": "3e720012405b0ba6e5893ef6c23d12006ded50679578e71089a95c0639f10ebe",
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "verified_weights": 228,
+  "verified_receipts": 456,
+  "verified_diagnostics": 228,
+  "checks": [
+    "fixed_mesh_replay",
+    "full_report",
+    "full_report_check"
+  ],
+  "cpu_fingerprint": "eef9fa35f0d2d3a176c862e32af8136c6f24add62266fe63508299da4eb4b052",
+  "cpu_signature": {
+    "cpu": {
+      "available_logical_cpus": 2,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max",
+      "logical_cpus": 2,
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1
+    },
+    "machine_arch": "x86_64",
+    "numpy": "2.4.6",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "cloud_manifest_sha256": "bd6bb422034e2b43a3e288b69ff00e05a47cf09e131b410caa828aef43219c52",
+  "transport_sha256": "584d7f1485fd97f8c8591e32c0b4aa93baa249388dc777095847aaba2e9efb04",
+  "replay_seal_sha256": "8b664e28a3827fe6b87ace55de32b606440c215853deab34f9e21e6c4cb7b15a",
+  "report_sha256": "c706cd06a13bef6a617470d4bf85a17bf06883e8f7abab2e8e7a69d3d9a288d1"
+}

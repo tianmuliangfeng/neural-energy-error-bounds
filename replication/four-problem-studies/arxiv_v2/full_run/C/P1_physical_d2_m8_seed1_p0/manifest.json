@@ -1,0 +1,73 @@
+{
+  "mode": "full_proposed",
+  "protocol_sha256": "7c44b4e5ff60a744a44c2b59f8c260dc87fe4ae9dad76e4d1780fec449abbc60",
+  "system": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "python": "3.14.7",
+  "torch": "2.14.1+cpu",
+  "numpy": "2.5.3",
+  "torch_threads": 1,
+  "records": [
+    {
+      "job": {
+        "problem": "P1",
+        "seed": 1,
+        "depth": 2,
+        "width": 8,
+        "coordinate": "physical",
+        "penalty": 0
+      },
+      "hardware": {
+        "stage": "C Deep Ritz training",
+        "device_used": "cpu",
+        "precision": "float64",
+        "seed": 1,
+        "utc": "2026-12-08T05:24:15.143228+00:00",
+        "os": "Windows-11-10.0.26300-SP0",
+        "machine_arch": "AMD64",
+        "cpu": {
+          "model": "12th Gen Intel(R) Core(TM) i5-12500H",
+          "physical_cores": 12,
+          "logical_cpus": 16,
+          "available_logical_cpus": 16,
+          "memory_bytes": 16785186816
+        },
+        "python": "3.14.7",
+        "python_implementation": "CPython",
+        "packages": {
+          "numpy": "2.5.3",
+          "torch": "2.14.1",
+          "scipy": "1.18.1"
+        },
+        "gpu_inventory": [],
+        "gpu_probe": "nvidia-smi unavailable",
+        "clock": "time.perf_counter",
+        "clock_resolution_seconds": 1e-07,
+        "kaggle_runtime": false,
+        "thread_environment": {
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "torch_runtime": {
+          "version": "2.14.1+cpu",
+          "cuda_build": null,
+          "cudnn_version": null,
+          "intraop_threads": 1,
+          "interop_threads": 1,
+          "deterministic": true
+        }
+      },
+      "file": "P1_physical_d2_m8_seed1_p0.json",
+      "sha256": "94cbf6adaaf4ee1f382719fc20a19ea1c8a382a5446537f386c41fabcfba3abd",
+      "parameters": 105,
+      "initial_F": -0.00186132357769817,
+      "final_F": -0.008622938019505769,
+      "final_penalized_objective": -0.008622938019505769,
+      "training_seconds": 41.300189199999295,
+      "adam_seconds": 39.531088899999304,
+      "lbfgs_evaluations": 750,
+      "max_first_row_l2": 6.373572567023056,
+      "product_spectral_norms": 116.55997964294025
+    }
+  ]
+}

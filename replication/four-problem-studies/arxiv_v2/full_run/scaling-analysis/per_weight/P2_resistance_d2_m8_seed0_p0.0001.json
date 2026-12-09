@@ -1,0 +1,108 @@
+{
+  "field": {
+    "sha256": "2d1cb9526e123428489ce14f70f947ce069927b9a2bb60a7e8cd83e001d8ad6a",
+    "name": "P2_resistance_d2_m8_seed0_p0.0001.json",
+    "interface": "7/16",
+    "kappa": "40",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      8,
+      8
+    ],
+    "parameters": 105,
+    "max_first_row_l2_diagnostic": 0.10709295100119443
+  },
+  "directions": [
+    {
+      "material": "left",
+      "axis": "t",
+      "rigorous_derivative_div_factorial_upper": "1781697073719632763296212702627029567408130610890647513771/43864790070697398234570520800666257981440000000000000",
+      "sampled_max": 6.797091089048283e-05,
+      "upper_over_sampled": 597578166.5144836
+    },
+    {
+      "material": "left",
+      "axis": "y",
+      "rigorous_derivative_div_factorial_upper": "1049367796051517620555998249049/218362226167892394681303040",
+      "sampled_max": 0.3840966807681268,
+      "upper_over_sampled": 12511.508193733545
+    },
+    {
+      "material": "right",
+      "axis": "t",
+      "rigorous_derivative_div_factorial_upper": "256512143865410832139841449317319505138059946767/2667471553700568248898162945687552",
+      "sampled_max": 514502800444.027,
+      "upper_over_sampled": 186.90477238588872
+    },
+    {
+      "material": "right",
+      "axis": "y",
+      "rigorous_derivative_div_factorial_upper": "1571833124895348013304700855/2729527827098654933516288",
+      "sampled_max": 0.13344170832096036,
+      "upper_over_sampled": 4315.462205900073
+    }
+  ],
+  "unit_costs": {
+    "rectangles": 4,
+    "nodes": 144,
+    "panels_seconds": 0.13669088300230214,
+    "boxes_seconds": 0.04502706800121814
+  },
+  "grid": 17,
+  "hardware": {
+    "stage": "C H1/H4 unit costs and derivative diagnostics",
+    "device_used": "cpu",
+    "precision": "binary64 samples; 70-bit verified bound",
+    "seed": null,
+    "utc": "2026-12-08T17:49:42.577158+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "interpretation": "Numerator: certified initial-panel derivative bound. Denominator: floating signed directional Taylor coefficients at sampled points.",
+  "float_gauss": {
+    "order_per_axis": 16,
+    "material_panels": 2,
+    "node_evaluations_per_repeat": 512,
+    "estimates": [
+      -0.0021411647462584857,
+      -0.0021411647462584857,
+      -0.0021411647462584857
+    ],
+    "seconds": [
+      0.002906212001107633,
+      0.002660774000105448,
+      0.0027218889990763273
+    ],
+    "median_seconds": 0.0027218889990763273,
+    "position_vs_certified_interval": "within",
+    "clock_scope": "Unvalidated binary64 physical functional, post-decision; 3 serial runs, including reading and decoding rational weights, node construction, differentiation and summation. NumPy imported before timing; process and OS caches may be warm."
+  }
+}

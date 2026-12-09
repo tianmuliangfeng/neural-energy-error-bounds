@@ -1,0 +1,201 @@
+{
+  "job_id": "P4_resistance_seed0",
+  "job": {
+    "problem": "P4",
+    "coordinate": "resistance",
+    "family": "seed",
+    "seed": 0,
+    "width": 4,
+    "depth": 2,
+    "penalty": 0
+  },
+  "mode": "full",
+  "candidates": [
+    {
+      "id": "P4_resistance_checkpoint1",
+      "family": "checkpoint",
+      "file": "P4_resistance_checkpoint1.json",
+      "sha256": "a60247900bb975660258c6bc6155a1cadd8ffe1d94cbd487eb0fb06274d71933",
+      "adam_step": 1,
+      "trajectory": "P4_resistance_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P4_resistance_checkpoint4",
+      "family": "checkpoint",
+      "file": "P4_resistance_checkpoint4.json",
+      "sha256": "1a93f4774f2b7d18ae703af9da9f1d707119993ada1bbd2f740b6cf9bb2d53b5",
+      "adam_step": 4,
+      "trajectory": "P4_resistance_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P4_resistance_checkpoint16",
+      "family": "checkpoint",
+      "file": "P4_resistance_checkpoint16.json",
+      "sha256": "0d53544b02a3efd9044a89cb1bc0b2a54ec9125cf396f9eaddf79df74381c7bc",
+      "adam_step": 16,
+      "trajectory": "P4_resistance_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P4_resistance_checkpoint64",
+      "family": "checkpoint",
+      "file": "P4_resistance_checkpoint64.json",
+      "sha256": "428f8dfcc8f2cb8576ff314d5205e71fbe61c509cad78631e37be12132a11be0",
+      "adam_step": 64,
+      "trajectory": "P4_resistance_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P4_resistance_checkpoint256",
+      "family": "checkpoint",
+      "file": "P4_resistance_checkpoint256.json",
+      "sha256": "d25164259a08282c3b0f3135fbc15c42577c18d52a88e6bd38480fe96e969281",
+      "adam_step": 256,
+      "trajectory": "P4_resistance_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P4_resistance_checkpoint1024",
+      "family": "checkpoint",
+      "file": "P4_resistance_checkpoint1024.json",
+      "sha256": "c8a3ecb3b48fc4459b3dbc5d1671d059ab397584cf33da8f006e0ad1af1d327f",
+      "adam_step": 1024,
+      "trajectory": "P4_resistance_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P4_resistance_checkpoint4096",
+      "family": "checkpoint",
+      "file": "P4_resistance_checkpoint4096.json",
+      "sha256": "c4ed8204d00d963837f03cf7aca2bb68bd73ba4d236b763a2c2a3c4f30498a77",
+      "adam_step": 4096,
+      "trajectory": "P4_resistance_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P4_resistance_checkpoint16384",
+      "family": "checkpoint",
+      "file": "P4_resistance_checkpoint16384.json",
+      "sha256": "2a5af39cbe41896ea3cec27d8063a596576be2dde0ea69e516cb825c1523c96b",
+      "adam_step": 16384,
+      "trajectory": "P4_resistance_seed0",
+      "before_lbfgs": true
+    },
+    {
+      "id": "P4_resistance_seed0",
+      "family": "seed",
+      "file": "P4_resistance_seed0.json",
+      "sha256": "887ad7f10a1f0d267399b015bdba66c6eca65037b05781810c01baf94bc67303",
+      "trajectory": "P4_resistance_seed0",
+      "after_lbfgs": true
+    },
+    {
+      "id": "P4_resistance_noise0.001_rep0",
+      "family": "perturbation",
+      "file": "P4_resistance_noise0.001_rep0.json",
+      "sha256": "4227aeca20ea29823cb65a59668f00f4dc04c0f19222b270e241a7d65785ffdd",
+      "sigma": 0.001,
+      "replicate": 0,
+      "noise_seed": 17310,
+      "parent": "P4_resistance_seed0",
+      "parent_sha256": "887ad7f10a1f0d267399b015bdba66c6eca65037b05781810c01baf94bc67303"
+    },
+    {
+      "id": "P4_resistance_noise0.001_rep1",
+      "family": "perturbation",
+      "file": "P4_resistance_noise0.001_rep1.json",
+      "sha256": "e47a1291e01037a3e4ba8fef8845b674cdf7f3961d2a075cd6b1253b3e7cf6ae",
+      "sigma": 0.001,
+      "replicate": 1,
+      "noise_seed": 17311,
+      "parent": "P4_resistance_seed0",
+      "parent_sha256": "887ad7f10a1f0d267399b015bdba66c6eca65037b05781810c01baf94bc67303"
+    },
+    {
+      "id": "P4_resistance_noise0.01_rep0",
+      "family": "perturbation",
+      "file": "P4_resistance_noise0.01_rep0.json",
+      "sha256": "8f6e457819d27f8077bccd18f9c85cfa1756bd1a0db52a87138746c067ec2729",
+      "sigma": 0.01,
+      "replicate": 0,
+      "noise_seed": 17310,
+      "parent": "P4_resistance_seed0",
+      "parent_sha256": "887ad7f10a1f0d267399b015bdba66c6eca65037b05781810c01baf94bc67303"
+    },
+    {
+      "id": "P4_resistance_noise0.01_rep1",
+      "family": "perturbation",
+      "file": "P4_resistance_noise0.01_rep1.json",
+      "sha256": "f8104bf735785b4f0b4ed97925e557409fa25f28c275a1f1c7f3ab06f8394540",
+      "sigma": 0.01,
+      "replicate": 1,
+      "noise_seed": 17311,
+      "parent": "P4_resistance_seed0",
+      "parent_sha256": "887ad7f10a1f0d267399b015bdba66c6eca65037b05781810c01baf94bc67303"
+    }
+  ],
+  "training": {
+    "job": {
+      "problem": "P4",
+      "coordinate": "resistance",
+      "family": "seed",
+      "seed": 0,
+      "width": 4,
+      "depth": 2,
+      "penalty": 0
+    },
+    "hardware": {
+      "stage": "A/B Deep Ritz training",
+      "device_used": "cpu",
+      "precision": "float64",
+      "seed": 0,
+      "utc": "2026-12-08T05:17:16.007672+00:00",
+      "os": "Windows-11-10.0.26300-SP0",
+      "machine_arch": "AMD64",
+      "cpu": {
+        "model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "physical_cores": 12,
+        "logical_cpus": 16,
+        "available_logical_cpus": 16,
+        "memory_bytes": 16785186816
+      },
+      "python": "3.14.7",
+      "python_implementation": "CPython",
+      "packages": {
+        "numpy": "2.5.3",
+        "torch": "2.14.1",
+        "scipy": "1.18.1"
+      },
+      "gpu_inventory": [],
+      "gpu_probe": "nvidia-smi unavailable",
+      "clock": "time.perf_counter",
+      "clock_resolution_seconds": 1e-07,
+      "kaggle_runtime": false,
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "torch_runtime": {
+        "version": "2.14.1+cpu",
+        "cuda_build": null,
+        "cudnn_version": null,
+        "intraop_threads": 1,
+        "interop_threads": 1,
+        "deterministic": true
+      }
+    },
+    "parameters": 37,
+    "initial_F": -0.0017341875531305378,
+    "final_F": -0.08924751177494628,
+    "final_penalized_objective": -0.08924751177494628,
+    "training_seconds": 79.32368009999846,
+    "adam_seconds": 79.30373159999908,
+    "lbfgs_evaluations": 1,
+    "max_first_row_l2": 2.0778233577925946,
+    "product_spectral_norms": 84.60514402997528
+  },
+  "elapsed_seconds_including_export": 79.58985290000055,
+  "lock_sha256": "56da8d3f23a3d6c7b2be59bc092344373a3ca8337df18c1d599f26a35851f222"
+}

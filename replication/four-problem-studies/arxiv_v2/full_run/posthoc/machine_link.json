@@ -1,0 +1,2731 @@
+{
+  "A_complete_receipts_sha256": "60adcb91ad07be4697e365ec96155e00e05ed457711cc263c2439cf560902b50",
+  "A_execution": {
+    "architecture": "AMD64",
+    "available": 16,
+    "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "device": "cpu",
+    "implementation": "CPython",
+    "logical": 16,
+    "os": "Windows-11-10.0.26300-SP0",
+    "physical": 12,
+    "python": "3.14.7",
+    "thread_env": {}
+  },
+  "A_hardware_sha256": "de4f84a3a85852669680c5412cac5c7c48e9b2b6904c8e2debfeb30557d07978",
+  "A_protocol_sha256": "15fbf35eea2f93e5bb66edefcb6978e28cef15467a1e4b3d8829ce1b75720fc2",
+  "B_execution": {
+    "architecture": "AMD64",
+    "available": 16,
+    "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "device": "cpu",
+    "implementation": "CPython",
+    "logical": 16,
+    "os": "Windows-11-10.0.26300-SP0",
+    "physical": 12,
+    "python": "3.14.7",
+    "thread_env": {}
+  },
+  "B_hardware_and_protocol_sha256": "2f16ce0fcce80a0a5a6f22c92a7bfa6a68ee85f775c24a0cde281f605a79549b",
+  "B_results_sha256": "c0136cdce95bd4c8d27cb9f689fe6ecdcc70b4e84f06f8f8e7d52c294479353c",
+  "B_workers": 1,
+  "common_weight_count": 192,
+  "distinct_common_weight_hashes": 192,
+  "same_recorded_cpu_configuration": true,
+  "same_recorded_cpu_configuration_and_both_serial": true,
+  "training_jobs": {
+    "P1_physical_seed0": {
+      "gpu_used": null,
+      "receipt_sha256": "b73f6d4231ddde9586658935912c51e4097aa327ebeb4d8dbfce892c5ac89acd",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 35.95023890000084
+    },
+    "P1_physical_seed1": {
+      "gpu_used": null,
+      "receipt_sha256": "3fa9508f5ddc65e226e170b04a09a597692747e2fff79848f5d5a38908e6a179",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 36.009580500000084
+    },
+    "P1_physical_seed2": {
+      "gpu_used": null,
+      "receipt_sha256": "38a9f895e3d314cf11dbe139a247582fd7905fee2cf55233b3919f63c36955e2",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 36.34142659999998
+    },
+    "P1_physical_seed3": {
+      "gpu_used": null,
+      "receipt_sha256": "47e774739f5d0618215a4da547d6e0bd32dd39e2c9d2a4b6cc9109e3a62d8212",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 36.53625869999996
+    },
+    "P1_physical_seed4": {
+      "gpu_used": null,
+      "receipt_sha256": "8d6640abd75d1efcf99fece58ed1092ec529ed32ab8dd26f66c02782c420a23a",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 40.79985640000086
+    },
+    "P1_physical_seed5": {
+      "gpu_used": null,
+      "receipt_sha256": "2b0effcea9ee79391f9132d1dcdbc4c3d7ff29f2f31c26249209035e5af72a88",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 42.08976729999995
+    },
+    "P1_physical_seed6": {
+      "gpu_used": null,
+      "receipt_sha256": "dc648b1d73d993a6d060135826150e5011a59657fd1e7c968206333db47edfa0",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 42.20288150000124
+    },
+    "P1_physical_seed7": {
+      "gpu_used": null,
+      "receipt_sha256": "4d12f53870491553582d0a0ac6a3e17fa671f46f9c72fe7d547cb364996ad203",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 41.033036199998605
+    },
+    "P1_physical_width12": {
+      "gpu_used": null,
+      "receipt_sha256": "07313224e887538c8092a5d1bab7a9dbc885fc8672039b24a9c66fc70067313c",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 46.889462000001004
+    },
+    "P1_physical_width4": {
+      "gpu_used": null,
+      "receipt_sha256": "677e2f9c16ed0ba96e05dd1ec510b83ec29f0376af0498592f4531b199fb562f",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 43.3784384999999
+    },
+    "P1_physical_width6": {
+      "gpu_used": null,
+      "receipt_sha256": "10de13c6356d645baf2503d61ee7a3d8b681f9f11c6198960e811a377e9d77e0",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 45.09010179999859
+    },
+    "P1_physical_width8": {
+      "gpu_used": null,
+      "receipt_sha256": "f3be400ef59da6ce7d668a9a1c2b5c7e3f6d533c2e00de45a3f819792a207f1b",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 45.150833099998636
+    },
+    "P1_resistance_seed0": {
+      "gpu_used": null,
+      "receipt_sha256": "e92bcf677ed11bd05e606f8a4275cb7030ee474daa770f2ac426cfe14fa3a387",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 37.131012400001055
+    },
+    "P1_resistance_seed1": {
+      "gpu_used": null,
+      "receipt_sha256": "465d63c25d24f903aeb6e85fe6abd60201be67c94efdb13b769b82f924821bf6",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 38.36169010000049
+    },
+    "P1_resistance_seed2": {
+      "gpu_used": null,
+      "receipt_sha256": "3d672a72b22be7c1a3481b7f733ad9b398e2304f4403fe125e3e9e23df270933",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 37.65856239999994
+    },
+    "P1_resistance_seed3": {
+      "gpu_used": null,
+      "receipt_sha256": "ad4f1b6baec0c4385b00ba8be5d1488c245741e97cf4de518502e50e0df15794",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 36.137359899999865
+    },
+    "P1_resistance_seed4": {
+      "gpu_used": null,
+      "receipt_sha256": "5fb3bfd5c8f1078d6654ccd73468189a4fff5f32c81dee7388e212c29e31a26f",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 37.07015180000053
+    },
+    "P1_resistance_seed5": {
+      "gpu_used": null,
+      "receipt_sha256": "cec0f2b562fb5afb5d6a05b1e137843589d5e5f1a70a756a0cb1a422afcc87f7",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 38.298053000000436
+    },
+    "P1_resistance_seed6": {
+      "gpu_used": null,
+      "receipt_sha256": "18aa83763c5da03d295f36000c9dadbce6317a4a04d9272a5952877441661c89",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 37.725075899999865
+    },
+    "P1_resistance_seed7": {
+      "gpu_used": null,
+      "receipt_sha256": "3000d6225cf3f0601bafa8225182abeb6e4679bae0eaf2573e76e70a1ce0d527",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 37.06231049999951
+    },
+    "P1_resistance_width12": {
+      "gpu_used": null,
+      "receipt_sha256": "81260f8b2bd78143a67856cb2306563e2b0aef54b63c4ba66a56f5cae6fd9ac9",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 45.501341900000625
+    },
+    "P1_resistance_width4": {
+      "gpu_used": null,
+      "receipt_sha256": "8d28b680e70cb3575bab56221d25ce6f73e3cc05ce59ccb5e04f606394701a65",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 39.90754769999876
+    },
+    "P1_resistance_width6": {
+      "gpu_used": null,
+      "receipt_sha256": "79f321e3cc030b73ec0b892d240fb74f8ac41c3b9b09a0e4732cda5c05648602",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 43.05040949999966
+    },
+    "P1_resistance_width8": {
+      "gpu_used": null,
+      "receipt_sha256": "e64429d07ed6db34f034f799fdcf5176a7d501ad2e98e4d510e9c9d63a18bc44",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 42.527896800000235
+    },
+    "P2_physical_seed0": {
+      "gpu_used": null,
+      "receipt_sha256": "8281172b7778a0896a10b0b0cf09bfd6752bf8bf3e815de23bfe9ab27779ee43",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 41.17461860000003
+    },
+    "P2_physical_seed1": {
+      "gpu_used": null,
+      "receipt_sha256": "dd6686863b3a89942a5b2888a18ee851715705a5fae13dda04184f64868fc3ea",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 42.97367490000033
+    },
+    "P2_physical_seed2": {
+      "gpu_used": null,
+      "receipt_sha256": "6a4cc239784eda3f8dc0d656ab474a923a630c7e81b824bfc477d2f5681b6cdf",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 42.671626899998955
+    },
+    "P2_physical_seed3": {
+      "gpu_used": null,
+      "receipt_sha256": "7ce8a01b19007928f6b3a8fc3e05e3d967f5aad65025134b2648a15513772901",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 44.694400000000314
+    },
+    "P2_physical_seed4": {
+      "gpu_used": null,
+      "receipt_sha256": "9d43f0b3385822edb5a7da54ce248e042ff8d17cb546d9475f311a93a9f457a7",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 46.011780000000726
+    },
+    "P2_physical_seed5": {
+      "gpu_used": null,
+      "receipt_sha256": "655203fb31a05939b90f731a92fa92bdd9d451a1d1dda0a08374cc98e218e4c9",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 46.10616800000025
+    },
+    "P2_physical_seed6": {
+      "gpu_used": null,
+      "receipt_sha256": "f47802e1e16eb1953365c49b298d179875abe39a6b1c57dbb8528910fbd10f99",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 47.30197690000023
+    },
+    "P2_physical_seed7": {
+      "gpu_used": null,
+      "receipt_sha256": "99dbcfa30f5501405d64d756b1821eb12d5f1f2fc382862301e541e4428634a7",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 48.35041590000037
+    },
+    "P2_physical_width12": {
+      "gpu_used": null,
+      "receipt_sha256": "d00ae0d91c719b0d1d2fc6090e8a54456d7292346adec369b8de7ae9389529dd",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 55.84529300000031
+    },
+    "P2_physical_width4": {
+      "gpu_used": null,
+      "receipt_sha256": "1f3b3ae7bf8fd1ea9781a91ea84fd4a35784cb733fc65a1455b8d3f170c21ac3",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 54.63575520000086
+    },
+    "P2_physical_width6": {
+      "gpu_used": null,
+      "receipt_sha256": "4139602747948cb114153b3e1f9e79ae1bd7af3b6c6619846b26437fc9fccfdc",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 53.822031399999105
+    },
+    "P2_physical_width8": {
+      "gpu_used": null,
+      "receipt_sha256": "951b4027ca1702e378e8ee418f68dc7f39b45694b2ccf97fa5a68014f6fe55fc",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 53.95580109999901
+    },
+    "P2_resistance_seed0": {
+      "gpu_used": null,
+      "receipt_sha256": "db72c99a8104cf46d21b4c9ff4747e4ce0579f87ddc6611d1aa68825a3f63096",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 42.825744899999336
+    },
+    "P2_resistance_seed1": {
+      "gpu_used": null,
+      "receipt_sha256": "8764274f3dcadf36be72e52f1387cfbf7e1d207ed01376765016028228c92d47",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 42.87316370000008
+    },
+    "P2_resistance_seed2": {
+      "gpu_used": null,
+      "receipt_sha256": "6e2d768b83f614eb66fdb70b5ca2e14f6847b6a20d997c1353d96c3c950c82a0",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 44.3798268999999
+    },
+    "P2_resistance_seed3": {
+      "gpu_used": null,
+      "receipt_sha256": "da3d9c42e1e697074019ea25dd0dd691aa29755693addbda5ffc3570f0d1bf13",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 44.722459399999934
+    },
+    "P2_resistance_seed4": {
+      "gpu_used": null,
+      "receipt_sha256": "2ddab03908a66e69e0f56f73e7cf748c4a6e165730065e02e1ae97e187229e9b",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 45.08163160000004
+    },
+    "P2_resistance_seed5": {
+      "gpu_used": null,
+      "receipt_sha256": "7f661180f0e00d059671d7321b08b05194802bd6e057f284adae29ca6490de3b",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 42.80401680000068
+    },
+    "P2_resistance_seed6": {
+      "gpu_used": null,
+      "receipt_sha256": "effbbaa7e9970af903a56641202a12a34d6ae87638e1f53707991adbc4ec6c52",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 43.084717900001124
+    },
+    "P2_resistance_seed7": {
+      "gpu_used": null,
+      "receipt_sha256": "776c04436430e954e18cd53e879b720df719b482ef54ca3590e1ae31aa86db5c",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 39.43963729999996
+    },
+    "P2_resistance_width12": {
+      "gpu_used": null,
+      "receipt_sha256": "621f7b41b337e45cd166b6736d2680ead496a159a5204d1281f44a6768cacddf",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 45.99962349999987
+    },
+    "P2_resistance_width4": {
+      "gpu_used": null,
+      "receipt_sha256": "aa26a560e167b6f1b2f5dac9541f66ddca7388bbfdba27b674db959b1ed38997",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 42.72541189999902
+    },
+    "P2_resistance_width6": {
+      "gpu_used": null,
+      "receipt_sha256": "bf21dbf9b69ed4519e1b9e00068ea876a62a9560af2e1c8f1d25372b467fdf6e",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 46.37428849999924
+    },
+    "P2_resistance_width8": {
+      "gpu_used": null,
+      "receipt_sha256": "10a39b494e9cc3751b27b979c6e1c98e41eb1fbc866ede5982c72d153ec4cd0e",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 43.69120010000006
+    },
+    "P3_physical_seed0": {
+      "gpu_used": null,
+      "receipt_sha256": "f0686614f2be0b59b74f463ea7a836c04e38f09c2f3d9fc13bfcb9be52f209da",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 34.75089900000057
+    },
+    "P3_physical_seed1": {
+      "gpu_used": null,
+      "receipt_sha256": "58a295db18c54f9d5c85db740338ae05fed6475add514b9810eae8755e93f916",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 35.27566960000149
+    },
+    "P3_physical_seed2": {
+      "gpu_used": null,
+      "receipt_sha256": "35e07dc84b5a380ac2570598a4ac6ad7f7d12ed79bd09586c9efec40c348ce91",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 34.63954329999979
+    },
+    "P3_physical_seed3": {
+      "gpu_used": null,
+      "receipt_sha256": "3e3950a98eb5fbe863e8f0e2e2b5988839572c1bba07fd29d83bab8b1fac657d",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 36.09137399999963
+    },
+    "P3_physical_seed4": {
+      "gpu_used": null,
+      "receipt_sha256": "b9c2df8684721545aea1bf09ac71cac42eb638cb490d435e9edba0462c04276b",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 37.1533230999994
+    },
+    "P3_physical_seed5": {
+      "gpu_used": null,
+      "receipt_sha256": "bc66a8c82eb3b84cd79c872c3ab5fdaf3de6f5cb2162441d3e24003a1c3f92da",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 37.43866420000086
+    },
+    "P3_physical_seed6": {
+      "gpu_used": null,
+      "receipt_sha256": "2e47529f50841c9b4ca753acf46d1579d7bf7eb89b81bc9f900460019eac94ed",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 36.588459700000385
+    },
+    "P3_physical_seed7": {
+      "gpu_used": null,
+      "receipt_sha256": "1a5fb3f36c23e4ed9a79170d1c2fa6e5a2d9bdb21a88264bb58cf6c90c716557",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 36.2955462000009
+    },
+    "P3_physical_width12": {
+      "gpu_used": null,
+      "receipt_sha256": "a62ad803c131110ceaef8caf3af9382465396c09d909d7254af9b0d57a70157c",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 43.46312039999975
+    },
+    "P3_physical_width4": {
+      "gpu_used": null,
+      "receipt_sha256": "67c6ed983361f3a00af3a1631de7ebdb8bae00103c6aa5d2fe3b744a7cbf6675",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 37.17595470000015
+    },
+    "P3_physical_width6": {
+      "gpu_used": null,
+      "receipt_sha256": "6b491d5513929633869452468eeade8eab2fed81dd5ae2530ffa7b16c38f0e15",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 39.67203669999981
+    },
+    "P3_physical_width8": {
+      "gpu_used": null,
+      "receipt_sha256": "acb6b58d96d8ae56be5e3ee8a803c1390a86fc8035cb4335ab27489e16a9b96f",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 39.8165239000009
+    },
+    "P3_resistance_seed0": {
+      "gpu_used": null,
+      "receipt_sha256": "cb2014a61bc901deaea330093ce6dcb336fa5f2ebcc9b61ee8bf550019d0d536",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 36.901408899999296
+    },
+    "P3_resistance_seed1": {
+      "gpu_used": null,
+      "receipt_sha256": "df637b27dbbea3555acf65a87287669ce0b757eda2c34022562827cf3fcc2d07",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 45.380300400000124
+    },
+    "P3_resistance_seed2": {
+      "gpu_used": null,
+      "receipt_sha256": "e4278926907f69bfba80de084018bebcfaf0e3dfff6315c5f7e068f614bcc37f",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 46.47192929999983
+    },
+    "P3_resistance_seed3": {
+      "gpu_used": null,
+      "receipt_sha256": "312a5eae3573eb2383966ed1666fb61459b20d14ad01beb42b163cdda96821e9",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 51.73183439999957
+    },
+    "P3_resistance_seed4": {
+      "gpu_used": null,
+      "receipt_sha256": "aee8e9ebb456d64986421454292736007b7e1cd10b1509a7fd44c275ac227f94",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 57.40031710000039
+    },
+    "P3_resistance_seed5": {
+      "gpu_used": null,
+      "receipt_sha256": "e8079fce05cd8afbbc39cb56ee50ffb67eb162559aa696b0e90cd6a8ae102245",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 55.12623639999947
+    },
+    "P3_resistance_seed6": {
+      "gpu_used": null,
+      "receipt_sha256": "94d543baf1accd21c723b5b36c01614b9614abefcb5e6574904fc37b7c0d04c1",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 55.35906170000089
+    },
+    "P3_resistance_seed7": {
+      "gpu_used": null,
+      "receipt_sha256": "72777b98904a6758b7164a56e158756715cde3432d70ff926165a91c58b0d144",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 65.91295610000088
+    },
+    "P3_resistance_width12": {
+      "gpu_used": null,
+      "receipt_sha256": "a44760b57a10aa09c80c408fb933a9a1170aa87f64f6920eda190ff9ae0f43a8",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 94.35133270000006
+    },
+    "P3_resistance_width4": {
+      "gpu_used": null,
+      "receipt_sha256": "3f26f6b745dd2a383606f0ac5f4d7fd9de8d0a9bc2f2d2c2eb569677a4620a6b",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 101.27202650000072
+    },
+    "P3_resistance_width6": {
+      "gpu_used": null,
+      "receipt_sha256": "988bb3442dd20ba1c2336415a52fe753c68a0f8f19a15cb7f2054d5a86a36b9c",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 105.91765610000039
+    },
+    "P3_resistance_width8": {
+      "gpu_used": null,
+      "receipt_sha256": "6eaa1a2837ce8304a1dd6c9aa0c11af142b652848996870e949ab74fb6359129",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 106.50602590000017
+    },
+    "P4_physical_seed0": {
+      "gpu_used": null,
+      "receipt_sha256": "f8aa4227fdb6476b25dac37307920e7c8286be04bccf16d9c25ae2d7f840390d",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 75.67625810000027
+    },
+    "P4_physical_seed1": {
+      "gpu_used": null,
+      "receipt_sha256": "72dd166e94ff55f09f0f3395da2eb8cda1b731e697a3ec476f1475910e61ac49",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 67.43146689999958
+    },
+    "P4_physical_seed2": {
+      "gpu_used": null,
+      "receipt_sha256": "9ed908757ab6a7ec3b2d06b5052b62ffcfa551c828e6414f0d2d246673457508",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 66.71059149999928
+    },
+    "P4_physical_seed3": {
+      "gpu_used": null,
+      "receipt_sha256": "8c6086b50ff49491f30e6859aabd200a72a19417b7c3791eab94ea7b72824db2",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 57.908451700001024
+    },
+    "P4_physical_seed4": {
+      "gpu_used": null,
+      "receipt_sha256": "9fc723e96c2b972cc2454a5e4be155298db592dc8a77fb5e4cce585466653ac3",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 61.85670570000002
+    },
+    "P4_physical_seed5": {
+      "gpu_used": null,
+      "receipt_sha256": "31453589507a9ce01c2c2b24ed19a7fc383dbca56a56aff5f730ed82ae389a28",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 64.03077460000168
+    },
+    "P4_physical_seed6": {
+      "gpu_used": null,
+      "receipt_sha256": "ff4486c8979414c4e2ea854f551b8e1a5aaf28371de2fb156170d755435fca44",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 64.00117089999912
+    },
+    "P4_physical_seed7": {
+      "gpu_used": null,
+      "receipt_sha256": "1eef71c0759561311b24770ba3ef1e4760520da388e4c0fc8a406678de9a5e2e",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 53.454640500000096
+    },
+    "P4_physical_width12": {
+      "gpu_used": null,
+      "receipt_sha256": "0a4aa326c39418c28badcc7664b8c687ae785947a2cb8533b1f9d2c3d6ec0e40",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 81.39615940000112
+    },
+    "P4_physical_width4": {
+      "gpu_used": null,
+      "receipt_sha256": "1497b3ca9cb4d56f09bfbbd707026aa7702796f3e43a2efb51403062e463a817",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 63.87799930000074
+    },
+    "P4_physical_width6": {
+      "gpu_used": null,
+      "receipt_sha256": "b6ba52b1c2660af35d9570d58d15b3007c13e64f1a0b7cdb995a7959f015bee2",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 67.94224150000082
+    },
+    "P4_physical_width8": {
+      "gpu_used": null,
+      "receipt_sha256": "98311d2c323e69408c929accd5ace99649a2430eb08fcbc5510b10b63d9fea60",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 70.31114359999992
+    },
+    "P4_resistance_seed0": {
+      "gpu_used": null,
+      "receipt_sha256": "4049efcc0029407453957249a687e409c8269f505b355e3ff455fe919604848b",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 79.32368009999846
+    },
+    "P4_resistance_seed1": {
+      "gpu_used": null,
+      "receipt_sha256": "6db5dba8ac6c72f6d4843e31ea3404ae322cd39a59d10a519edc151a3d527869",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 80.31172770000012
+    },
+    "P4_resistance_seed2": {
+      "gpu_used": null,
+      "receipt_sha256": "500d026528a9c31ba797ee561e74b02899588256002432c61883438eb72e5c1e",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 78.60941099999945
+    },
+    "P4_resistance_seed3": {
+      "gpu_used": null,
+      "receipt_sha256": "808837d8ff1eae354d47ff96393787d93222a00228617fedf6b5d18ed72fc501",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 56.05551899999955
+    },
+    "P4_resistance_seed4": {
+      "gpu_used": null,
+      "receipt_sha256": "e3cabc357b162943ff37c4380838add1aac41e3cc986923b0a2616371c55d462",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 47.0220019999997
+    },
+    "P4_resistance_seed5": {
+      "gpu_used": null,
+      "receipt_sha256": "8000c94ab5d9c66fa42fface5fe58b1a2ff94db180ec5b0983dca094d087fe89",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 46.29783540000062
+    },
+    "P4_resistance_seed6": {
+      "gpu_used": null,
+      "receipt_sha256": "74e7b9bf91bd6b81f08ac0c5ae1adaa0234909ab37053218326cf8e0e316b766",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 45.82724210000015
+    },
+    "P4_resistance_seed7": {
+      "gpu_used": null,
+      "receipt_sha256": "c0a8f8392ad62cfd9d9c865084a6f044ed64a301f0b69170da7b0d4ea3fa0b77",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 43.43332259999988
+    },
+    "P4_resistance_width12": {
+      "gpu_used": null,
+      "receipt_sha256": "fd4c4d9b2d0098a7f8c0c1ca9077c4536ed4b37323d54b1dc25d108bc82cbde6",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 66.46793419999995
+    },
+    "P4_resistance_width4": {
+      "gpu_used": null,
+      "receipt_sha256": "e9994b7916d9495d00a506d523b63f1758ec48e7151bb2c9338367be49adc565",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 40.10239139999976
+    },
+    "P4_resistance_width6": {
+      "gpu_used": null,
+      "receipt_sha256": "5715b0d67260601e8aa5eacf050e0fb8e90e58b8afa385bdc828af1ab7dfe1f1",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 46.29618719999962
+    },
+    "P4_resistance_width8": {
+      "gpu_used": null,
+      "receipt_sha256": "433b4d9c3911718584ca43e485258161248fd7989260da4cfa91fdaec24ec8cd",
+      "torch_runtime": {
+        "cuda_build": null,
+        "cudnn_version": null,
+        "deterministic": true,
+        "interop_threads": 1,
+        "intraop_threads": 1,
+        "version": "2.14.1+cpu"
+      },
+      "training_hardware": {
+        "architecture": "AMD64",
+        "available": 16,
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "device": "cpu",
+        "implementation": "CPython",
+        "logical": 16,
+        "os": "Windows-11-10.0.26300-SP0",
+        "physical": 12,
+        "python": "3.14.7",
+        "thread_env": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "training_seconds": 47.86991680000028
+    }
+  },
+  "training_manifest_hashes": {
+    "candidates.json": "a6394c00cec9c0a248c5df2ebcf8b1fb620e1085d1bc3bc71ad081cb6f6ef0c5",
+    "pool.json": "62bab8b0d291b8db4185d609ce2bcfa013a41f75ab2c9b9d8226de9302198cf0",
+    "registration/lock.json": "56da8d3f23a3d6c7b2be59bc092344373a3ca8337df18c1d599f26a35851f222"
+  }
+}

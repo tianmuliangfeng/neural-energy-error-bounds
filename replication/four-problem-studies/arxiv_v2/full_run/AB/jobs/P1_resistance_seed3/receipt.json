@@ -1,0 +1,85 @@
+{
+  "job_id": "P1_resistance_seed3",
+  "job": {
+    "problem": "P1",
+    "coordinate": "resistance",
+    "family": "seed",
+    "seed": 3,
+    "width": 4,
+    "depth": 2,
+    "penalty": 0
+  },
+  "mode": "full",
+  "candidates": [
+    {
+      "id": "P1_resistance_seed3",
+      "family": "seed",
+      "file": "P1_resistance_seed3.json",
+      "sha256": "e98107da1645adc1fb8ddee675fb0a152e2f4438ec7a8632254b609f998e2c7e",
+      "trajectory": "P1_resistance_seed3",
+      "after_lbfgs": true
+    }
+  ],
+  "training": {
+    "job": {
+      "problem": "P1",
+      "coordinate": "resistance",
+      "family": "seed",
+      "seed": 3,
+      "width": 4,
+      "depth": 2,
+      "penalty": 0
+    },
+    "hardware": {
+      "stage": "A/B Deep Ritz training",
+      "device_used": "cpu",
+      "precision": "float64",
+      "seed": 3,
+      "utc": "2026-12-08T04:59:35.244583+00:00",
+      "os": "Windows-11-10.0.26300-SP0",
+      "machine_arch": "AMD64",
+      "cpu": {
+        "model": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "physical_cores": 12,
+        "logical_cpus": 16,
+        "available_logical_cpus": 16,
+        "memory_bytes": 16785186816
+      },
+      "python": "3.14.7",
+      "python_implementation": "CPython",
+      "packages": {
+        "numpy": "2.5.3",
+        "torch": "2.14.1",
+        "scipy": "1.18.1"
+      },
+      "gpu_inventory": [],
+      "gpu_probe": "nvidia-smi unavailable",
+      "clock": "time.perf_counter",
+      "clock_resolution_seconds": 1e-07,
+      "kaggle_runtime": false,
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "torch_runtime": {
+        "version": "2.14.1+cpu",
+        "cuda_build": null,
+        "cudnn_version": null,
+        "intraop_threads": 1,
+        "interop_threads": 1,
+        "deterministic": true
+      }
+    },
+    "parameters": 37,
+    "initial_F": 0.06664913395537848,
+    "final_F": -0.00853809737842029,
+    "final_penalized_objective": -0.00853809737842029,
+    "training_seconds": 36.137359899999865,
+    "adam_seconds": 36.13554320000003,
+    "lbfgs_evaluations": 1,
+    "max_first_row_l2": 3.0710583165300207,
+    "product_spectral_norms": 10.11558520787222
+  },
+  "elapsed_seconds_including_export": 36.2519943999996,
+  "lock_sha256": "56da8d3f23a3d6c7b2be59bc092344373a3ca8337df18c1d599f26a35851f222"
+}

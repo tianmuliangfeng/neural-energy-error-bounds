@@ -1,0 +1,125 @@
+{
+  "method": "widths",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "4f776168703861ad072a2bb1b46c8e2ba288e70d5827a3cd69dfb066f30b37cd",
+    "name": "P4_physical_d2_m64_seed0_p0.json",
+    "interface": "7/16",
+    "kappa": "1/40",
+    "load": "reciprocal",
+    "coordinate": "physical",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      64,
+      64
+    ],
+    "parameters": 4417,
+    "max_first_row_l2_diagnostic": 3.7798205895606167
+  },
+  "hardware": {
+    "stage": "C widths verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T13:35:07.959119+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "method": "hermite",
+    "weights_sha256": "4f776168703861ad072a2bb1b46c8e2ba288e70d5827a3cd69dfb066f30b37cd",
+    "load": "reciprocal",
+    "coordinate": "physical",
+    "bits": 70,
+    "gauss_nodes": 6,
+    "checkpoints": [
+      {
+        "target": "1/64",
+        "hit": false,
+        "lower": "-1297730864229383106374460186116987162883353319378423/590295810358705651712",
+        "upper": "648865432114691553187230093058469824874893824328927/295147905179352825856",
+        "width": "2595461728458766212748920372233926812633140968036277/590295810358705651712",
+        "quadrature_radius": "1297730864229383106374460186116963406316570477333649/590295810358705651712",
+        "cells": 2,
+        "box_evaluations": 2,
+        "quadrature_panels": 2,
+        "point_evaluations": 72,
+        "seconds": 1.2449655220007116
+      },
+      {
+        "target": "1/1000",
+        "hit": false,
+        "lower": "-1297730864229383106374460186116987162883353319378423/590295810358705651712",
+        "upper": "648865432114691553187230093058469824874893824328927/295147905179352825856",
+        "width": "2595461728458766212748920372233926812633140968036277/590295810358705651712",
+        "quadrature_radius": "1297730864229383106374460186116963406316570477333649/590295810358705651712",
+        "cells": 2,
+        "box_evaluations": 2,
+        "quadrature_panels": 2,
+        "point_evaluations": 72,
+        "seconds": 1.2449655220007116
+      },
+      {
+        "target": "1/10000",
+        "hit": false,
+        "lower": "-1297730864229383106374460186116987162883353319378423/590295810358705651712",
+        "upper": "648865432114691553187230093058469824874893824328927/295147905179352825856",
+        "width": "2595461728458766212748920372233926812633140968036277/590295810358705651712",
+        "quadrature_radius": "1297730864229383106374460186116963406316570477333649/590295810358705651712",
+        "cells": 2,
+        "box_evaluations": 2,
+        "quadrature_panels": 2,
+        "point_evaluations": 72,
+        "seconds": 1.2449655220007116
+      }
+    ],
+    "terminal": {
+      "lower": "-1297730864229383106374460186116987162883353319378423/590295810358705651712",
+      "upper": "648865432114691553187230093058469824874893824328927/295147905179352825856",
+      "width": "2595461728458766212748920372233926812633140968036277/590295810358705651712",
+      "quadrature_radius": "1297730864229383106374460186116963406316570477333649/590295810358705651712",
+      "cells": 2,
+      "box_evaluations": 2,
+      "quadrature_panels": 2,
+      "point_evaluations": 72,
+      "seconds": 1.2449655220007116
+    },
+    "work": {
+      "cells": 589,
+      "box_evaluations": 1176,
+      "quadrature_panels": 2,
+      "point_evaluations": 72,
+      "seconds": 120.05027963300017
+    },
+    "stop_reason": "time_budget"
+  },
+  "process_elapsed_seconds": 120.64791147899996
+}

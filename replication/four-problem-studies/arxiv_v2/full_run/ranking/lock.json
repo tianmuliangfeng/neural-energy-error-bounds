@@ -1,0 +1,41 @@
+{
+  "hardware": {
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-07,
+    "cpu": {
+      "available_logical_cpus": 16,
+      "logical_cpus": 16,
+      "memory_bytes": 16785186816,
+      "model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "physical_cores": 12
+    },
+    "device_used": "cpu",
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "kaggle_runtime": false,
+    "machine_arch": "AMD64",
+    "os": "Windows-11-10.0.26300-SP0",
+    "packages": {},
+    "precision": null,
+    "python": "3.14.7",
+    "python_implementation": "CPython",
+    "seed": null,
+    "stage": "physical functional ranking and floating diagnostic",
+    "thread_environment": {},
+    "utc": "2026-12-08T10:38:17.377940+00:00"
+  },
+  "inputs": {
+    "checksummed_baseline": {
+      "integration-replication.zip": "efc3b291ae35f929db1e4a5d578e0d78b5a14b3f4a4f6c3f305b6a8e8d591b47",
+      "pde-supplement.zip": "baefb6b5f3f352339fd45b007a70d1f0c12e7f5ec798cd9dacfae84b117dd191"
+    },
+    "pool_manifests": {
+      "candidates.json": "a6394c00cec9c0a248c5df2ebcf8b1fb620e1085d1bc3bc71ad081cb6f6ef0c5",
+      "pool.json": "62bab8b0d291b8db4185d609ce2bcfa013a41f75ab2c9b9d8226de9302198cf0",
+      "registration/lock.json": "56da8d3f23a3d6c7b2be59bc092344373a3ca8337df18c1d599f26a35851f222"
+    },
+    "protocol": "3918288645fe1f49e1e38b2c9524928bd0109b43ef701e3bc2a961c391a9e9e4",
+    "source": "6ccaf56e6fcc034c8b542842e2c23b20e831f857812f1cb973509b0c9eca4e14"
+  },
+  "workers": 1
+}

@@ -1,0 +1,125 @@
+{
+  "method": "widths",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "f96193061a784f4b5e09cf3560060f853bf0473b40fc8569a072609bc7881c91",
+    "name": "P3_physical_d2_m8_seed1_p0.json",
+    "interface": "1/3",
+    "kappa": "40",
+    "load": "constant",
+    "coordinate": "physical",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      8,
+      8
+    ],
+    "parameters": 105,
+    "max_first_row_l2_diagnostic": 10.998700838717525
+  },
+  "hardware": {
+    "stage": "C widths verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T12:20:04.433748+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "method": "hermite",
+    "weights_sha256": "f96193061a784f4b5e09cf3560060f853bf0473b40fc8569a072609bc7881c91",
+    "load": "constant",
+    "coordinate": "physical",
+    "bits": 70,
+    "gauss_nodes": 6,
+    "checkpoints": [
+      {
+        "target": "1/64",
+        "hit": true,
+        "lower": "1742055744363423351905/1180591620717411303424",
+        "upper": "1759742637417099744237/1180591620717411303424",
+        "width": "4421723263419098083/295147905179352825856",
+        "quadrature_radius": "8843446526837022059/1180591620717411303424",
+        "cells": 130,
+        "box_evaluations": 258,
+        "quadrature_panels": 132,
+        "point_evaluations": 4752,
+        "seconds": 3.6497638519995235
+      },
+      {
+        "target": "1/1000",
+        "hit": true,
+        "lower": "437580227363052071017/295147905179352825856",
+        "upper": "437869426334828746811/295147905179352825856",
+        "width": "144599485888337897/147573952589676412928",
+        "quadrature_radius": "289198971776088685/590295810358705651712",
+        "cells": 185,
+        "box_evaluations": 368,
+        "quadrature_panels": 241,
+        "point_evaluations": 8676,
+        "seconds": 6.323250000999906
+      },
+      {
+        "target": "1/10000",
+        "hit": true,
+        "lower": "437710808263314689185/295147905179352825856",
+        "upper": "1750955382717897581987/1180591620717411303424",
+        "width": "112149664638825247/1180591620717411303424",
+        "quadrature_radius": "14018708079559555/295147905179352825856",
+        "cells": 229,
+        "box_evaluations": 456,
+        "quadrature_panels": 329,
+        "point_evaluations": 11844,
+        "seconds": 7.608883016000618
+      }
+    ],
+    "terminal": {
+      "lower": "437710808263314689185/295147905179352825856",
+      "upper": "1750955382717897581987/1180591620717411303424",
+      "width": "112149664638825247/1180591620717411303424",
+      "quadrature_radius": "14018708079559555/295147905179352825856",
+      "cells": 229,
+      "box_evaluations": 456,
+      "quadrature_panels": 329,
+      "point_evaluations": 11844,
+      "seconds": 7.608883016000618
+    },
+    "work": {
+      "cells": 229,
+      "box_evaluations": 456,
+      "quadrature_panels": 329,
+      "point_evaluations": 11844,
+      "seconds": 7.608899630000451
+    },
+    "stop_reason": "all_widths"
+  },
+  "process_elapsed_seconds": 8.026842792000025
+}

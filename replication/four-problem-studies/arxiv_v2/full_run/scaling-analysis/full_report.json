@@ -1,0 +1,5004 @@
+{
+  "training_protocol_sha256": "7c44b4e5ff60a744a44c2b59f8c260dc87fe4ae9dad76e4d1780fec449abbc60",
+  "certification_protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "training_hardware": [
+    {
+      "device": "cpu",
+      "model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "jobs": 168
+    },
+    {
+      "device": "cuda",
+      "model": "Tesla T4",
+      "jobs": 60
+    }
+  ],
+  "training": {
+    "P1_physical_d2_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 37.0228946999996,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.010052955957535529,
+      "product_spectral_norms": 2713.9949728795004
+    },
+    "P1_physical_d2_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.93874599999981,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.010098786787061356,
+      "product_spectral_norms": 4326.258607694347
+    },
+    "P1_physical_d2_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 48.97702820000086,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008613211102714166,
+      "product_spectral_norms": 102.0629261123673
+    },
+    "P1_physical_d2_m32_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 43.28990789999989,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.015793705030551126,
+      "product_spectral_norms": 5131.869310828966
+    },
+    "P1_physical_d2_m32_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 56.69923050000034,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.010171557509919589,
+      "product_spectral_norms": 1899.700404585796
+    },
+    "P1_physical_d2_m32_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 69.93258939999942,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.011672864107285052,
+      "product_spectral_norms": 5135.620195156848
+    },
+    "P1_physical_d2_m4_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 50.17496419999952,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.009798374464233102,
+      "product_spectral_norms": 2088.1999728784663
+    },
+    "P1_physical_d2_m4_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 43.68700910000007,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.011453073575844278,
+      "product_spectral_norms": 26766.811704296513
+    },
+    "P1_physical_d2_m4_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 43.33668360000047,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008587860762825894,
+      "product_spectral_norms": 329.008303841823
+    },
+    "P1_physical_d2_m64_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 89.96722246399986,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.010343662405763598,
+      "product_spectral_norms": 1584.7662985552406
+    },
+    "P1_physical_d2_m64_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 87.68074063999984,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.01042092606322441,
+      "product_spectral_norms": 1787.9965577756618
+    },
+    "P1_physical_d2_m64_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 89.14031177400011,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.013933552092843143,
+      "product_spectral_norms": 5163.567646347351
+    },
+    "P1_physical_d2_m8_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 51.08124649999991,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008649203326171771,
+      "product_spectral_norms": 380.5451752677563
+    },
+    "P1_physical_d2_m8_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 41.300189199999295,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008622938019505769,
+      "product_spectral_norms": 116.55997964294025
+    },
+    "P1_physical_d2_m8_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 45.88681110000107,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.010111262241230799,
+      "product_spectral_norms": 5576.800634981767
+    },
+    "P1_resistance_d2_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.634138299999904,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.00864064664719834,
+      "product_spectral_norms": 18.77555599928305
+    },
+    "P1_resistance_d2_m16_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 46.57802300000003,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008591536960860836,
+      "product_spectral_norms": 1061.769595789298
+    },
+    "P1_resistance_d2_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 42.29594370000086,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008661854285532537,
+      "product_spectral_norms": 136.91282134029694
+    },
+    "P1_resistance_d2_m16_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 45.589218600000095,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.00860587992239091,
+      "product_spectral_norms": 365.51660761299706
+    },
+    "P1_resistance_d2_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 51.83055299999978,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0086572730119146,
+      "product_spectral_norms": 45.308813384199624
+    },
+    "P1_resistance_d2_m16_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 61.53228610000042,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008535625184506075,
+      "product_spectral_norms": 8.970891289850446
+    },
+    "P1_resistance_d2_m32_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 43.41172269999879,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008661290693274547,
+      "product_spectral_norms": 64.71365880567083
+    },
+    "P1_resistance_d2_m32_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 50.559992799999236,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008537449097145947,
+      "product_spectral_norms": 1255.1657954851473
+    },
+    "P1_resistance_d2_m32_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 58.54515329999958,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008657829855408507,
+      "product_spectral_norms": 75.12310570030412
+    },
+    "P1_resistance_d2_m32_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 52.30211380000037,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008590947376433894,
+      "product_spectral_norms": 56.20982967159936
+    },
+    "P1_resistance_d2_m32_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 78.89403950000087,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008660920661552534,
+      "product_spectral_norms": 73.04170959583327
+    },
+    "P1_resistance_d2_m32_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 63.20096939999894,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008545477688858064,
+      "product_spectral_norms": 8003.075757050818
+    },
+    "P1_resistance_d2_m4_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 45.62448510000104,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008637841469417623,
+      "product_spectral_norms": 35.47151834140947
+    },
+    "P1_resistance_d2_m4_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 41.50397779999912,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008602780136672351,
+      "product_spectral_norms": 4319.962089842338
+    },
+    "P1_resistance_d2_m4_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.12332659999993,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008641222851035772,
+      "product_spectral_norms": 20.502159448595084
+    },
+    "P1_resistance_d2_m4_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 45.92853699999978,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0085460027558955,
+      "product_spectral_norms": 77816.56098109191
+    },
+    "P1_resistance_d2_m4_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 42.364732000000004,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008659013181405975,
+      "product_spectral_norms": 356.92097522392544
+    },
+    "P1_resistance_d2_m4_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 62.0185634999998,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008613669217806375,
+      "product_spectral_norms": 957.2781585535174
+    },
+    "P1_resistance_d2_m64_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 86.56312182400006,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008658123467609056,
+      "product_spectral_norms": 37.62645603498049
+    },
+    "P1_resistance_d2_m64_seed0_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 85.807781406,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008538743063814936,
+      "product_spectral_norms": 8.08663560697397
+    },
+    "P1_resistance_d2_m64_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.74363832900008,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008661178092484387,
+      "product_spectral_norms": 93.82993360987197
+    },
+    "P1_resistance_d2_m64_seed1_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 86.40651390599987,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008536726437100458,
+      "product_spectral_norms": 7.265548535793507
+    },
+    "P1_resistance_d2_m64_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 86.09951470899978,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.00865818935295343,
+      "product_spectral_norms": 39.35806749608266
+    },
+    "P1_resistance_d2_m64_seed2_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.38807091000035,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008542923861692728,
+      "product_spectral_norms": 14332.323369080217
+    },
+    "P1_resistance_d2_m8_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 38.946003299999575,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008660326736855297,
+      "product_spectral_norms": 93.90929703916736
+    },
+    "P1_resistance_d2_m8_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 42.29491449999841,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008642363330510022,
+      "product_spectral_norms": 220.81986609238402
+    },
+    "P1_resistance_d2_m8_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 41.7485171999997,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008651192112056323,
+      "product_spectral_norms": 31.201981917745076
+    },
+    "P1_resistance_d2_m8_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 53.6639438000002,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008596710464819803,
+      "product_spectral_norms": 352.6186075464318
+    },
+    "P1_resistance_d2_m8_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.71286859999964,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008661118384963095,
+      "product_spectral_norms": 23.868225492434632
+    },
+    "P1_resistance_d2_m8_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 60.69362309999997,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008538735180234739,
+      "product_spectral_norms": 211.1899577801715
+    },
+    "P1_resistance_d3_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 55.75009879999925,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008662251246999954,
+      "product_spectral_norms": 218.3601713488895
+    },
+    "P1_resistance_d3_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 52.86662140000044,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008658335830874234,
+      "product_spectral_norms": 58.10348637738535
+    },
+    "P1_resistance_d3_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 62.531672699999035,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.00865026322959063,
+      "product_spectral_norms": 52.1297408906228
+    },
+    "P1_resistance_d3_m32_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 96.49561256900006,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008662472927914708,
+      "product_spectral_norms": 228.7075088420554
+    },
+    "P1_resistance_d3_m32_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 98.25181970099993,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008661936595355045,
+      "product_spectral_norms": 133.582839681351
+    },
+    "P1_resistance_d3_m32_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 98.1492977769999,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008660269315872712,
+      "product_spectral_norms": 129.11176671127245
+    },
+    "P1_resistance_d4_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 64.62706150000122,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.00866062096829575,
+      "product_spectral_norms": 93.12656572801288
+    },
+    "P1_resistance_d4_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 63.17529030000151,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008644206301803287,
+      "product_spectral_norms": 104.92640102747437
+    },
+    "P1_resistance_d4_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 104.24682690000009,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.008661426196687836,
+      "product_spectral_norms": 229.50905365756455
+    },
+    "P1_resistance_d4_m32_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 108.10352478599998,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008660588543729532,
+      "product_spectral_norms": 142.33634046878961
+    },
+    "P1_resistance_d4_m32_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 103.2480296699996,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.00866125994432628,
+      "product_spectral_norms": 179.00136932578576
+    },
+    "P1_resistance_d4_m32_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 109.74273412899993,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.008656846433737781,
+      "product_spectral_norms": 112.15969191291867
+    },
+    "P2_physical_d2_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 98.2598524999994,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002726923655159541,
+      "product_spectral_norms": 492.09473681196573
+    },
+    "P2_physical_d2_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 57.916343799999595,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.004270346285729031,
+      "product_spectral_norms": 1685.887717119341
+    },
+    "P2_physical_d2_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 47.51657499999965,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.004356184504466931,
+      "product_spectral_norms": 745.997923734047
+    },
+    "P2_physical_d2_m32_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 83.0390269999989,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002766777013457798,
+      "product_spectral_norms": 742.8221344105013
+    },
+    "P2_physical_d2_m32_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 68.76791699999922,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0025507152288517113,
+      "product_spectral_norms": 425.26647104861706
+    },
+    "P2_physical_d2_m32_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 61.499545799999396,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002128336717290361,
+      "product_spectral_norms": 147.2201787843389
+    },
+    "P2_physical_d2_m4_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 77.8080915999999,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.004205641595818299,
+      "product_spectral_norms": 399.0448673971235
+    },
+    "P2_physical_d2_m4_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 64.80214160000105,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0026977934742933056,
+      "product_spectral_norms": 15016.220260067796
+    },
+    "P2_physical_d2_m4_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 45.248211699999956,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0028162150729766668,
+      "product_spectral_norms": 16752.74095249507
+    },
+    "P2_physical_d2_m64_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.17175690000022,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0027103356244688737,
+      "product_spectral_norms": 664.1964342395354
+    },
+    "P2_physical_d2_m64_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.11271288499984,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.002537141118944136,
+      "product_spectral_norms": 376.83412178555
+    },
+    "P2_physical_d2_m64_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 90.50815759299985,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.004361242733003248,
+      "product_spectral_norms": 679.5634811268778
+    },
+    "P2_physical_d2_m8_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 113.07609059999959,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002714000577815376,
+      "product_spectral_norms": 472.780380001416
+    },
+    "P2_physical_d2_m8_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 48.97929119999935,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0020835217893689223,
+      "product_spectral_norms": 89.36918666405026
+    },
+    "P2_physical_d2_m8_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 42.54418969999824,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.004351449524643959,
+      "product_spectral_norms": 865.3159696497153
+    },
+    "P2_resistance_d2_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 70.5114007000011,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021574264089318754,
+      "product_spectral_norms": 178.6940676207728
+    },
+    "P2_resistance_d2_m16_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 54.675123499999245,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.00213738191540994,
+      "product_spectral_norms": 2.787335064508523
+    },
+    "P2_resistance_d2_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 61.02773410000009,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021590248766625107,
+      "product_spectral_norms": 216.64037264853863
+    },
+    "P2_resistance_d2_m16_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 55.0931987999993,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021372579407946514,
+      "product_spectral_norms": 3.086803314274971
+    },
+    "P2_resistance_d2_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 54.33613569999943,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021512141984758935,
+      "product_spectral_norms": 18.753078678363995
+    },
+    "P2_resistance_d2_m16_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.56246040000042,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021375596392389238,
+      "product_spectral_norms": 2.8114266408972592
+    },
+    "P2_resistance_d2_m32_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 83.79231769999933,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021539856693453658,
+      "product_spectral_norms": 20.753843562570726
+    },
+    "P2_resistance_d2_m32_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 70.27653029999965,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002137362438464895,
+      "product_spectral_norms": 11.585532420876673
+    },
+    "P2_resistance_d2_m32_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 69.29251110000041,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.00215409498368084,
+      "product_spectral_norms": 29.71519254231668
+    },
+    "P2_resistance_d2_m32_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 58.96084929999961,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021375390675930973,
+      "product_spectral_norms": 2.4268935719702096
+    },
+    "P2_resistance_d2_m32_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 58.93700910000007,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002157042064212207,
+      "product_spectral_norms": 117.29500786799392
+    },
+    "P2_resistance_d2_m32_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 43.975703399999475,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021377741656501493,
+      "product_spectral_norms": 17.491351097691147
+    },
+    "P2_resistance_d2_m4_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 107.05535779999991,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021527875603571307,
+      "product_spectral_norms": 25.863225045794284
+    },
+    "P2_resistance_d2_m4_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 70.09273969999958,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002137470140348097,
+      "product_spectral_norms": 3.530149679159516
+    },
+    "P2_resistance_d2_m4_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 52.98587299999963,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021489134753776284,
+      "product_spectral_norms": 12.181660970462344
+    },
+    "P2_resistance_d2_m4_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 49.96519199999966,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021373525066100056,
+      "product_spectral_norms": 3.5947553551279783
+    },
+    "P2_resistance_d2_m4_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 40.40846149999925,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021577347673930967,
+      "product_spectral_norms": 290.4640274663193
+    },
+    "P2_resistance_d2_m4_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 46.577640900000915,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021367666030756064,
+      "product_spectral_norms": 11.534892861584728
+    },
+    "P2_resistance_d2_m64_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 87.65642067199997,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0021584554888746913,
+      "product_spectral_norms": 111.7246131335797
+    },
+    "P2_resistance_d2_m64_seed0_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 90.3882481759997,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0021435691715621114,
+      "product_spectral_norms": 34.58491999780807
+    },
+    "P2_resistance_d2_m64_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 84.34965503899957,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0021549556481089576,
+      "product_spectral_norms": 20.775677253299246
+    },
+    "P2_resistance_d2_m64_seed1_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.86581781900031,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0021371363663551367,
+      "product_spectral_norms": 18.73893328936596
+    },
+    "P2_resistance_d2_m64_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 91.19290051899952,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0021590613677514095,
+      "product_spectral_norms": 142.7387172484248
+    },
+    "P2_resistance_d2_m64_seed2_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 85.72060341799988,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0021373517033396847,
+      "product_spectral_norms": 2.0565509086814435
+    },
+    "P2_resistance_d2_m8_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 94.02486209999915,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021483267566403275,
+      "product_spectral_norms": 11.260669164010345
+    },
+    "P2_resistance_d2_m8_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 66.16997660000015,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021411647462585004,
+      "product_spectral_norms": 106.58937152264339
+    },
+    "P2_resistance_d2_m8_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 50.89543530000083,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.00215756083056125,
+      "product_spectral_norms": 212.21571593537922
+    },
+    "P2_resistance_d2_m8_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 53.474779000000126,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002137614393524298,
+      "product_spectral_norms": 18.76686612214724
+    },
+    "P2_resistance_d2_m8_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 41.06999140000153,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021467079460412574,
+      "product_spectral_norms": 6.6775400530901035
+    },
+    "P2_resistance_d2_m8_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 35.44215720000102,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021368426341881372,
+      "product_spectral_norms": 3.4920514979644204
+    },
+    "P2_resistance_d3_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 80.89398390000133,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002158231492678581,
+      "product_spectral_norms": 77.63856918100184
+    },
+    "P2_resistance_d3_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 60.85538579999957,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021590661790400604,
+      "product_spectral_norms": 367.94522378609486
+    },
+    "P2_resistance_d3_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.659865899999204,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021601572255465296,
+      "product_spectral_norms": 211.36381737859128
+    },
+    "P2_resistance_d3_m32_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 96.56979750300025,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.002159398429956705,
+      "product_spectral_norms": 294.66041781484427
+    },
+    "P2_resistance_d3_m32_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 98.1414112299999,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0021591752531778877,
+      "product_spectral_norms": 226.6195311976018
+    },
+    "P2_resistance_d3_m32_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 97.77624220499911,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0021586922407393,
+      "product_spectral_norms": 303.431110703506
+    },
+    "P2_resistance_d4_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 90.46841920000043,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.002157439043680255,
+      "product_spectral_norms": 252.7982366283087
+    },
+    "P2_resistance_d4_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 66.87238010000146,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021503882229056324,
+      "product_spectral_norms": 36.6174695165479
+    },
+    "P2_resistance_d4_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 76.02888749999875,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0021551226578891782,
+      "product_spectral_norms": 91.11698607411633
+    },
+    "P2_resistance_d4_m32_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 109.02944521000018,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.002159351477987223,
+      "product_spectral_norms": 292.5781322080385
+    },
+    "P2_resistance_d4_m32_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 106.70300271699989,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.002158362165907834,
+      "product_spectral_norms": 343.93507587379065
+    },
+    "P2_resistance_d4_m32_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 107.98177923899948,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.002159914449700308,
+      "product_spectral_norms": 365.6424201297416
+    },
+    "P3_physical_d2_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 56.38476249999985,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037488545069557606,
+      "product_spectral_norms": 357.0605890979989
+    },
+    "P3_physical_d2_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 38.13105969999924,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003753042145188577,
+      "product_spectral_norms": 344.1925500473142
+    },
+    "P3_physical_d2_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 38.30143989999851,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003746535864317452,
+      "product_spectral_norms": 139.11783296233455
+    },
+    "P3_physical_d2_m32_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.793788799999675,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0047782232435025765,
+      "product_spectral_norms": 624.0003861826251
+    },
+    "P3_physical_d2_m32_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 45.356019099999685,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0077977199102635605,
+      "product_spectral_norms": 2006.157349148322
+    },
+    "P3_physical_d2_m32_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.46339420000004,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037458619024162746,
+      "product_spectral_norms": 349.0891973035843
+    },
+    "P3_physical_d2_m4_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 59.611587399998825,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.005781123355769339,
+      "product_spectral_norms": 6159.543430065242
+    },
+    "P3_physical_d2_m4_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.027323800000886,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003749216859249121,
+      "product_spectral_norms": 309.4601859399546
+    },
+    "P3_physical_d2_m4_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 34.80727509999997,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.00901782487281158,
+      "product_spectral_norms": 7884.822208297071
+    },
+    "P3_physical_d2_m64_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 89.93574920999981,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.005594548164151016,
+      "product_spectral_norms": 2064.5003342579726
+    },
+    "P3_physical_d2_m64_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 90.80884503400011,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0037537966503636876,
+      "product_spectral_norms": 263.07639536583827
+    },
+    "P3_physical_d2_m64_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.23855159899995,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.007796808617353481,
+      "product_spectral_norms": 1725.5062280091558
+    },
+    "P3_physical_d2_m8_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 70.00254040000073,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.004691462114665125,
+      "product_spectral_norms": 189.93969434956648
+    },
+    "P3_physical_d2_m8_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 34.19627930000024,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0059146912025856415,
+      "product_spectral_norms": 3416.1071688033226
+    },
+    "P3_physical_d2_m8_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 34.77452799999992,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0047344442823706685,
+      "product_spectral_norms": 269.8914616199751
+    },
+    "P3_resistance_d2_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 39.96110349999981,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037874206664061908,
+      "product_spectral_norms": 243.6626444674987
+    },
+    "P3_resistance_d2_m16_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.00005239999882,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003582901933264099,
+      "product_spectral_norms": 0.06837127670478335
+    },
+    "P3_resistance_d2_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 37.42556169999989,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037833295559478375,
+      "product_spectral_norms": 102.1724509965668
+    },
+    "P3_resistance_d2_m16_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 38.50560630000109,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037018539729434833,
+      "product_spectral_norms": 786.2668265683221
+    },
+    "P3_resistance_d2_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.762325700001384,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037841853921184907,
+      "product_spectral_norms": 282.37826189258874
+    },
+    "P3_resistance_d2_m16_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 39.587287899999865,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003728862705423626,
+      "product_spectral_norms": 548.8285955582845
+    },
+    "P3_resistance_d2_m32_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.07588450000003,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037806764812940035,
+      "product_spectral_norms": 67.73223444038004
+    },
+    "P3_resistance_d2_m32_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.25426789999983,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037041399869276455,
+      "product_spectral_norms": 15.801737693189754
+    },
+    "P3_resistance_d2_m32_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.983339599999454,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037829178004631873,
+      "product_spectral_norms": 104.21081908871281
+    },
+    "P3_resistance_d2_m32_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 42.94876970000041,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003583049905478259,
+      "product_spectral_norms": 0.11845528944735086
+    },
+    "P3_resistance_d2_m32_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 45.37570830000004,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037877687833468908,
+      "product_spectral_norms": 161.22129424973338
+    },
+    "P3_resistance_d2_m32_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 78.30604400000084,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003582865718549132,
+      "product_spectral_norms": 0.0651178594737106
+    },
+    "P3_resistance_d2_m4_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 66.24349050000092,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003777873445124678,
+      "product_spectral_norms": 1937.9855483970562
+    },
+    "P3_resistance_d2_m4_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 33.729343699998935,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003609578653584809,
+      "product_spectral_norms": 2.339919269720412
+    },
+    "P3_resistance_d2_m4_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.515390800001114,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037770934961759055,
+      "product_spectral_norms": 215.75382140724008
+    },
+    "P3_resistance_d2_m4_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 34.804377000000386,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003657092606427698,
+      "product_spectral_norms": 3.357883465861239
+    },
+    "P3_resistance_d2_m4_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 34.33134550000068,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037701377260249457,
+      "product_spectral_norms": 130.2031674154691
+    },
+    "P3_resistance_d2_m4_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 32.844673100000364,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003583015428217055,
+      "product_spectral_norms": 0.0714994572286855
+    },
+    "P3_resistance_d2_m64_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.98145842800022,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0037879237083972756,
+      "product_spectral_norms": 120.744169017142
+    },
+    "P3_resistance_d2_m64_seed0_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 89.18161353699998,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0037183540206776155,
+      "product_spectral_norms": 77.60064923599752
+    },
+    "P3_resistance_d2_m64_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.06789171799937,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0037847522105877466,
+      "product_spectral_norms": 105.09081040566103
+    },
+    "P3_resistance_d2_m64_seed1_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 83.19929838400003,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0035829478130331746,
+      "product_spectral_norms": 0.0859336265263817
+    },
+    "P3_resistance_d2_m64_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 89.00961437200021,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0037885221881651574,
+      "product_spectral_norms": 149.34657414190366
+    },
+    "P3_resistance_d2_m64_seed2_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.90559173900056,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0037009546134217264,
+      "product_spectral_norms": 152.83062828577258
+    },
+    "P3_resistance_d2_m8_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 53.02440639999986,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037833125647392983,
+      "product_spectral_norms": 155.07254865406605
+    },
+    "P3_resistance_d2_m8_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 32.5080710000002,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003582878602178328,
+      "product_spectral_norms": 0.06342867948823805
+    },
+    "P3_resistance_d2_m8_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 34.06172569999944,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003787312552582629,
+      "product_spectral_norms": 128.41128257901826
+    },
+    "P3_resistance_d2_m8_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 33.76039540000056,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0035831873596045265,
+      "product_spectral_norms": 0.10078982374589726
+    },
+    "P3_resistance_d2_m8_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.439979000000676,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003786600545788471,
+      "product_spectral_norms": 165.23178696001503
+    },
+    "P3_resistance_d2_m8_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.1287728999996,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0036896638640451958,
+      "product_spectral_norms": 112.35095800182728
+    },
+    "P3_resistance_d3_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 43.09516579999945,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037878242228025754,
+      "product_spectral_norms": 137.376958527377
+    },
+    "P3_resistance_d3_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 45.157586499999525,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003785180947196795,
+      "product_spectral_norms": 189.17010608468112
+    },
+    "P3_resistance_d3_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 80.39898979999998,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037871052867350574,
+      "product_spectral_norms": 143.7050233823899
+    },
+    "P3_resistance_d3_m32_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 97.00158867299979,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.0037855946803223373,
+      "product_spectral_norms": 150.17946325241357
+    },
+    "P3_resistance_d3_m32_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 97.64089790100024,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.003784292560706907,
+      "product_spectral_norms": 137.5388417274536
+    },
+    "P3_resistance_d3_m32_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 98.45849792899935,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.003781821149142709,
+      "product_spectral_norms": 184.89437256145766
+    },
+    "P3_resistance_d4_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 52.31492620000063,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037801368292002422,
+      "product_spectral_norms": 262.6878247576105
+    },
+    "P3_resistance_d4_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 48.892903100000694,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.003786227960661302,
+      "product_spectral_norms": 400.6347476184007
+    },
+    "P3_resistance_d4_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 86.18624459999955,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0037851108319949356,
+      "product_spectral_norms": 227.92195726201138
+    },
+    "P3_resistance_d4_m32_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 105.3892420409993,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.003787663099134724,
+      "product_spectral_norms": 407.30901800410317
+    },
+    "P3_resistance_d4_m32_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 109.92909870800031,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.00378848419421613,
+      "product_spectral_norms": 398.648803355281
+    },
+    "P3_resistance_d4_m32_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 108.03840328100068,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.003788263293252331,
+      "product_spectral_norms": 442.5317633637909
+    },
+    "P4_physical_d2_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 40.379633299999114,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.22535805740733064,
+      "product_spectral_norms": 22736.018017840444
+    },
+    "P4_physical_d2_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.27467670000078,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.20082519642480887,
+      "product_spectral_norms": 15229.615662695702
+    },
+    "P4_physical_d2_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 50.17746559999978,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.20107611285312382,
+      "product_spectral_norms": 16989.413357453905
+    },
+    "P4_physical_d2_m32_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 51.54527579999922,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.3074683115407054,
+      "product_spectral_norms": 41511.44625447847
+    },
+    "P4_physical_d2_m32_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 42.169342600000164,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.30551180994337607,
+      "product_spectral_norms": 55286.0048955231
+    },
+    "P4_physical_d2_m32_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 65.03346169999895,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.30712895247249605,
+      "product_spectral_norms": 45135.16026853141
+    },
+    "P4_physical_d2_m4_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 60.20368249999956,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.18523317418500532,
+      "product_spectral_norms": 25531.49202827738
+    },
+    "P4_physical_d2_m4_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 31.504301599999962,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.1872750072839898,
+      "product_spectral_norms": 60836.62847047603
+    },
+    "P4_physical_d2_m4_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 59.6245600000002,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.18604387804002248,
+      "product_spectral_norms": 143005166.0940699
+    },
+    "P4_physical_d2_m64_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 91.38675865499954,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.3499812517429921,
+      "product_spectral_norms": 57489.77531235783
+    },
+    "P4_physical_d2_m64_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 90.05727468300029,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.35078079948705276,
+      "product_spectral_norms": 66961.07810297469
+    },
+    "P4_physical_d2_m64_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 89.4562602269998,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.3494069420865936,
+      "product_spectral_norms": 64888.62491719021
+    },
+    "P4_physical_d2_m8_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 36.1348855999986,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.2004034767093797,
+      "product_spectral_norms": 26079.07015913735
+    },
+    "P4_physical_d2_m8_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 31.905342199999723,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.2007046690587224,
+      "product_spectral_norms": 19302.6463683996
+    },
+    "P4_physical_d2_m8_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 44.545280000000275,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.22428838562070125,
+      "product_spectral_norms": 45685.47565219512
+    },
+    "P4_resistance_d2_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 38.147340299999996,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.08924759343774168,
+      "product_spectral_norms": 63.73253938061049
+    },
+    "P4_resistance_d2_m16_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 41.95632680000017,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09314685233432766,
+      "product_spectral_norms": 5753.208937745139
+    },
+    "P4_resistance_d2_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 35.98829149999983,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.08924759557196513,
+      "product_spectral_norms": 75.52691349911625
+    },
+    "P4_resistance_d2_m16_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 37.928037899999254,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09346148583518829,
+      "product_spectral_norms": 4339.504152844002
+    },
+    "P4_resistance_d2_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 53.56242530000054,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.08924760549106865,
+      "product_spectral_norms": 90.95370883974557
+    },
+    "P4_resistance_d2_m16_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 35.58270529999936,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09305612848660931,
+      "product_spectral_norms": 1566.6356704399723
+    },
+    "P4_resistance_d2_m32_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 50.58536959999947,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.23159374579410802,
+      "product_spectral_norms": 59360.07456753347
+    },
+    "P4_resistance_d2_m32_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 47.45688380000138,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09353820936477063,
+      "product_spectral_norms": 10014.53507689318
+    },
+    "P4_resistance_d2_m32_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 43.10561530000086,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09362840743322555,
+      "product_spectral_norms": 32786.28169743638
+    },
+    "P4_resistance_d2_m32_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 68.50617029999921,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09354088272359601,
+      "product_spectral_norms": 10096.619558102866
+    },
+    "P4_resistance_d2_m32_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 60.3187496999999,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.08924760718856166,
+      "product_spectral_norms": 73.29635143395821
+    },
+    "P4_resistance_d2_m32_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 41.258864399998856,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09355047740064892,
+      "product_spectral_norms": 18883.067775273823
+    },
+    "P4_resistance_d2_m4_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 34.92325829999936,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.08924751177494628,
+      "product_spectral_norms": 84.60514402997528
+    },
+    "P4_resistance_d2_m4_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 40.225171500000215,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09329204567180935,
+      "product_spectral_norms": 9084.222171956635
+    },
+    "P4_resistance_d2_m4_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 30.647287400001005,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.08924751095787595,
+      "product_spectral_norms": 68.73557835988413
+    },
+    "P4_resistance_d2_m4_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 32.29067660000146,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09269723538820439,
+      "product_spectral_norms": 465.38435581935016
+    },
+    "P4_resistance_d2_m4_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 42.5090207000012,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.0892475781410039,
+      "product_spectral_norms": 58.13917815138959
+    },
+    "P4_resistance_d2_m4_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 47.214459500000885,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09275632071482491,
+      "product_spectral_norms": 7871.156511138701
+    },
+    "P4_resistance_d2_m64_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 90.04546019000009,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.4433032210979307,
+      "product_spectral_norms": 190304.66172895208
+    },
+    "P4_resistance_d2_m64_seed0_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 92.30252162299985,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.16978564053942052,
+      "product_spectral_norms": 25618.503510909384
+    },
+    "P4_resistance_d2_m64_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 89.40647319299933,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.49393457013614783,
+      "product_spectral_norms": 188511.9712028387
+    },
+    "P4_resistance_d2_m64_seed1_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 89.859912377,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.09301618910178519,
+      "product_spectral_norms": 973.785315219879
+    },
+    "P4_resistance_d2_m64_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 87.8801589450004,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.4561025282070225,
+      "product_spectral_norms": 162758.76190304747
+    },
+    "P4_resistance_d2_m64_seed2_p0.0001": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 88.69872516400028,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.09351582040374151,
+      "product_spectral_norms": 7094.046651539771
+    },
+    "P4_resistance_d2_m8_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 35.162337699999625,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.08924757636717691,
+      "product_spectral_norms": 78.09727094421802
+    },
+    "P4_resistance_d2_m8_seed0_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 41.98259099999996,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09287447771422584,
+      "product_spectral_norms": 1278.7735419076996
+    },
+    "P4_resistance_d2_m8_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 33.007013200000074,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.08924756484548352,
+      "product_spectral_norms": 83.84337008506488
+    },
+    "P4_resistance_d2_m8_seed1_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 34.51115199999913,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09337861709118997,
+      "product_spectral_norms": 6196.19546789973
+    },
+    "P4_resistance_d2_m8_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 42.25669700000071,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.08924758230274024,
+      "product_spectral_norms": 57.975823737018416
+    },
+    "P4_resistance_d2_m8_seed2_p0.0001": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 33.61195899999984,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09336984294606211,
+      "product_spectral_norms": 3859.725855929183
+    },
+    "P4_resistance_d3_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 47.886587099999815,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.2564857424486071,
+      "product_spectral_norms": 47744832.303129606
+    },
+    "P4_resistance_d3_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 68.45436079999854,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.09361923792311089,
+      "product_spectral_norms": 23109.361899693442
+    },
+    "P4_resistance_d3_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 41.78056619999916,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.12378575491934542,
+      "product_spectral_norms": 33724.30182289223
+    },
+    "P4_resistance_d3_m32_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 96.92542603799939,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.2956068747349001,
+      "product_spectral_norms": 135865.19405014347
+    },
+    "P4_resistance_d3_m32_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 97.52672095100024,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.31975722225764275,
+      "product_spectral_norms": 200495.4808725802
+    },
+    "P4_resistance_d3_m32_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 92.28556616900005,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.08924762086012702,
+      "product_spectral_norms": 174.76895050879997
+    },
+    "P4_resistance_d4_m16_seed0_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 47.639603100000386,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.29803092037282425,
+      "product_spectral_norms": 367453.6260473201
+    },
+    "P4_resistance_d4_m16_seed1_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 75.35880969999926,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.23240766748721486,
+      "product_spectral_norms": 246891.73483026377
+    },
+    "P4_resistance_d4_m16_seed2_p0": {
+      "device": "cpu",
+      "device_used": "cpu",
+      "seconds": 45.0735980999998,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12500H",
+      "gpu_model": null,
+      "final_F": -0.22788102913082134,
+      "product_spectral_norms": 332702.8727421971
+    },
+    "P4_resistance_d4_m32_seed0_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 105.36315038299927,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.31806701951949434,
+      "product_spectral_norms": 453714.5992220448
+    },
+    "P4_resistance_d4_m32_seed1_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 106.10917206799968,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.4536960778292619,
+      "product_spectral_norms": 630282.4851115097
+    },
+    "P4_resistance_d4_m32_seed2_p0": {
+      "device": "cuda",
+      "device_used": "cuda:0",
+      "seconds": 105.92418114300017,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "gpu_model": "Tesla T4",
+      "final_F": -0.3919950635300472,
+      "product_spectral_norms": 934044.3382140318
+    }
+  },
+  "full_certification": {
+    "requested_weights": 228,
+    "expected_full_jobs": 228,
+    "counts": {
+      "widths": 228,
+      "absolute": 228
+    },
+    "targets": [
+      "1/64",
+      "1/1000",
+      "1/10000"
+    ],
+    "groups": {
+      "16x16": {
+        "width_trials": 36,
+        "hits": [
+          36,
+          36,
+          36
+        ],
+        "absolute_trials": 36,
+        "decisions": {
+          "above_tolerance": 15,
+          "certified": 21
+        },
+        "median_widths_wall_seconds": 3.555429744499861
+      },
+      "32x32": {
+        "width_trials": 36,
+        "hits": [
+          36,
+          33,
+          32
+        ],
+        "absolute_trials": 36,
+        "decisions": {
+          "above_tolerance": 12,
+          "certified": 24
+        },
+        "median_widths_wall_seconds": 10.676253461999977
+      },
+      "4x4": {
+        "width_trials": 36,
+        "hits": [
+          36,
+          36,
+          36
+        ],
+        "absolute_trials": 36,
+        "decisions": {
+          "above_tolerance": 16,
+          "certified": 20
+        },
+        "median_widths_wall_seconds": 0.8719656635000774
+      },
+      "64x64": {
+        "width_trials": 36,
+        "hits": [
+          28,
+          25,
+          22
+        ],
+        "absolute_trials": 36,
+        "decisions": {
+          "above_tolerance": 8,
+          "undecided": 9,
+          "certified": 19
+        },
+        "median_widths_wall_seconds": 52.11512388799838
+      },
+      "8x8": {
+        "width_trials": 36,
+        "hits": [
+          36,
+          36,
+          36
+        ],
+        "absolute_trials": 36,
+        "decisions": {
+          "certified": 21,
+          "above_tolerance": 15
+        },
+        "median_widths_wall_seconds": 1.426101994000419
+      },
+      "16x16x16": {
+        "width_trials": 12,
+        "hits": [
+          11,
+          10,
+          9
+        ],
+        "absolute_trials": 12,
+        "decisions": {
+          "undecided": 8,
+          "certified": 3,
+          "above_tolerance": 1
+        },
+        "median_widths_wall_seconds": 73.47210175550026
+      },
+      "32x32x32": {
+        "width_trials": 12,
+        "hits": [
+          9,
+          6,
+          3
+        ],
+        "absolute_trials": 12,
+        "decisions": {
+          "undecided": 11,
+          "above_tolerance": 1
+        },
+        "median_widths_wall_seconds": 120.06431464850039
+      },
+      "16x16x16x16": {
+        "width_trials": 12,
+        "hits": [
+          9,
+          6,
+          3
+        ],
+        "absolute_trials": 12,
+        "decisions": {
+          "undecided": 11,
+          "certified": 1
+        },
+        "median_widths_wall_seconds": 120.07185685250079
+      },
+      "32x32x32x32": {
+        "width_trials": 12,
+        "hits": [
+          0,
+          0,
+          0
+        ],
+        "absolute_trials": 12,
+        "decisions": {
+          "undecided": 12
+        },
+        "median_widths_wall_seconds": 120.10053671500009
+      }
+    }
+  },
+  "diagnostic_points_per_material": 289,
+  "unit_costs_and_directional_ratios": {
+    "16x16": {
+      "inputs": 36,
+      "median_seconds_per_box": 0.013488560124187643,
+      "median_panel_seconds_per_node": 0.0008480067777504195,
+      "finite_diagnostic_ratios": 144,
+      "median_upper_over_sampled": 477957911.12284666
+    },
+    "16x16x16": {
+      "inputs": 12,
+      "median_seconds_per_box": 0.037042316875613324,
+      "median_panel_seconds_per_node": 0.006263524555543477,
+      "finite_diagnostic_ratios": 48,
+      "median_upper_over_sampled": 375718421648866.75
+    },
+    "16x16x16x16": {
+      "inputs": 12,
+      "median_seconds_per_box": 0.029520988000058423,
+      "median_panel_seconds_per_node": 0.004898001944474749,
+      "finite_diagnostic_ratios": 48,
+      "median_upper_over_sampled": 1.845101609776488e+19
+    },
+    "32x32": {
+      "inputs": 36,
+      "median_seconds_per_box": 0.03238823849915207,
+      "median_panel_seconds_per_node": 0.0016422933333362583,
+      "finite_diagnostic_ratios": 144,
+      "median_upper_over_sampled": 481161187.66106427
+    },
+    "32x32x32": {
+      "inputs": 12,
+      "median_seconds_per_box": 0.05486953437457487,
+      "median_panel_seconds_per_node": 0.010699082753477442,
+      "finite_diagnostic_ratios": 48,
+      "median_upper_over_sampled": 2483572760939811.0
+    },
+    "32x32x32x32": {
+      "inputs": 12,
+      "median_seconds_per_box": 0.07937595750127002,
+      "median_panel_seconds_per_node": 0.015442683177070649,
+      "finite_diagnostic_ratios": 48,
+      "median_upper_over_sampled": 2.3492395825745147e+20
+    },
+    "4x4": {
+      "inputs": 36,
+      "median_seconds_per_box": 0.006606723124605196,
+      "median_panel_seconds_per_node": 0.0008736143854043297,
+      "finite_diagnostic_ratios": 144,
+      "median_upper_over_sampled": 324211567.27646196
+    },
+    "64x64": {
+      "inputs": 36,
+      "median_seconds_per_box": 0.0902564899997742,
+      "median_panel_seconds_per_node": 0.004119077576395588,
+      "finite_diagnostic_ratios": 144,
+      "median_upper_over_sampled": 1832209061.44893
+    },
+    "8x8": {
+      "inputs": 36,
+      "median_seconds_per_box": 0.011251806750806281,
+      "median_panel_seconds_per_node": 0.0009419427673896684,
+      "finite_diagnostic_ratios": 144,
+      "median_upper_over_sampled": 27455015.886133354
+    }
+  },
+  "float_gauss": {
+    "inputs": 228,
+    "median_per_job_seconds": 0.005742611499954364,
+    "positions": {
+      "below": 53,
+      "within": 175
+    },
+    "per_weight": {
+      "P1_physical_d2_m16_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.002964983999845572
+      },
+      "P1_physical_d2_m16_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.003477401998679852
+      },
+      "P1_physical_d2_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0030922810001356993
+      },
+      "P1_physical_d2_m32_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.006912484001077246
+      },
+      "P1_physical_d2_m32_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.011575379998248536
+      },
+      "P1_physical_d2_m32_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.011318560998915927
+      },
+      "P1_physical_d2_m4_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.0022690010009682737
+      },
+      "P1_physical_d2_m4_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.0023380979982903227
+      },
+      "P1_physical_d2_m4_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0020305489997554105
+      },
+      "P1_physical_d2_m64_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.02113484399887966
+      },
+      "P1_physical_d2_m64_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.021061311999801546
+      },
+      "P1_physical_d2_m64_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.021410895998997148
+      },
+      "P1_physical_d2_m8_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.001708634001261089
+      },
+      "P1_physical_d2_m8_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0016742240004532505
+      },
+      "P1_physical_d2_m8_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.0016718019978725351
+      },
+      "P1_resistance_d2_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.0029344930007937364
+      },
+      "P1_resistance_d2_m16_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0029688959984923713
+      },
+      "P1_resistance_d2_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0029081810025672894
+      },
+      "P1_resistance_d2_m16_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0029109269999025855
+      },
+      "P1_resistance_d2_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.002934916003141552
+      },
+      "P1_resistance_d2_m16_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0028969980012334418
+      },
+      "P1_resistance_d2_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.00802792799731833
+      },
+      "P1_resistance_d2_m32_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.008086073998128995
+      },
+      "P1_resistance_d2_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.00678341300226748
+      },
+      "P1_resistance_d2_m32_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.006772585998987779
+      },
+      "P1_resistance_d2_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.011254143999394728
+      },
+      "P1_resistance_d2_m32_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.011235800997383194
+      },
+      "P1_resistance_d2_m4_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.008751335000852123
+      },
+      "P1_resistance_d2_m4_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.001678673997957958
+      },
+      "P1_resistance_d2_m4_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0021127500003785826
+      },
+      "P1_resistance_d2_m4_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0019366029991942924
+      },
+      "P1_resistance_d2_m4_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0020990199991501868
+      },
+      "P1_resistance_d2_m4_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.001993650999793317
+      },
+      "P1_resistance_d2_m64_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.02132063300086884
+      },
+      "P1_resistance_d2_m64_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.021506681998289423
+      },
+      "P1_resistance_d2_m64_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.021214205997239333
+      },
+      "P1_resistance_d2_m64_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.021499888000107603
+      },
+      "P1_resistance_d2_m64_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.021218016001512296
+      },
+      "P1_resistance_d2_m64_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.03555867400064017
+      },
+      "P1_resistance_d2_m8_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.002711116998398211
+      },
+      "P1_resistance_d2_m8_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.002698223001061706
+      },
+      "P1_resistance_d2_m8_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.002700703000300564
+      },
+      "P1_resistance_d2_m8_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0028867500004707836
+      },
+      "P1_resistance_d2_m8_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0031483639977523126
+      },
+      "P1_resistance_d2_m8_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.002805291002005106
+      },
+      "P1_resistance_d3_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.006990549998590723
+      },
+      "P1_resistance_d3_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.005023148001782829
+      },
+      "P1_resistance_d3_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.004179486000793986
+      },
+      "P1_resistance_d3_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.011735141000826843
+      },
+      "P1_resistance_d3_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.013713020001887344
+      },
+      "P1_resistance_d3_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.011772860001656227
+      },
+      "P1_resistance_d4_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.005729204000090249
+      },
+      "P1_resistance_d4_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0056857509989640675
+      },
+      "P1_resistance_d4_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.009217290000378853
+      },
+      "P1_resistance_d4_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.016518871001608204
+      },
+      "P1_resistance_d4_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.016648531000100775
+      },
+      "P1_resistance_d4_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.016926413001783658
+      },
+      "P2_physical_d2_m16_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.0030320559999381658
+      },
+      "P2_physical_d2_m16_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.0049314990028506145
+      },
+      "P2_physical_d2_m16_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.002996931998495711
+      },
+      "P2_physical_d2_m32_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.009220822998031508
+      },
+      "P2_physical_d2_m32_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.011628446998656727
+      },
+      "P2_physical_d2_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.011437226999987615
+      },
+      "P2_physical_d2_m4_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.0020255119998182636
+      },
+      "P2_physical_d2_m4_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.0027463900005386677
+      },
+      "P2_physical_d2_m4_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.0021617969978251494
+      },
+      "P2_physical_d2_m64_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.02509133599960478
+      },
+      "P2_physical_d2_m64_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.021243269999104086
+      },
+      "P2_physical_d2_m64_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.027364297999156406
+      },
+      "P2_physical_d2_m8_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.0018556370014266577
+      },
+      "P2_physical_d2_m8_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0017586190006113611
+      },
+      "P2_physical_d2_m8_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.0016687699971953407
+      },
+      "P2_resistance_d2_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.0031020740025269333
+      },
+      "P2_resistance_d2_m16_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.003172823999193497
+      },
+      "P2_resistance_d2_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0030405739998968784
+      },
+      "P2_resistance_d2_m16_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0031184629988274537
+      },
+      "P2_resistance_d2_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0029947680013719946
+      },
+      "P2_resistance_d2_m16_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0030370969980140217
+      },
+      "P2_resistance_d2_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.006897546998516191
+      },
+      "P2_resistance_d2_m32_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.01097882199974265
+      },
+      "P2_resistance_d2_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.006835462998424191
+      },
+      "P2_resistance_d2_m32_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.007368205999227939
+      },
+      "P2_resistance_d2_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.011716357999830507
+      },
+      "P2_resistance_d2_m32_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.011386804999347078
+      },
+      "P2_resistance_d2_m4_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.002096718999382574
+      },
+      "P2_resistance_d2_m4_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0025622210014262237
+      },
+      "P2_resistance_d2_m4_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.002059966998785967
+      },
+      "P2_resistance_d2_m4_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0020278429983591195
+      },
+      "P2_resistance_d2_m4_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0025407209977856837
+      },
+      "P2_resistance_d2_m4_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.002026414000283694
+      },
+      "P2_resistance_d2_m64_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.020994122001866344
+      },
+      "P2_resistance_d2_m64_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.02131262200055062
+      },
+      "P2_resistance_d2_m64_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0246879850019468
+      },
+      "P2_resistance_d2_m64_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.021393215996795334
+      },
+      "P2_resistance_d2_m64_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.02120016800108715
+      },
+      "P2_resistance_d2_m64_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.021335574998374796
+      },
+      "P2_resistance_d2_m8_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.002945374999399064
+      },
+      "P2_resistance_d2_m8_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0027218889990763273
+      },
+      "P2_resistance_d2_m8_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0035346580007171724
+      },
+      "P2_resistance_d2_m8_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0027168810011062305
+      },
+      "P2_resistance_d2_m8_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0027715680007531773
+      },
+      "P2_resistance_d2_m8_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0027106699999421835
+      },
+      "P2_resistance_d3_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.007159951997891767
+      },
+      "P2_resistance_d3_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0070196460001170635
+      },
+      "P2_resistance_d3_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.004321080999943661
+      },
+      "P2_resistance_d3_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.012746625998261152
+      },
+      "P2_resistance_d3_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0117968180020398
+      },
+      "P2_resistance_d3_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.012133535998145817
+      },
+      "P2_resistance_d4_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.005799992999527603
+      },
+      "P2_resistance_d4_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0066460870002629235
+      },
+      "P2_resistance_d4_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.009540963998006191
+      },
+      "P2_resistance_d4_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.016647447999275755
+      },
+      "P2_resistance_d4_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.01664326600075583
+      },
+      "P2_resistance_d4_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.018157384998630732
+      },
+      "P3_physical_d2_m16_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.0028340280005068053
+      },
+      "P3_physical_d2_m16_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.0029636319995915983
+      },
+      "P3_physical_d2_m16_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.002920145998359658
+      },
+      "P3_physical_d2_m32_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.0073660989983181935
+      },
+      "P3_physical_d2_m32_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.007117013999959454
+      },
+      "P3_physical_d2_m32_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.015213157999824034
+      },
+      "P3_physical_d2_m4_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.002048223999736365
+      },
+      "P3_physical_d2_m4_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.0023003149981377646
+      },
+      "P3_physical_d2_m4_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.002103053000610089
+      },
+      "P3_physical_d2_m64_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.021314850000635488
+      },
+      "P3_physical_d2_m64_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.021267119998810813
+      },
+      "P3_physical_d2_m64_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.021264392002194654
+      },
+      "P3_physical_d2_m8_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.0018317779977223836
+      },
+      "P3_physical_d2_m8_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.001646218999667326
+      },
+      "P3_physical_d2_m8_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.001711535998765612
+      },
+      "P3_resistance_d2_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.0028685670004051644
+      },
+      "P3_resistance_d2_m16_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0030146030003379565
+      },
+      "P3_resistance_d2_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0034851199998229276
+      },
+      "P3_resistance_d2_m16_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0028868180015706457
+      },
+      "P3_resistance_d2_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.003038644001208013
+      },
+      "P3_resistance_d2_m16_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0028512919998320285
+      },
+      "P3_resistance_d2_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.006833474999439204
+      },
+      "P3_resistance_d2_m32_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.008368984999833629
+      },
+      "P3_resistance_d2_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.006856803000118816
+      },
+      "P3_resistance_d2_m32_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.007325040001887828
+      },
+      "P3_resistance_d2_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.014822356002696324
+      },
+      "P3_resistance_d2_m32_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.011647303002973786
+      },
+      "P3_resistance_d2_m4_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.00224561499999254
+      },
+      "P3_resistance_d2_m4_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.00221179599975585
+      },
+      "P3_resistance_d2_m4_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0021331550015020184
+      },
+      "P3_resistance_d2_m4_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0020487310030148365
+      },
+      "P3_resistance_d2_m4_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.002070678998279618
+      },
+      "P3_resistance_d2_m4_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0020996790008211974
+      },
+      "P3_resistance_d2_m64_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.02138087200000882
+      },
+      "P3_resistance_d2_m64_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.02115358999799355
+      },
+      "P3_resistance_d2_m64_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.024584211998444516
+      },
+      "P3_resistance_d2_m64_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.024626243000966497
+      },
+      "P3_resistance_d2_m64_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.02137495500210207
+      },
+      "P3_resistance_d2_m64_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.028495433998614317
+      },
+      "P3_resistance_d2_m8_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.001739022001856938
+      },
+      "P3_resistance_d2_m8_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0028978910013393033
+      },
+      "P3_resistance_d2_m8_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0027005270021618344
+      },
+      "P3_resistance_d2_m8_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0026764620015455876
+      },
+      "P3_resistance_d2_m8_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0029631530014739837
+      },
+      "P3_resistance_d2_m8_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.003336703997774748
+      },
+      "P3_resistance_d3_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.009198856001603417
+      },
+      "P3_resistance_d3_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.008972599000117043
+      },
+      "P3_resistance_d3_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.00442722300067544
+      },
+      "P3_resistance_d3_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.011727556000550976
+      },
+      "P3_resistance_d3_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.011636751998594264
+      },
+      "P3_resistance_d3_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.011573478997888742
+      },
+      "P3_resistance_d4_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.005795135999505874
+      },
+      "P3_resistance_d4_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.006462239998654695
+      },
+      "P3_resistance_d4_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.01152705400090781
+      },
+      "P3_resistance_d4_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.022761380001611542
+      },
+      "P3_resistance_d4_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.01621789500131854
+      },
+      "P3_resistance_d4_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0168220570012636
+      },
+      "P4_physical_d2_m16_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.0029702549982175697
+      },
+      "P4_physical_d2_m16_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.002902177999203559
+      },
+      "P4_physical_d2_m16_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.0034347209984844085
+      },
+      "P4_physical_d2_m32_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.007627564998983871
+      },
+      "P4_physical_d2_m32_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.0067740569975285325
+      },
+      "P4_physical_d2_m32_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.011133886000607163
+      },
+      "P4_physical_d2_m4_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.002052027000900125
+      },
+      "P4_physical_d2_m4_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.00310838899895316
+      },
+      "P4_physical_d2_m4_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.001838353000493953
+      },
+      "P4_physical_d2_m64_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.02093128700289526
+      },
+      "P4_physical_d2_m64_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.0207474920025561
+      },
+      "P4_physical_d2_m64_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.024110221998853376
+      },
+      "P4_physical_d2_m8_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.001775934000761481
+      },
+      "P4_physical_d2_m8_seed1_p0": {
+        "position": "below",
+        "median_seconds": 0.0017438089998904616
+      },
+      "P4_physical_d2_m8_seed2_p0": {
+        "position": "below",
+        "median_seconds": 0.002039644998149015
+      },
+      "P4_resistance_d2_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.0038912400013941806
+      },
+      "P4_resistance_d2_m16_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0035695430015039165
+      },
+      "P4_resistance_d2_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.003296130002127029
+      },
+      "P4_resistance_d2_m16_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0030252690012275707
+      },
+      "P4_resistance_d2_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0033500360004836693
+      },
+      "P4_resistance_d2_m16_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0034890010028902907
+      },
+      "P4_resistance_d2_m32_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.006955495999136474
+      },
+      "P4_resistance_d2_m32_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.00717194399840082
+      },
+      "P4_resistance_d2_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.008064164998359047
+      },
+      "P4_resistance_d2_m32_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.007051652999507496
+      },
+      "P4_resistance_d2_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.011356551000062609
+      },
+      "P4_resistance_d2_m32_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.011403385000448907
+      },
+      "P4_resistance_d2_m4_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.0019891660012945067
+      },
+      "P4_resistance_d2_m4_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0020422220004547853
+      },
+      "P4_resistance_d2_m4_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.002011050000874093
+      },
+      "P4_resistance_d2_m4_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0020133509970037267
+      },
+      "P4_resistance_d2_m4_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.0022703079994244035
+      },
+      "P4_resistance_d2_m4_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.002031511001405306
+      },
+      "P4_resistance_d2_m64_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.02428599799895892
+      },
+      "P4_resistance_d2_m64_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.022503636999317678
+      },
+      "P4_resistance_d2_m64_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.02042804799930309
+      },
+      "P4_resistance_d2_m64_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.02140534900172497
+      },
+      "P4_resistance_d2_m64_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.021925245000602445
+      },
+      "P4_resistance_d2_m64_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.021256099000311224
+      },
+      "P4_resistance_d2_m8_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.00168145199859282
+      },
+      "P4_resistance_d2_m8_seed0_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.0033650179975666106
+      },
+      "P4_resistance_d2_m8_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.003243469000153709
+      },
+      "P4_resistance_d2_m8_seed1_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.003260104000219144
+      },
+      "P4_resistance_d2_m8_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.002799805999529781
+      },
+      "P4_resistance_d2_m8_seed2_p0.0001": {
+        "position": "within",
+        "median_seconds": 0.00249281099968357
+      },
+      "P4_resistance_d3_m16_seed0_p0": {
+        "position": "below",
+        "median_seconds": 0.006838354001956759
+      },
+      "P4_resistance_d3_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.008007264001207659
+      },
+      "P4_resistance_d3_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.004255363997799577
+      },
+      "P4_resistance_d3_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.011481536999781383
+      },
+      "P4_resistance_d3_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.01307600699874456
+      },
+      "P4_resistance_d3_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.011811713000497548
+      },
+      "P4_resistance_d4_m16_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.00575601899981848
+      },
+      "P4_resistance_d4_m16_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.006562671998835867
+      },
+      "P4_resistance_d4_m16_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.009241345996997552
+      },
+      "P4_resistance_d4_m32_seed0_p0": {
+        "position": "within",
+        "median_seconds": 0.016290360999846598
+      },
+      "P4_resistance_d4_m32_seed1_p0": {
+        "position": "within",
+        "median_seconds": 0.016322815001331037
+      },
+      "P4_resistance_d4_m32_seed2_p0": {
+        "position": "within",
+        "median_seconds": 0.01706758599902969
+      }
+    }
+  },
+  "slopes": [
+    {
+      "group": [
+        "P1",
+        "physical",
+        2,
+        0,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": -0.845434863147345
+    },
+    {
+      "group": [
+        "P1",
+        "physical",
+        2,
+        1,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": -0.2887732911794326
+    },
+    {
+      "group": [
+        "P1",
+        "physical",
+        2,
+        2,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": 0.11880954856820657
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        0,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 1.6890078306895884
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        0,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 1.4853732026525883
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        1,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.7829424367093116
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        1,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": -1.2069290271733624
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        2,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.46137335776723903
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        2,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 1.2746259505961688
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        3,
+        0,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        3,
+        1,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        3,
+        2,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        4,
+        0,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        4,
+        1,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        4,
+        2,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P2",
+        "physical",
+        2,
+        0,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": 0.21766467331852427
+    },
+    {
+      "group": [
+        "P2",
+        "physical",
+        2,
+        1,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": -0.4166489192073039
+    },
+    {
+      "group": [
+        "P2",
+        "physical",
+        2,
+        2,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": -0.20037050253429148
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        0,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.09261023335521722
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        0,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.6754736568143836
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        1,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.7749277116175909
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        1,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.22077784808247852
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        2,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.8495121302585552
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        2,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.21694512875026267
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        3,
+        0,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 2,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        3,
+        1,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 2,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        3,
+        2,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        4,
+        0,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        4,
+        1,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        4,
+        2,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P3",
+        "physical",
+        2,
+        0,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": 0.024770163603078047
+    },
+    {
+      "group": [
+        "P3",
+        "physical",
+        2,
+        1,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": -0.3773550943271588
+    },
+    {
+      "group": [
+        "P3",
+        "physical",
+        2,
+        2,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": -0.23202557067451063
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        0,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.07356332894928175
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        0,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.16998297961440909
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        1,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.4350515372765343
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        1,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.5961286395976495
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        2,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": -0.5498459137748808
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        2,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": 0.7482120964412922
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        3,
+        0,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        3,
+        1,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        3,
+        2,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        4,
+        0,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        4,
+        1,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        4,
+        2,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P4",
+        "physical",
+        2,
+        0,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 3,
+      "conditional_log_cells_log_first_norm_slope": -0.5822606950128723
+    },
+    {
+      "group": [
+        "P4",
+        "physical",
+        2,
+        1,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 3,
+      "conditional_log_cells_log_first_norm_slope": -0.9410265303889687
+    },
+    {
+      "group": [
+        "P4",
+        "physical",
+        2,
+        2,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 3,
+      "conditional_log_cells_log_first_norm_slope": 0.6025951362796139
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        0,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 3,
+      "conditional_log_cells_log_first_norm_slope": 0.0
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        0,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": 1.1793978831768794
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        1,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": 2.2215212532222766
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        1,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": -0.030515544944561438
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        2,
+        0
+      ],
+      "width_trials": 5,
+      "tightest_hits": 4,
+      "conditional_log_cells_log_first_norm_slope": 0.0
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        2,
+        0.0001
+      ],
+      "width_trials": 5,
+      "tightest_hits": 5,
+      "conditional_log_cells_log_first_norm_slope": -0.6291520687574543
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        3,
+        0,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        3,
+        1,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        3,
+        2,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 1,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        4,
+        0,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        4,
+        1,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        4,
+        2,
+        0
+      ],
+      "width_trials": 2,
+      "tightest_hits": 0,
+      "conditional_log_cells_log_first_norm_slope": null
+    }
+  ],
+  "matched_regularization": [
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        0,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "-27878527043130989/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "34635667972801401/295147905179352825856",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.367860052378738,
+      "first_norm_regularized": 0.2967408063727724,
+      "time_ratio_matched_width": 1.7173326142864715,
+      "panel_ratio_matched_width": 1.9230769230769231
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        0,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "-86755294276410519/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "64585093626551829/590295810358705651712",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.98687992538312,
+      "first_norm_regularized": 0.2579381255166449,
+      "time_ratio_matched_width": 0.2962926051544859,
+      "panel_ratio_matched_width": 0.24285714285714285
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        0,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "672115864558231/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "57306065194977377/590295810358705651712",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.4128811469615896,
+      "first_norm_regularized": 0.17667284849131484,
+      "time_ratio_matched_width": 0.922564754211528,
+      "panel_ratio_matched_width": 0.5
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        0,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "98078234033246751/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "194333456577651759/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.223813268009017,
+      "first_norm_regularized": 0.06033830384105993,
+      "time_ratio_matched_width": 0.0423385343598123,
+      "panel_ratio_matched_width": 0.045454545454545456
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        0,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "42926131268920367/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "196026905984893007/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.8014462965146247,
+      "first_norm_regularized": 0.17878712627499,
+      "time_ratio_matched_width": 0.056760166899291614,
+      "panel_ratio_matched_width": 0.05263157894736842
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        1,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "6210514186811725/295147905179352825856",
+      "regularized_minus_base_error_sq_upper": "12499345193178347/73786976294838206464",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.5029882102813223,
+      "first_norm_regularized": 0.06356660227886868,
+      "time_ratio_matched_width": 3.595460840771597,
+      "panel_ratio_matched_width": 10.105263157894736
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        1,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "-9880655472000447/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "74201232932331247/590295810358705651712",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.8200192598450078,
+      "first_norm_regularized": 0.3374178134413836,
+      "time_ratio_matched_width": 0.578136660634022,
+      "panel_ratio_matched_width": 0.5
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        1,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "-16271225731590417/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "41177026565602673/295147905179352825856",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 4.129164538986677,
+      "first_norm_regularized": 0.3117891063585123,
+      "time_ratio_matched_width": 0.2529427421514787,
+      "panel_ratio_matched_width": 0.2777777777777778
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        1,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "23490227398530265/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "33607792862387651/295147905179352825856",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 4.272496214307927,
+      "first_norm_regularized": 0.2130635651543299,
+      "time_ratio_matched_width": 0.04880917231238591,
+      "panel_ratio_matched_width": 0.0625
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        1,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "90868064468806451/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "50746090372711541/295147905179352825856",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.7164809202407887,
+      "first_norm_regularized": 0.138554028256239,
+      "time_ratio_matched_width": 0.06071473676164507,
+      "panel_ratio_matched_width": 0.07317073170731707
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        2,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "-3474239426451897/73786976294838206464",
+      "regularized_minus_base_error_sq_upper": "10165846749074447/73786976294838206464",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 7.40404690968772,
+      "first_norm_regularized": 0.2807414732992175,
+      "time_ratio_matched_width": 0.6716600455216194,
+      "panel_ratio_matched_width": 0.6231884057971014
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        2,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "80388070169789861/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "208580355661473053/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 3.4673061896164934,
+      "first_norm_regularized": 0.03839890821731037,
+      "time_ratio_matched_width": 0.09033369921420122,
+      "panel_ratio_matched_width": 0.07692307692307693
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        2,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "89253434317786927/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "24747365643941205/147573952589676412928",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 3.5132596349896956,
+      "first_norm_regularized": 0.13482240899814238,
+      "time_ratio_matched_width": 0.06488437394427851,
+      "panel_ratio_matched_width": 0.045454545454545456
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        2,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "34176011956771383/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "204228988090142535/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.9338295032152746,
+      "first_norm_regularized": 0.17375153478266722,
+      "time_ratio_matched_width": 0.40540508404929815,
+      "panel_ratio_matched_width": 0.5
+    },
+    {
+      "group": [
+        "P1",
+        "resistance",
+        2,
+        2,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "27318550498716175/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "30605408352165023/147573952589676412928",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.4335462036454336,
+      "first_norm_regularized": 0.1287498972244385,
+      "time_ratio_matched_width": 0.4874663010758176,
+      "panel_ratio_matched_width": 0.5227272727272727
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        0,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "-9489070355931171/295147905179352825856",
+      "regularized_minus_base_error_sq_upper": "74126855211868103/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 4.2905465696313865,
+      "first_norm_regularized": 0.1006284903003045,
+      "time_ratio_matched_width": 0.36797672734850867,
+      "panel_ratio_matched_width": 0.13636363636363635
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        0,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "-18374685644726383/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "53660236511594139/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.6375330785815856,
+      "first_norm_regularized": 0.10709295100119443,
+      "time_ratio_matched_width": 0.6085177787124156,
+      "panel_ratio_matched_width": 0.45454545454545453
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        0,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "-59895245565490505/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "3350790860207069/36893488147419103232",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.6930427988831873,
+      "first_norm_regularized": 0.1012618384984551,
+      "time_ratio_matched_width": 0.07036152408039495,
+      "panel_ratio_matched_width": 0.05660377358490566
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        0,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "-16955905536646233/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "36579874297182819/590295810358705651712",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.345445453547912,
+      "first_norm_regularized": 0.04212635914326696,
+      "time_ratio_matched_width": 0.17465926966655265,
+      "panel_ratio_matched_width": 0.09090909090909091
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        0,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "-8643570003429889/295147905179352825856",
+      "regularized_minus_base_error_sq_upper": "69635315028323667/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.4800347521454442,
+      "first_norm_regularized": 0.08171380966408691,
+      "time_ratio_matched_width": 0.0535329521521107,
+      "panel_ratio_matched_width": 0.05454545454545454
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        1,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "-47486252844046497/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "74786062502043559/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.429412187103463,
+      "first_norm_regularized": 0.08402415489061274,
+      "time_ratio_matched_width": 0.6380233184092717,
+      "panel_ratio_matched_width": 0.3333333333333333
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        1,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "-3347037829056991/147573952589676412928",
+      "regularized_minus_base_error_sq_upper": "36930828805785437/590295810358705651712",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 3.8826765621970667,
+      "first_norm_regularized": 0.0747899549191712,
+      "time_ratio_matched_width": 0.09002754101443908,
+      "panel_ratio_matched_width": 0.037037037037037035
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        1,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "-12592242606332087/295147905179352825856",
+      "regularized_minus_base_error_sq_upper": "50896388652728159/590295810358705651712",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 3.5782378926304896,
+      "first_norm_regularized": 0.1274658526078438,
+      "time_ratio_matched_width": 0.07686713664684978,
+      "panel_ratio_matched_width": 0.05454545454545454
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        1,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "-19777625351526211/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "19661802628245583/295147905179352825856",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.290054558894715,
+      "first_norm_regularized": 0.058707542939253565,
+      "time_ratio_matched_width": 0.11328139187437773,
+      "panel_ratio_matched_width": 0.1111111111111111
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        1,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "-36919341654653767/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "78991493983533553/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.3156418849068512,
+      "first_norm_regularized": 0.032903367221070616,
+      "time_ratio_matched_width": 0.03910917604238371,
+      "panel_ratio_matched_width": 0.05405405405405406
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        2,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "-27946658739059831/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "38728086414629305/590295810358705651712",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.983121832234317,
+      "first_norm_regularized": 0.058592983450334334,
+      "time_ratio_matched_width": 0.12415947738383913,
+      "panel_ratio_matched_width": 0.05714285714285714
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        2,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "-53525129862823131/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "76825411291924467/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.6092523417887483,
+      "first_norm_regularized": 0.11996646671497486,
+      "time_ratio_matched_width": 0.45784388311643504,
+      "panel_ratio_matched_width": 0.2857142857142857
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        2,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "-20286327303879605/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "18203387296784927/295147905179352825856",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.5727270281847787,
+      "first_norm_regularized": 0.07224316302431939,
+      "time_ratio_matched_width": 0.15119479219541532,
+      "panel_ratio_matched_width": 0.12121212121212122
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        2,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "-24982036755210367/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "70463634277079973/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.328276702445038,
+      "first_norm_regularized": 0.03881261132742897,
+      "time_ratio_matched_width": 0.030997876075008472,
+      "panel_ratio_matched_width": 0.041666666666666664
+    },
+    {
+      "group": [
+        "P2",
+        "resistance",
+        2,
+        2,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "-1445726879275467/73786976294838206464",
+      "regularized_minus_base_error_sq_upper": "74411748119450491/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.5937489761072607,
+      "first_norm_regularized": 0.08407161415948178,
+      "time_ratio_matched_width": 0.09887173815900722,
+      "panel_ratio_matched_width": 0.07272727272727272
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        0,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "138298220774441073/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "259086330553281129/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 3.510237326868314,
+      "first_norm_regularized": 0.1508815678719234,
+      "time_ratio_matched_width": 0.021483876014347047,
+      "panel_ratio_matched_width": 0.0045871559633027525
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        0,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "180710835540163779/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "292587161781659669/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 4.134821187005843,
+      "first_norm_regularized": 0.020034647918050232,
+      "time_ratio_matched_width": 0.04682150162766124,
+      "panel_ratio_matched_width": 0.027777777777777776
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        0,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "188419692759644909/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "147249403804603523/590295810358705651712",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.914910908434033,
+      "first_norm_regularized": 0.019731520083907855,
+      "time_ratio_matched_width": 0.03697150539533689,
+      "panel_ratio_matched_width": 0.02197802197802198
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        0,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "-2151067043530305/147573952589676412928",
+      "regularized_minus_base_error_sq_upper": "197984072180963907/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.426428795127324,
+      "first_norm_regularized": 0.08304725014685747,
+      "time_ratio_matched_width": 0.04236042163219726,
+      "panel_ratio_matched_width": 0.05172413793103448
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        0,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "-1203509882357429/73786976294838206464",
+      "regularized_minus_base_error_sq_upper": "22950331961844817/147573952589676412928",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.9261674007927791,
+      "first_norm_regularized": 0.11246615246505128,
+      "time_ratio_matched_width": 0.01845192107362139,
+      "panel_ratio_matched_width": 0.022099447513812154
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        1,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "30699374670559869/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "221976797085154679/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 3.3679903565788236,
+      "first_norm_regularized": 0.11990935710369371,
+      "time_ratio_matched_width": 0.05269926024959516,
+      "panel_ratio_matched_width": 0.022556390977443608
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        1,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "186012543843425147/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "295989371096225225/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.756322213451711,
+      "first_norm_regularized": 0.04490621101343507,
+      "time_ratio_matched_width": 0.08241094784303676,
+      "panel_ratio_matched_width": 0.03278688524590164
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        1,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "218574794876971/36893488147419103232",
+      "regularized_minus_base_error_sq_upper": "92678547308452359/590295810358705651712",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 3.1213997604603816,
+      "first_norm_regularized": 0.30431153453723253,
+      "time_ratio_matched_width": 0.10515372715304526,
+      "panel_ratio_matched_width": 0.09195402298850575
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        1,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "5691496236762807/36893488147419103232",
+      "regularized_minus_base_error_sq_upper": "289877913594266081/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.4463122250345781,
+      "first_norm_regularized": 0.0412721486223723,
+      "time_ratio_matched_width": 0.026091601604867197,
+      "panel_ratio_matched_width": 0.03389830508474576
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        1,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "181458079952408421/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "73792602243290633/295147905179352825856",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.4007524553555462,
+      "first_norm_regularized": 0.029154547498985613,
+      "time_ratio_matched_width": 0.018201594675140254,
+      "panel_ratio_matched_width": 0.02531645569620253
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        2,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "41188934201712413/295147905179352825856",
+      "regularized_minus_base_error_sq_upper": "277076957274636225/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.8602636687606107,
+      "first_norm_regularized": 0.03468786932907712,
+      "time_ratio_matched_width": 0.11075551735013645,
+      "panel_ratio_matched_width": 0.019230769230769232
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        2,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "46080088228674581/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "91406013739962065/590295810358705651712",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.489916756689675,
+      "first_norm_regularized": 0.14081291214781821,
+      "time_ratio_matched_width": 0.13780740213554696,
+      "panel_ratio_matched_width": 0.1864406779661017
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        2,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "-1203173183691335/36893488147419103232",
+      "regularized_minus_base_error_sq_upper": "169162890100418943/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 3.69780964109421,
+      "first_norm_regularized": 0.3436447176588092,
+      "time_ratio_matched_width": 0.1925816131607996,
+      "panel_ratio_matched_width": 0.18181818181818182
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        2,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "182934359412671773/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "75229628139137641/295147905179352825856",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.8008040155235756,
+      "first_norm_regularized": 0.01423323126543931,
+      "time_ratio_matched_width": 0.017933570752363702,
+      "panel_ratio_matched_width": 0.022222222222222223
+    },
+    {
+      "group": [
+        "P3",
+        "resistance",
+        2,
+        2,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "13489548582446013/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "179790633841129597/1180591620717411303424",
+      "error_order": "regularized_higher",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.330244054005637,
+      "first_norm_regularized": 0.21672761266841026,
+      "time_ratio_matched_width": 0.19171381959499148,
+      "panel_ratio_matched_width": 0.1743119266055046
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        0,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "-4831077014627326779/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "-589719450796774907/147573952589676412928",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 2.0778233577925946,
+      "first_norm_regularized": 0.34562463851818687,
+      "time_ratio_matched_width": 5.173060091519833,
+      "panel_ratio_matched_width": 15.5
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        0,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "-4331015368630211937/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "-4232763158630566505/1180591620717411303424",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.7336493462205864,
+      "first_norm_regularized": 0.4138300153273394,
+      "time_ratio_matched_width": 13.319832301502355,
+      "panel_ratio_matched_width": 33.0
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        0,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "-72819188695185873/18446744073709551616",
+      "regularized_minus_base_error_sq_upper": "-4546435457171572353/1180591620717411303424",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.2772952102756567,
+      "first_norm_regularized": 0.49915485101383433,
+      "time_ratio_matched_width": 56.53551989961462,
+      "panel_ratio_matched_width": 74.5
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        0,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "-816096496651672854615/147573952589676412928",
+      "regularized_minus_base_error_sq_upper": "-6510267477283807947621/1180591620717411303424",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": false,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 8.401660309707605,
+      "first_norm_regularized": 0.2730605605784612,
+      "time_ratio_matched_width": null,
+      "panel_ratio_matched_width": null
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        0,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "-19133217685908770846392628224625840724237863393540101551/590295810358705651712",
+      "regularized_minus_base_error_sq_upper": "38266435371817541692785256449251657919087553820890061795/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": false,
+      "regularized_tightest_hit": false,
+      "first_norm_base": 9.32510330850563,
+      "first_norm_regularized": 5.074483824877172,
+      "time_ratio_matched_width": null,
+      "panel_ratio_matched_width": null
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        1,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "-4087996927743888037/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "-4057434430688196721/1180591620717411303424",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.8675306083011267,
+      "first_norm_regularized": 0.27690022725273844,
+      "time_ratio_matched_width": 5.442352402472199,
+      "panel_ratio_matched_width": 20.0
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        1,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "-4916127793516220703/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "-4835061090794224855/1180591620717411303424",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.8194448664152016,
+      "first_norm_regularized": 0.5794499332656635,
+      "time_ratio_matched_width": 6.09882263194741,
+      "panel_ratio_matched_width": 13.5
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        1,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "-5033181888117329157/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "-4914182346554769585/1180591620717411303424",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.5027488556059716,
+      "first_norm_regularized": 0.5443696506711966,
+      "time_ratio_matched_width": 31.745916349479597,
+      "panel_ratio_matched_width": 82.0
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        1,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "-13346415616398173/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "108712624620289247/590295810358705651712",
+      "error_order": "unresolved",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 15.24449218903504,
+      "first_norm_regularized": 0.4174056497018033,
+      "time_ratio_matched_width": 0.2433734814574706,
+      "panel_ratio_matched_width": 0.24242424242424243
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        1,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "-11813567996996675943034619720471461550991765647053416779/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "5906783998498337971517309860235469189798144485350551543/590295810358705651712",
+      "error_order": "unresolved",
+      "base_tightest_hit": false,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 7.54996961722579,
+      "first_norm_regularized": 0.7267731028453777,
+      "time_ratio_matched_width": null,
+      "panel_ratio_matched_width": null
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        2,
+        4
+      ],
+      "regularized_minus_base_error_sq_lower": "-4191252399046549951/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "-2046765804498235593/590295810358705651712",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.6768580556320507,
+      "first_norm_regularized": 0.38883723721210445,
+      "time_ratio_matched_width": 10.0349478477074,
+      "panel_ratio_matched_width": 34.0
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        2,
+        8
+      ],
+      "regularized_minus_base_error_sq_lower": "-615438827800271191/147573952589676412928",
+      "regularized_minus_base_error_sq_upper": "-4808304367559480211/1180591620717411303424",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.2845509256195788,
+      "first_norm_regularized": 0.7214387214645246,
+      "time_ratio_matched_width": 16.927483805504863,
+      "panel_ratio_matched_width": 55.5
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        2,
+        16
+      ],
+      "regularized_minus_base_error_sq_lower": "-4523484223305142829/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "-1117284077959015365/295147905179352825856",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.3375359771988649,
+      "first_norm_regularized": 0.7157722880449392,
+      "time_ratio_matched_width": 11.432616098426502,
+      "panel_ratio_matched_width": 18.0
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        2,
+        32
+      ],
+      "regularized_minus_base_error_sq_lower": "-5137815159966162035/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "-5020358889260207791/1180591620717411303424",
+      "error_order": "regularized_lower",
+      "base_tightest_hit": true,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 1.2271796961762345,
+      "first_norm_regularized": 0.3653882851527613,
+      "time_ratio_matched_width": 32.37697391179646,
+      "panel_ratio_matched_width": 53.0
+    },
+    {
+      "group": [
+        "P4",
+        "resistance",
+        2,
+        2,
+        64
+      ],
+      "regularized_minus_base_error_sq_lower": "-13210507846240677811475801506537890925164628534629774551/1180591620717411303424",
+      "regularized_minus_base_error_sq_upper": "13210507846240677811475801506537883038253931672983685343/1180591620717411303424",
+      "error_order": "unresolved",
+      "base_tightest_hit": false,
+      "regularized_tightest_hit": true,
+      "first_norm_base": 12.581861426399477,
+      "first_norm_regularized": 0.3317207491624767,
+      "time_ratio_matched_width": null,
+      "panel_ratio_matched_width": null
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "method": "widths",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "21d3012bbc532e17eff9fdb63eaa6c860f4ff416bfa7c3bb9544eab9f1175dc8",
+    "name": "P4_resistance_d2_m64_seed1_p0.0001.json",
+    "interface": "7/16",
+    "kappa": "1/40",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      64,
+      64
+    ],
+    "parameters": 4417,
+    "max_first_row_l2_diagnostic": 0.7267731028453777
+  },
+  "hardware": {
+    "stage": "C widths verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T14:08:35.773971+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "method": "hermite",
+    "weights_sha256": "21d3012bbc532e17eff9fdb63eaa6c860f4ff416bfa7c3bb9544eab9f1175dc8",
+    "load": "reciprocal",
+    "coordinate": "resistance",
+    "bits": 70,
+    "gauss_nodes": 6,
+    "checkpoints": [
+      {
+        "target": "1/64",
+        "hit": true,
+        "lower": "-118146755522074948279/1180591620717411303424",
+        "upper": "-50740755470580061785/590295810358705651712",
+        "width": "16665244580914824709/1180591620717411303424",
+        "quadrature_radius": "4166311145228669627/590295810358705651712",
+        "cells": 21,
+        "box_evaluations": 40,
+        "quadrature_panels": 23,
+        "point_evaluations": 828,
+        "seconds": 7.290666872999282
+      },
+      {
+        "target": "1/1000",
+        "hit": true,
+        "lower": "-55070291700282823089/590295810358705651712",
+        "upper": "-13685960459636008747/147573952589676412928",
+        "width": "326449861738788101/590295810358705651712",
+        "quadrature_radius": "163224930869357481/590295810358705651712",
+        "cells": 33,
+        "box_evaluations": 64,
+        "quadrature_panels": 47,
+        "point_evaluations": 1692,
+        "seconds": 15.169607224999709
+      },
+      {
+        "target": "1/10000",
+        "hit": true,
+        "lower": "-109834039478571558365/1180591620717411303424",
+        "upper": "-54897113798258729371/590295810358705651712",
+        "width": "39811882054099623/1180591620717411303424",
+        "quadrature_radius": "9952970513488333/590295810358705651712",
+        "cells": 36,
+        "box_evaluations": 70,
+        "quadrature_panels": 53,
+        "point_evaluations": 1908,
+        "seconds": 16.641084756000055
+      }
+    ],
+    "terminal": {
+      "lower": "-109834039478571558365/1180591620717411303424",
+      "upper": "-54897113798258729371/590295810358705651712",
+      "width": "39811882054099623/1180591620717411303424",
+      "quadrature_radius": "9952970513488333/590295810358705651712",
+      "cells": 36,
+      "box_evaluations": 70,
+      "quadrature_panels": 53,
+      "point_evaluations": 1908,
+      "seconds": 16.641084756000055
+    },
+    "work": {
+      "cells": 36,
+      "box_evaluations": 70,
+      "quadrature_panels": 53,
+      "point_evaluations": 1908,
+      "seconds": 16.64110045599955
+    },
+    "stop_reason": "all_widths"
+  },
+  "process_elapsed_seconds": 17.060024620999684
+}

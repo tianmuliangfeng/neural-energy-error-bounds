@@ -1,0 +1,287 @@
+{
+  "method": "absolute",
+  "max_seconds": 120.0,
+  "max_cells": 16384,
+  "protocol_key": "7467f26f70f5bc7955878d0cd8f8fcb758dc721b0a59601599476e69716a3759",
+  "field": {
+    "sha256": "a3b4062a3b213011fe27bc6b93ba600df4495830f28a5247ba1bcbdfd7882ca1",
+    "name": "P1_resistance_d2_m8_seed0_p0.0001.json",
+    "interface": "1/3",
+    "kappa": "8",
+    "load": "constant",
+    "coordinate": "resistance",
+    "architecture": "dense_tanh2",
+    "hidden_widths": [
+      8,
+      8
+    ],
+    "parameters": 105,
+    "max_first_row_l2_diagnostic": 0.2579381255166449
+  },
+  "hardware": {
+    "stage": "C absolute verification",
+    "device_used": "cpu",
+    "precision": "70 fractional bits",
+    "seed": null,
+    "utc": "2026-12-08T10:20:09.453028+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "machine_arch": "x86_64",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "physical_cores": 1,
+      "logical_cpus": 2,
+      "available_logical_cpus": 2,
+      "memory_bytes": 13605818368,
+      "cgroup_cpu_max": "max 100000",
+      "cgroup_memory_max": "max"
+    },
+    "python": "3.13.18",
+    "python_implementation": "CPython",
+    "packages": {
+      "numpy": "2.4.6",
+      "torch": "2.14.1+cpu",
+      "scipy": "1.16.3"
+    },
+    "gpu_inventory": [],
+    "gpu_probe": "nvidia-smi unavailable",
+    "clock": "time.perf_counter",
+    "clock_resolution_seconds": 1e-09,
+    "kaggle_runtime": false,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "trace": {
+    "weights_sha256": "a3b4062a3b213011fe27bc6b93ba600df4495830f28a5247ba1bcbdfd7882ca1",
+    "bits": 70,
+    "terminal": {
+      "lower": "-5102837199305721889/590295810358705651712",
+      "upper": "-10200529064849629783/1180591620717411303424",
+      "width": "5145333761813995/1180591620717411303424",
+      "cells": 27,
+      "point_evaluations": 1872,
+      "box_evaluations": 52,
+      "quadrature_panels": 52
+    },
+    "witness": {
+      "primal": "23962492296045878763787735417918829/2767217877768213371997228262175539200",
+      "dual": "104699457361002641071568670009748067/12075132557534021986896996053129625600",
+      "oscillation": "0",
+      "degrees": [
+        5,
+        4
+      ],
+      "load_degree": 6,
+      "steps": 5,
+      "lower": "23962492296045878763787735417918829/2767217877768213371997228262175539200",
+      "upper": "104699457361002641071568670009748067/12075132557534021986896996053129625600"
+    },
+    "certificate": {
+      "lower_sq": "41159842951291790765106126296429/2767217877768213371997228262175539200",
+      "upper_sq": "368087856457680879114367694432867/12075132557534021986896996053129625600",
+      "D": "0.003856693954",
+      "U": "0.005521153117",
+      "decision": "certified",
+      "F_width": "5145333761813995/1180591620717411303424",
+      "C_width": "298880152165374225088814009424989/26565291626574848371173391316885176320"
+    },
+    "history": [
+      {
+        "elapsed_seconds": 0.12553722800021205,
+        "complete_cells": 2,
+        "load_degree": 6,
+        "degrees": [
+          2,
+          2
+        ],
+        "decision": "undecided",
+        "F_width": "12109310578665838599742889/1180591620717411303424",
+        "C_width": "7570845251384143506370567451419/8214375889478926521698636770836480",
+        "next": "integral"
+      },
+      {
+        "elapsed_seconds": 0.17999392499996247,
+        "complete_cells": 4,
+        "load_degree": 6,
+        "degrees": [
+          2,
+          2
+        ],
+        "decision": "undecided",
+        "F_width": "38259056639890140874047/1180591620717411303424",
+        "C_width": "7570845251384143506370567451419/8214375889478926521698636770836480",
+        "next": "integral"
+      },
+      {
+        "elapsed_seconds": 0.23543271600010485,
+        "complete_cells": 6,
+        "load_degree": 6,
+        "degrees": [
+          2,
+          2
+        ],
+        "decision": "undecided",
+        "F_width": "987785216663387078387/1180591620717411303424",
+        "C_width": "7570845251384143506370567451419/8214375889478926521698636770836480",
+        "next": "integral"
+      },
+      {
+        "elapsed_seconds": 0.32920343200021307,
+        "complete_cells": 9,
+        "load_degree": 6,
+        "degrees": [
+          2,
+          2
+        ],
+        "decision": "undecided",
+        "F_width": "178831565447135260727/1180591620717411303424",
+        "C_width": "7570845251384143506370567451419/8214375889478926521698636770836480",
+        "next": "integral"
+      },
+      {
+        "elapsed_seconds": 0.38737973500019507,
+        "complete_cells": 11,
+        "load_degree": 6,
+        "degrees": [
+          2,
+          2
+        ],
+        "decision": "undecided",
+        "F_width": "21626401798400084829/1180591620717411303424",
+        "C_width": "7570845251384143506370567451419/8214375889478926521698636770836480",
+        "next": "integral"
+      },
+      {
+        "elapsed_seconds": 0.4147509220001666,
+        "complete_cells": 12,
+        "load_degree": 6,
+        "degrees": [
+          2,
+          2
+        ],
+        "decision": "undecided",
+        "F_width": "663862013460442631/590295810358705651712",
+        "C_width": "7570845251384143506370567451419/8214375889478926521698636770836480",
+        "next": "integral"
+      },
+      {
+        "elapsed_seconds": 0.5364358440001524,
+        "complete_cells": 16,
+        "load_degree": 6,
+        "degrees": [
+          2,
+          2
+        ],
+        "decision": "undecided",
+        "F_width": "68405934163263235/590295810358705651712",
+        "C_width": "7570845251384143506370567451419/8214375889478926521698636770836480",
+        "next": "witness"
+      },
+      {
+        "elapsed_seconds": 0.5440437520001069,
+        "complete_cells": 16,
+        "load_degree": 6,
+        "degrees": [
+          3,
+          2
+        ],
+        "decision": "undecided",
+        "F_width": "68405934163263235/590295810358705651712",
+        "C_width": "166540336056522362922350458005707/287503156131762428259452286979276800",
+        "next": "witness"
+      },
+      {
+        "elapsed_seconds": 0.5559672260001207,
+        "complete_cells": 16,
+        "load_degree": 6,
+        "degrees": [
+          3,
+          3
+        ],
+        "decision": "undecided",
+        "F_width": "68405934163263235/590295810358705651712",
+        "C_width": "8527979885561172450159817149727/57500631226352485651890457395855360",
+        "next": "witness"
+      },
+      {
+        "elapsed_seconds": 0.5744753280000623,
+        "complete_cells": 16,
+        "load_degree": 6,
+        "degrees": [
+          4,
+          3
+        ],
+        "decision": "undecided",
+        "F_width": "68405934163263235/590295810358705651712",
+        "C_width": "180228975157822918103760609218099/4025044185844673995632332017709875200",
+        "next": "integral"
+      },
+      {
+        "elapsed_seconds": 0.7441749520003214,
+        "complete_cells": 22,
+        "load_degree": 6,
+        "degrees": [
+          4,
+          3
+        ],
+        "decision": "undecided",
+        "F_width": "12547755717372077/590295810358705651712",
+        "C_width": "180228975157822918103760609218099/4025044185844673995632332017709875200",
+        "next": "witness"
+      },
+      {
+        "elapsed_seconds": 0.7717830700003105,
+        "complete_cells": 22,
+        "load_degree": 6,
+        "degrees": [
+          4,
+          4
+        ],
+        "decision": "undecided",
+        "F_width": "12547755717372077/590295810358705651712",
+        "C_width": "101056411857431935140705197507567/4025044185844673995632332017709875200",
+        "next": "witness"
+      },
+      {
+        "elapsed_seconds": 0.8112699970001813,
+        "complete_cells": 22,
+        "load_degree": 6,
+        "degrees": [
+          5,
+          4
+        ],
+        "decision": "undecided",
+        "F_width": "12547755717372077/590295810358705651712",
+        "C_width": "298880152165374225088814009424989/26565291626574848371173391316885176320",
+        "next": "integral"
+      },
+      {
+        "elapsed_seconds": 0.9496510080002736,
+        "complete_cells": 27,
+        "load_degree": 6,
+        "degrees": [
+          5,
+          4
+        ],
+        "decision": "certified",
+        "F_width": "5145333761813995/1180591620717411303424",
+        "C_width": "298880152165374225088814009424989/26565291626574848371173391316885176320"
+      }
+    ],
+    "stop_reason": "decision",
+    "phases_seconds": {
+      "integral": 0.8380874619997485,
+      "witness": 0.10901159700097196
+    },
+    "work": {
+      "cells": 27,
+      "point_evaluations": 1872,
+      "box_evaluations": 52,
+      "quadrature_panels": 52,
+      "seconds": 0.9497388160002629
+    }
+  },
+  "process_elapsed_seconds": 1.3698990480002067
+}

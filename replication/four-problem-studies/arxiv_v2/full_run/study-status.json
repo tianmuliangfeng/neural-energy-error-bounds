@@ -1,0 +1,9 @@
+{
+  "phase": "full_assessments_verified",
+  "utc": "2026-12-09T01:54:54.569908+00:00",
+  "counts": {
+    "A_and_B_weights": 192,
+    "C_weights": 228
+  },
+  "manuscript_section": "manuscript/full-experiments.tex"
+}

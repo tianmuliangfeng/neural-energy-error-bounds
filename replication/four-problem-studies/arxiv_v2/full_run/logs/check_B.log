@@ -1,0 +1,12 @@
+P1 1/64 600 / 1128 strictly ordered; 25 possible best; {'decreased': 9, 'unseparated': 5}
+P1 1/1000 797 / 1128 strictly ordered; 24 possible best; {'decreased': 10, 'unseparated': 4}
+P1 1/10000 989 / 1128 strictly ordered; 16 possible best; {'decreased': 14}
+P2 1/64 688 / 1128 strictly ordered; 22 possible best; {'decreased': 9, 'unseparated': 5}
+P2 1/1000 845 / 1128 strictly ordered; 21 possible best; {'decreased': 10, 'unseparated': 4}
+P2 1/10000 935 / 1128 strictly ordered; 19 possible best; {'decreased': 12, 'unseparated': 2}
+P3 1/64 695 / 1128 strictly ordered; 20 possible best; {'decreased': 11, 'unseparated': 3}
+P3 1/1000 923 / 1128 strictly ordered; 18 possible best; {'decreased': 13, 'unseparated': 1}
+P3 1/10000 1011 / 1128 strictly ordered; 15 possible best; {'decreased': 13, 'unseparated': 1}
+P4 1/64 914 / 1128 strictly ordered; 19 possible best; {'decreased': 12, 'unseparated': 1, 'increased': 1}
+P4 1/1000 965 / 1128 strictly ordered; 3 possible best; {'decreased': 12, 'unseparated': 1, 'increased': 1}
+P4 1/10000 966 / 1128 strictly ordered; 2 possible best; {'decreased': 12, 'unseparated': 1, 'increased': 1}
