@@ -24,6 +24,14 @@ def verify_files():
         if sha256(path.read_bytes()).hexdigest() != expected:
             raise ValueError(f"Checksum mismatch for {name}")
     print(f"Verified {len(lines)} files from the manuscript archive.", flush=True)
+    extra = HERE / "additional-checks"
+    extra_lines = (extra / "SHA256SUMS").read_text(encoding="ascii").splitlines()
+    for line in extra_lines:
+        expected, name = line.split("  ", 1)
+        path = extra / name
+        if sha256(path.read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Checksum mismatch for additional-checks/{name}")
+    print(f"Verified {len(extra_lines)} files in additional-checks.", flush=True)
 
 
 def main():
@@ -64,7 +72,22 @@ def main():
         for script, *args in methods:
             subprocess.run([sys.executable, "-B", str(study / script), *args],
                            cwd=work, env=env, check=True)
-    print("All A/B/C archived-record and regression checks passed.")
+        # Reassemble an uncompressed abc-replication.zip in temp space for the ancillary audit scripts.
+        extra = HERE / "additional-checks"
+        audit_root = work / "anc"
+        audit_root.mkdir()
+        with ZipFile(audit_root / "abc-replication.zip", "w") as bundle:
+            for item in sorted((HERE / "arxiv_v2").rglob("*")):
+                if item.is_file():
+                    bundle.write(item, item.relative_to(HERE).as_posix())
+        for sub in ("route-audit", "scale-audit", "spike-bound"):
+            shutil.copytree(extra / sub, audit_root / sub)
+        for check_script in ("route-audit/check_routes.py",
+                             "spike-bound/check_traces.py",
+                             "scale-audit/scale_audit.py"):
+            subprocess.run([sys.executable, "-B", str(audit_root / check_script)],
+                           cwd=work, env=env, check=True)
+    print("All A/B/C archived-record, regression, and additional audit checks passed.")
 
 
 if __name__ == "__main__":

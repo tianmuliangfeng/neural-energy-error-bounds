@@ -1,0 +1,101 @@
+{
+  "design": "single serial pass, fresh process per PDE and arm, shared candidate order",
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_cpus": 16,
+  "records": [
+    {
+      "problem": "P1",
+      "arm": "cold",
+      "networks": 48,
+      "seconds": 25.874560600001132,
+      "decisions": {
+        "certified": 21,
+        "above_tolerance": 27
+      },
+      "nodes": 104544
+    },
+    {
+      "problem": "P1",
+      "arm": "cached",
+      "networks": 48,
+      "seconds": 23.30538420000812,
+      "decisions": {
+        "certified": 21,
+        "above_tolerance": 27
+      },
+      "nodes": 101952
+    },
+    {
+      "problem": "P2",
+      "arm": "cached",
+      "networks": 48,
+      "seconds": 43.22811319999164,
+      "decisions": {
+        "certified": 23,
+        "above_tolerance": 25
+      },
+      "nodes": 137700
+    },
+    {
+      "problem": "P2",
+      "arm": "cold",
+      "networks": 48,
+      "seconds": 43.51197220000904,
+      "decisions": {
+        "certified": 23,
+        "above_tolerance": 25
+      },
+      "nodes": 138564
+    },
+    {
+      "problem": "P3",
+      "arm": "cold",
+      "networks": 48,
+      "seconds": 47.488982000009855,
+      "decisions": {
+        "certified": 20,
+        "above_tolerance": 28
+      },
+      "nodes": 232740
+    },
+    {
+      "problem": "P3",
+      "arm": "cached",
+      "networks": 48,
+      "seconds": 42.73540299999877,
+      "decisions": {
+        "certified": 20,
+        "above_tolerance": 28
+      },
+      "nodes": 221364
+    },
+    {
+      "problem": "P4",
+      "arm": "cached",
+      "networks": 48,
+      "seconds": 141.76838799999678,
+      "decisions": {
+        "above_tolerance": 47,
+        "undecided": 1
+      },
+      "nodes": 543384
+    },
+    {
+      "problem": "P4",
+      "arm": "cold",
+      "networks": 48,
+      "seconds": 140.6554124999966,
+      "decisions": {
+        "above_tolerance": 47,
+        "undecided": 1
+      },
+      "nodes": 543384
+    }
+  ],
+  "seconds": {
+    "cold": 257.53092730001663,
+    "cached": 251.0372883999953
+  }
+}
