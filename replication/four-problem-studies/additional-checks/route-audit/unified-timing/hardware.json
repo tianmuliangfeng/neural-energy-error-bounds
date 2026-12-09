@@ -1,0 +1,56 @@
+{
+  "stage": "Unified 6-route + Gauss serial cold study (P-core pinned)",
+  "device_used": "cpu",
+  "precision": "70 fractional bits; exact rational interval endpoints",
+  "seed": null,
+  "utc": "2026-12-09T07:26:11.510784+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine_arch": "AMD64",
+  "cpu": {
+    "model": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "physical_cores": 12,
+    "logical_cpus": 16,
+    "available_logical_cpus": 16,
+    "memory_bytes": 16785186816
+  },
+  "python": "3.14.7",
+  "python_implementation": "CPython",
+  "packages": {},
+  "gpu_inventory": [],
+  "gpu_probe": "nvidia-smi unavailable",
+  "clock": "time.perf_counter",
+  "clock_resolution_seconds": 1e-07,
+  "kaggle_runtime": false,
+  "thread_environment": {},
+  "scheduling": {
+    "applied": true,
+    "max_efficiency_class": 1,
+    "p_cpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "e_cpus": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "affinity_mask": "0xff",
+    "system_affinity_mask": "0xffff",
+    "priority_set_ok": true,
+    "priority_class": "0x8000",
+    "process_power_throttling_disabled": true,
+    "thread_power_throttling_disabled": true,
+    "execution_state_ok": true
+  }
+}

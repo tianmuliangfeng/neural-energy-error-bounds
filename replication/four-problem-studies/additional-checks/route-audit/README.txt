@@ -65,3 +65,33 @@ the timed runs are checked against the respective deterministic receipts.
 Remeasure elapsed times in a fresh folder with the following command:
 
   python -B anc/route-audit/time_adaptive.py --study PATH/TO/arxiv_v2 --anc anc --results replay-routes --out replay-timing
+
+Unified three-round serial timing (all six strict routes plus floating Gauss):
+
+To place all six strict routes and the 16x16 floating Gauss diagnostic on one
+identical three-round serial, cyclically rotated protocol (84 cold-process
+units: 3 rounds x 4 PDEs x 7 routes, shifted by (round - 1 + problem_index) mod 7),
+run_unified_timing.py executes the original full_assess.worker path for the
+five archived routes alongside matched_distance and cached_adaptive on the
+same Windows 11 / Intel Core i5-12500H / CPython 3.14.7 machine. On Windows
+hybrid CPUs it pins both orchestrator and worker processes to the performance
+cores (affinity mask 0xff), sets ABOVE_NORMAL_PRIORITY_CLASS (0x8000), disables
+process and thread EcoQoS power throttling, and verifies exact rational
+endpoints, decisions, node counts and matched shared witnesses against the
+archived receipts strictly after stopping perf_counter().
+
+Compact aggregate records and per-receipt SHA-256 digests are stored in
+unified-timing/ (lock.json, hardware.json, route_rounds.csv, round_totals.csv,
+medians.csv, prefix_costs.csv, receipt_hashes.json and summary.json) and are
+verified automatically by check_routes.py. After a brief battery transition
+affected the final three round-three P4 units of the initial pass, the entire
+seven-route round-three P4 rotated block was moved aside and replayed
+continuously under the same protocol on AC power; all 84 active receipts ran
+on AC power with battery saver off, pinned to P-cores 0-7. The earlier
+unpinned four-route archive in abc-replication.zip and the separate single
+paired pass in timing/timings.json remain preserved verbatim.
+
+To rerun the unified 84-unit timing study in a fresh output directory after
+unpacking abc-replication.zip:
+
+  V2_ANC=anc python -B anc/route-audit/run_unified_timing.py run --pool PATH/TO/arxiv_v2/full_run/AB --orig PATH/TO/arxiv_v2/full_run/assessment --route-audit anc/route-audit/results --out replay-unified
