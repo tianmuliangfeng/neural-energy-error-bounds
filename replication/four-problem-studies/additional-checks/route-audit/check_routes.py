@@ -205,17 +205,36 @@ def audit(abc, folder, timing, unified):
                         continue
                     total[route][cls] += 1
                     total[route]["nodes"] += r["nodes"]
+                    if upper <= TOL_SQ:
+                        total[route]["u_le_eps"] += 1
+                        if upper > 4 * lower and lower == 0:
+                            total[route]["tol_only_zero_lo"] += 1
+                    elif lower <= TOL_SQ:
+                        total[route]["straddle"] += 1
                     by_problem[route, prob][cls] += 1
                     by_problem[route, prob]["nodes"] += r["nodes"]
                     if route == "matched_distance":
                         audit_distance(r, fields)
                         base_distance[r["base"]["decision"]] += 1
+                        blo, bhi = Q(r["base"]["lower_sq"]), Q(r["base"]["upper_sq"])
+                        if bhi <= TOL_SQ:
+                            base_distance["u_le_eps"] += 1
+                        elif blo <= TOL_SQ:
+                            base_distance["straddle"] += 1
+                    elif route == "shared":
+                        blo, bhi = Q(r["base_lower_sq"]), Q(r["base_upper_sq"])
+                        if bhi <= TOL_SQ:
+                            total["shared_base"]["u_le_eps"] += 1
+                        elif blo <= TOL_SQ:
+                            total["shared_base"]["straddle"] += 1
                 check(lo <= hi, f"disjoint certified enclosures: {key}")
     print("Original three rounds, two further routes and Fourier-functional intersections: 192 verified.")
-    print("route,certified,above_tolerance,undecided,nodes")
+    print("route,u_le_eps,certified_ratio,above_tolerance,straddle,undecided,tol_only_zero_lo,nodes")
     for route in ARCHIVED + ADDED:
         x = total[route]
-        print(route, x["certified"], x["above_tolerance"], x["undecided"], x["nodes"], sep=",")
+        check(x["u_le_eps"] + x["above_tolerance"] + x["straddle"] == 192, f"split sum {route}")
+        check((x["u_le_eps"] - x["certified"]) + x["straddle"] == x["undecided"], f"undec split {route}")
+        print(route, x["u_le_eps"], x["certified"], x["above_tolerance"], x["straddle"], x["undecided"], x["tol_only_zero_lo"], x["nodes"], sep=",")
     print("Matched-distance base decisions:", dict(base_distance))
     print("New routes by problem (certified, above_tolerance, undecided):")
     for route in ADDED:

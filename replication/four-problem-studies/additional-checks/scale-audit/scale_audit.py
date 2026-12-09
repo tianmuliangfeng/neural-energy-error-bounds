@@ -31,11 +31,13 @@ def read_records():
             job = Path(entry).stem
             diag = json.loads(archive.read(entry))
             width = json.loads(archive.read(RUN + f"scaling/{job}/widths.json"))
+            abso = json.loads(archive.read(RUN + f"scaling/{job}/absolute.json"))
             field, trace = width["field"], width["trace"]
             assert field["sha256"] == diag["field"]["sha256"] == trace["weights_sha256"]
+            assert field["sha256"] == abso["trace"]["weights_sha256"]
             assert job + ".json" == field["name"]
             assert trace["checkpoints"][-1]["target"] == "1/10000"
-            rows[job] = field, trace, diag
+            rows[job] = field, trace, diag, abso["trace"]["certificate"]
     assert len(rows) == 228
     return rows
 
@@ -43,7 +45,32 @@ def read_records():
 def audit(rows):
     positions, comparisons = Counter(), Counter()
     directional_ratios = defaultdict(list)
-    for job, (field, trace, diag) in rows.items():
+    by_arch, by_prob = defaultdict(Counter), defaultdict(Counter)
+    tol_sq = Fraction(3, 200) ** 2
+    tol_only_zero_lo = 0
+    for job, (field, trace, diag, cert) in rows.items():
+        clo, chi = Fraction(cert["lower_sq"]), Fraction(cert["upper_sq"])
+        dims_key = (len(field["hidden_widths"]), field["hidden_widths"][0])
+        prob_key = job.split("_", 1)[0]
+        if chi <= tol_sq:
+            by_arch[dims_key]["u_le_eps"] += 1
+            by_prob[prob_key]["u_le_eps"] += 1
+            if chi <= 4 * clo:
+                assert cert["decision"] == "certified"
+                by_arch[dims_key]["ratio"] += 1
+                by_prob[prob_key]["ratio"] += 1
+            else:
+                assert cert["decision"] == "undecided"
+                if clo == 0:
+                    tol_only_zero_lo += 1
+        elif clo > tol_sq:
+            assert cert["decision"] == "above_tolerance"
+            by_arch[dims_key]["above"] += 1
+            by_prob[prob_key]["above"] += 1
+        else:
+            assert cert["decision"] == "undecided"
+            by_arch[dims_key]["straddle"] += 1
+            by_prob[prob_key]["straddle"] += 1
         end = trace["terminal"]
         lo, hi = Fraction(end["lower"]), Fraction(end["upper"])
         gauss = diag["float_gauss"]
@@ -85,6 +112,17 @@ def audit(rows):
     print("Width 32, median bound / sampled coefficient:")
     for depth, samples in sorted(directional_ratios.items()):
         print(f"  depth {depth}: {median(samples):.5g} ({len(samples)} material-direction observations)")
+    print("Absolute-error split by (depth, width): u_le_eps,ratio,above,straddle")
+    tot = Counter()
+    for key, c in sorted(by_arch.items()):
+        tot += c
+        print(f"  {key}: {c['u_le_eps']},{c['ratio']},{c['above']},{c['straddle']}")
+    assert (tot["u_le_eps"], tot["ratio"], tot["above"], tot["straddle"]) == (115, 109, 68, 45)
+    print(f"  All 228: {tot['u_le_eps']},{tot['ratio']},{tot['above']},{tot['straddle']} (tol_only_zero_lo={tol_only_zero_lo})")
+    print("Absolute-error split by problem: u_le_eps,ratio,above,straddle")
+    for key, c in sorted(by_prob.items()):
+        assert c["u_le_eps"] + c["above"] + c["straddle"] == 57
+        print(f"  {key}: {c['u_le_eps']},{c['ratio']},{c['above']},{c['straddle']}")
 
 
 def draw(rows, destination):
@@ -92,7 +130,7 @@ def draw(rows, destination):
     sys.path.insert(0, str(ARCHIVE) + "/arxiv_v2")
     import study_figures as fig
 
-    records = list(rows.values())
+    records = [(f, t, d) for f, t, d, _ in rows.values()]
     costs, work = fig.scale_points(records)
     depth = {field["parameters"]: len(field["hidden_widths"]) for field, _, _ in records}
     assert len(depth) == len(costs) == 9
